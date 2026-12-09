@@ -1,0 +1,12 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { CATEGORIA_INFO, minutos } from '../lib/site';
+interface Props { receta: CollectionEntry<'recetas'> }
+const { id, data } = Astro.props.receta;
+---
+<a class="card" href={`/recetas/${id}/`} data-cat={data.categoria}>
+  {data.image && <img src={data.image} alt={data.title} loading="lazy" width="400" height="250" />}
+  <span class="card-kicker">{CATEGORIA_INFO[data.categoria].label}</span>
+  <h3>{data.title}</h3>
+  <p class="card-meta">{minutos(data.tiempoPrep + data.tiempoCoccion)} · {data.kcal} kcal · {data.proteina} g proteína</p>
+</a>

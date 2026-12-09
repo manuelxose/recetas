@@ -1,0 +1,9 @@
+---
+import { ENV } from '../lib/site';
+interface Props { nombre: string; asin?: string }
+const { nombre, asin } = Astro.props;
+const url = new URL(asin ? `https://www.amazon.es/dp/${asin}` : 'https://www.amazon.es/s');
+if (!asin) url.searchParams.set('k', nombre);
+if (ENV.amazonTag) url.searchParams.set('tag', ENV.amazonTag);
+---
+<a href={url.href} rel="sponsored nofollow noopener" target="_blank">{nombre}</a>

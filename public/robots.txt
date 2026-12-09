@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://recetasyejercicio.com/sitemap-index.xml

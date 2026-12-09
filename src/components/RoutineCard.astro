@@ -1,0 +1,10 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props { rutina: CollectionEntry<'rutinas'> }
+const { id, data } = Astro.props.rutina;
+---
+<a class="card card-rutina" href={`/rutinas/${id}/`}>
+  <span class="card-kicker">{data.lugar} · {data.nivel}</span>
+  <h3>{data.title}</h3>
+  <p class="card-meta">{data.duracionMin} min · {data.ejercicios.length} ejercicios{data.material.length === 0 && ' · sin material'}</p>
+</a>

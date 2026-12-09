@@ -1,0 +1,6 @@
+---
+interface Props { data: object }
+// "<" escapado para que un texto con "</script>" no pueda cerrar la etiqueta.
+const json = JSON.stringify(Astro.props.data).replace(/</g, '\\u003c');
+---
+<script type="application/ld+json" set:html={json} />

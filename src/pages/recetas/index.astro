@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import RecipeCard from '../../components/RecipeCard.astro';
+import { CATEGORIA_INFO, getRecetas } from '../../lib/site';
+import { breadcrumbLd } from '../../lib/jsonld';
+
+const recetas = await getRecetas();
+---
+<Base
+  title="Recetas saludables fáciles"
+  description="Todas nuestras recetas saludables: desayunos, comidas, cenas, snacks y comidas pre y post entreno con su información nutricional."
+  jsonLd={[breadcrumbLd([{ name: 'Inicio', path: '/' }, { name: 'Recetas', path: '/recetas/' }])]}
+>
+  <nav class="breadcrumbs" aria-label="Migas de pan"><a href="/">Inicio</a> › Recetas</nav>
+  <h1>Recetas saludables</h1>
+  <p class="lead">Recetas sencillas con ingredientes del súper y sus macros por ración, para comer bien sin complicarte.</p>
+  <ul class="chips">
+    {Object.entries(CATEGORIA_INFO).map(([cat, info]) => <li><a href={`/recetas/categoria/${cat}/`}>{info.label}</a></li>)}
+  </ul>
+  <div class="grid">{recetas.map((r) => <RecipeCard receta={r} />)}</div>
+</Base>

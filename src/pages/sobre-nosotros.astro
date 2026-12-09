@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site';
+---
+<Base title="Sobre nosotros" description="Quién está detrás de Recetas y Ejercicio y cómo preparamos las recetas y rutinas que publicamos.">
+  <div class="prose">
+    <h1>Sobre nosotros</h1>
+    <!-- TODO: sustituir por la historia real del autor (nombre, foto, formación o experiencia). Es clave para E-E-A-T en temas de salud. -->
+    <p>Recetas y Ejercicio nace de una idea sencilla: lo que comes y cómo entrenas funcionan mejor juntos. Por eso cada rutina viene con las comidas que mejor encajan y cada receta te dice con qué entrenamiento combinarla.</p>
+    <h2>Cómo trabajamos</h2>
+    <ul>
+      <li>Recetas con ingredientes fáciles de encontrar en cualquier supermercado español.</li>
+      <li>Valores nutricionales calculados por ración a partir de tablas de composición de alimentos. Son aproximados.</li>
+      <li>Rutinas con progresiones seguras y una indicación clara del nivel.</li>
+    </ul>
+    <p>¿Tienes una sugerencia o has encontrado un error? Escríbenos a {SITE.email}.</p>
+  </div>
+</Base>

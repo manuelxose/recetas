@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import RecipeCard from '../components/RecipeCard.astro';
+import RoutineCard from '../components/RoutineCard.astro';
+import Newsletter from '../components/Newsletter.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { SITE, CATEGORIA_INFO, getRecetas, getRutinas } from '../lib/site';
+import { websiteLd } from '../lib/jsonld';
+
+const recetas = (await getRecetas()).slice(0, 6);
+const rutinas = (await getRutinas()).slice(0, 3);
+---
+<Base title={SITE.name} description={SITE.description} jsonLd={[websiteLd()]}>
+  <section class="hero">
+    <h1>Come bien, entrena mejor</h1>
+    <p class="lead">Recetas saludables y rutinas de ejercicio pensadas para ir juntas: qué comer antes y después de cada entrenamiento, en casa o en el gimnasio.</p>
+    <ul class="chips">
+      {Object.entries(CATEGORIA_INFO).map(([cat, info]) => <li><a href={`/recetas/categoria/${cat}/`}>{info.label}</a></li>)}
+    </ul>
+  </section>
+
+  <div class="section-head"><h2>Recetas recientes</h2><a href="/recetas/">Ver todas</a></div>
+  <div class="grid">{recetas.map((r) => <RecipeCard receta={r} />)}</div>
+
+  <AdSlot />
+
+  <div class="section-head"><h2>Rutinas de ejercicio</h2><a href="/rutinas/">Ver todas</a></div>
+  <div class="grid">{rutinas.map((r) => <RoutineCard rutina={r} />)}</div>
+
+  <Newsletter />
+</Base>

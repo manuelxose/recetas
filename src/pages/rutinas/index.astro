@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import RoutineCard from '../../components/RoutineCard.astro';
+import { getRutinas } from '../../lib/site';
+import { breadcrumbLd } from '../../lib/jsonld';
+
+const rutinas = await getRutinas();
+---
+<Base
+  title="Rutinas de ejercicio en casa y en el gimnasio"
+  description="Rutinas de ejercicio paso a paso, con series, repeticiones y descansos, para principiantes y avanzados, en casa o en el gimnasio."
+  jsonLd={[breadcrumbLd([{ name: 'Inicio', path: '/' }, { name: 'Rutinas', path: '/rutinas/' }])]}
+>
+  <nav class="breadcrumbs" aria-label="Migas de pan"><a href="/">Inicio</a> › Rutinas</nav>
+  <h1>Rutinas de ejercicio</h1>
+  <p class="lead">Entrenamientos completos con series, repeticiones y descansos, y las comidas que mejor encajan con cada uno.</p>
+  <div class="grid">{rutinas.map((r) => <RoutineCard rutina={r} />)}</div>
+</Base>

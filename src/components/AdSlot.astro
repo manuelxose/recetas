@@ -1,0 +1,11 @@
+---
+import { ENV } from '../lib/site';
+// Único punto de integración de anuncios: para cambiar de red (Ezoic, Mediavine…) se edita solo este archivo y Base.astro.
+const show = ENV.adsenseClient && ENV.adsenseSlot;
+---
+{show && (
+  <aside class="ad" aria-label="Publicidad">
+    <ins class="adsbygoogle" style="display:block" data-ad-client={ENV.adsenseClient} data-ad-slot={ENV.adsenseSlot} data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </aside>
+)}

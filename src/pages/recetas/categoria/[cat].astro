@@ -1,0 +1,28 @@
+---
+import Base from '../../../layouts/Base.astro';
+import RecipeCard from '../../../components/RecipeCard.astro';
+import { CATEGORIA_INFO, getRecetas } from '../../../lib/site';
+import { breadcrumbLd } from '../../../lib/jsonld';
+import { CATEGORIAS } from '../../../content.config';
+
+export function getStaticPaths() {
+  return CATEGORIAS.map((cat) => ({ params: { cat } }));
+}
+
+const cat = Astro.params.cat as (typeof CATEGORIAS)[number];
+const info = CATEGORIA_INFO[cat];
+const recetas = (await getRecetas()).filter((r) => r.data.categoria === cat);
+---
+<Base
+  title={`Recetas de ${info.label.toLowerCase()} saludables`}
+  description={info.intro}
+  jsonLd={[breadcrumbLd([{ name: 'Inicio', path: '/' }, { name: 'Recetas', path: '/recetas/' }, { name: info.label, path: `/recetas/categoria/${cat}/` }])]}
+>
+  <nav class="breadcrumbs" aria-label="Migas de pan"><a href="/">Inicio</a> › <a href="/recetas/">Recetas</a> › {info.label}</nav>
+  <h1>Recetas de {info.label.toLowerCase()}</h1>
+  <p class="lead">{info.intro}</p>
+  <ul class="chips">
+    {Object.entries(CATEGORIA_INFO).map(([c, i]) => <li><a href={`/recetas/categoria/${c}/`} aria-current={c === cat ? 'page' : undefined}>{i.label}</a></li>)}
+  </ul>
+  {recetas.length ? <div class="grid">{recetas.map((r) => <RecipeCard receta={r} />)}</div> : <p>Pronto añadiremos recetas en esta categoría.</p>}
+</Base>

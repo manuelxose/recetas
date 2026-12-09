@@ -1,0 +1,16 @@
+---
+import { ENV } from '../lib/site';
+// shortcut: formulario HTML simple hacia el endpoint del proveedor (Brevo/MailerLite); si el proveedor exige un nombre de campo distinto de "email", cambiar el atributo name.
+---
+{ENV.newsletterAction && (
+  <section class="newsletter">
+    <h2>Plan semanal gratis</h2>
+    <p>Cada semana, un menú de 7 días y una rutina para combinarlo. Sin spam y te das de baja con un clic.</p>
+    <form method="post" action={ENV.newsletterAction}>
+      <label for="nl-email" class="sr-only">Tu email</label>
+      <input id="nl-email" type="email" name="email" required placeholder="tu@email.com" autocomplete="email" />
+      <button type="submit">Quiero el plan</button>
+      <label class="consent"><input type="checkbox" required /> Acepto la <a href="/privacidad/">política de privacidad</a>.</label>
+    </form>
+  </section>
+)}

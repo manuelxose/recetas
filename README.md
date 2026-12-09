@@ -22,8 +22,8 @@ npm run check      # tipos + build + autocomprobación (JSON-LD, enlaces rotos)
 ## Lanzamiento (checklist)
 
 1. **Datos legales:** rellena `titular`, `nif`, `domicilio` y `email` en `src/lib/site.ts` (obligatorio por la LSSI) y escribe la historia real en `sobre-nosotros.astro`.
-2. **Hosting:** en Cloudflare Pages, conecta este repo de GitHub. Build `npm run build`, salida `dist`. Añade las variables de `.env.example`.
-3. **Dominio:** en Pages > Custom domains, añade `recetasyejercicio.com` y `www` (con redirección a la raíz). Si el dominio no está en Cloudflare, cambia los nameservers en tu registrador.
+2. **Hosting:** Cloudflare Pages con integración de Git (ver [Despliegue](#despliegue-en-cloudflare-pages)).
+3. **Dominio:** en el proyecto de Pages > Dominios personalizados, añade `recetasyejercicio.com` y `www.recetasyejercicio.com`. Si el dominio no está en Cloudflare, añádelo primero como sitio y cambia los nameservers en tu registrador. Redirige `www` a la raíz con una regla de redirección (Reglas > Redirect Rules: `www.recetasyejercicio.com/*` → `https://recetasyejercicio.com/${1}`, 301).
 4. **Analítica:** activa Cloudflare Web Analytics (sin cookies) y copia el token en `PUBLIC_CF_ANALYTICS_TOKEN`.
 5. **Search Console:** verifica el dominio por DNS y envía `https://recetasyejercicio.com/sitemap-index.xml`.
 6. **Amazon Afiliados** (afiliados.amazon.es): date de alta y pon tu ID en `PUBLIC_AMAZON_TAG`. Tienes 180 días para generar 3 ventas o cierran la cuenta.
@@ -32,6 +32,25 @@ npm run check      # tipos + build + autocomprobación (JSON-LD, enlaces rotos)
    - `PUBLIC_ADSENSE_CLIENT=ca-pub-…`. `ads.txt` se genera solo.
    - Crea un bloque adaptable y pon su ID en `PUBLIC_ADSENSE_SLOT`, o usa solo Anuncios automáticos.
    - **Privacidad y mensajes > Mensaje del RGPD:** actívalo. Es la CMP certificada (TCF v2.2) que Google exige en el EEE. Sin ella apenas verás anuncios.
+
+## Despliegue en Cloudflare Pages
+
+Cada push a `main` publica la web y cada rama o PR obtiene una URL de previsualización.
+
+1. Cloudflare > Workers y Pages > Crear > Pages > **Conectar a Git**. Autoriza la app de Cloudflare en GitHub solo para el repo `recetas`.
+2. Configuración de compilación:
+
+   | Campo | Valor |
+   |---|---|
+   | Rama de producción | `main` |
+   | Framework | Astro |
+   | Comando de compilación | `npm run check` (tests, tipos, build y autocomprobación: un enlace roto o un JSON-LD inválido para el despliegue) |
+   | Directorio de salida | `dist` |
+
+   La versión de Node sale de `.node-version` (24); Astro necesita 22.23 o superior.
+3. Variables de entorno (Producción y Previsualización): las de `.env.example`. Son públicas y se leen al compilar, así que tras cambiarlas hay que volver a desplegar. Si una falta, esa función simplemente no aparece.
+4. `public/_headers` ya fija la caché (`/_astro/*` inmutable, `/img/*` una semana), cabeceras básicas de seguridad y `noindex` en `*.pages.dev` para que Google solo indexe el dominio propio.
+5. Tras añadir el dominio (punto 3 del checklist), comprueba una receta en la [prueba de resultados enriquecidos](https://search.google.com/test/rich-results).
 
 ## Hoja de ruta de ingresos
 

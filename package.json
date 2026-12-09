@@ -6,7 +6,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check && astro build && node scripts/check-dist.mjs"
+    "test": "node --test src/lib/calc.test.ts",
+    "check": "npm test && astro check && astro build && node scripts/check-dist.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",

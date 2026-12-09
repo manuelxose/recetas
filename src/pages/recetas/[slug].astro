@@ -6,8 +6,12 @@ import RecipeCard from '../../components/RecipeCard.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import AffiliateLink from '../../components/AffiliateLink.astro';
 import Newsletter from '../../components/Newsletter.astro';
-import { CATEGORIA_INFO, minutos, getRecetas, rutinasDeReceta } from '../../lib/site';
-import { recipeLd, breadcrumbLd } from '../../lib/jsonld';
+import Macros from '../../components/Macros.astro';
+import Faq from '../../components/Faq.astro';
+import Photo from '../../components/Photo.astro';
+import Icon from '../../components/Icon.astro';
+import { CATEGORIA_INFO, minutos, macroPct, getRecetas, rutinasDeReceta } from '../../lib/site';
+import { recipeLd, breadcrumbLd, faqLd } from '../../lib/jsonld';
 
 export async function getStaticPaths() {
   return (await getRecetas()).map((receta) => ({ params: { slug: receta.id }, props: { receta } }));
@@ -17,8 +21,11 @@ const { receta } = Astro.props;
 const d = receta.data;
 const { Content } = await render(receta);
 const rutinas = await rutinasDeReceta(receta);
-const similares = (await getRecetas()).filter((r) => r.data.categoria === d.categoria && r.id !== receta.id).slice(0, 3);
+const todas = await getRecetas();
+const similares = todas.filter((r) => r.data.categoria === d.categoria && r.id !== receta.id).concat(todas.filter((r) => r.data.categoria !== d.categoria)).slice(0, 3);
 const cat = CATEGORIA_INFO[d.categoria];
+const pct = macroPct(d);
+const raciones = `${d.raciones} ${d.raciones === 1 ? 'ración' : 'raciones'}`;
 ---
 <Base
   title={d.title}
@@ -28,39 +35,56 @@ const cat = CATEGORIA_INFO[d.categoria];
   jsonLd={[
     recipeLd(receta),
     breadcrumbLd([{ name: 'Inicio', path: '/' }, { name: 'Recetas', path: '/recetas/' }, { name: cat.label, path: `/recetas/categoria/${d.categoria}/` }, { name: d.title, path: `/recetas/${receta.id}/` }]),
+    ...faqLd(d.faq),
   ]}
 >
-  <nav class="breadcrumbs" aria-label="Migas de pan"><a href="/">Inicio</a> › <a href="/recetas/">Recetas</a> › <a href={`/recetas/categoria/${d.categoria}/`}>{cat.label}</a></nav>
-  <h1>{d.title}</h1>
-  <p class="lead">{d.description}</p>
-  {d.image && <img src={d.image} alt={d.title} width="1080" height="600" fetchpriority="high" />}
+  <nav class="breadcrumbs" aria-label="Migas de pan"><a href="/">Inicio</a><span>/</span><a href="/recetas/">Recetas</a><span>/</span><a href={`/recetas/categoria/${d.categoria}/`}>{cat.label}</a></nav>
 
-  <dl class="facts">
-    <div><dt>Preparación</dt><dd>{minutos(d.tiempoPrep)}</dd></div>
-    <div><dt>Cocción</dt><dd>{minutos(d.tiempoCoccion)}</dd></div>
-    <div><dt>Raciones</dt><dd>{d.raciones}</dd></div>
-    <div><dt>Calorías</dt><dd>{d.kcal} kcal</dd></div>
-    <div><dt>Proteína</dt><dd>{d.proteina} g</dd></div>
-    <div><dt>Hidratos</dt><dd>{d.carbs} g</dd></div>
-    <div><dt>Grasa</dt><dd>{d.grasa} g</dd></div>
-  </dl>
-  <p class="note">Valores nutricionales aproximados por ración, calculados a partir de tablas de composición de alimentos.</p>
+  <header class="entry-head">
+    <div class="text">
+      <span class="kicker">{cat.label}</span>
+      <h1>{d.title}</h1>
+      <p class="lead">{d.description}</p>
+      <dl class="facts">
+        <div><dt><Icon name="clock" size={16} />Preparación</dt><dd>{minutos(d.tiempoPrep)}</dd></div>
+        {d.tiempoCoccion > 0 && <div><dt><Icon name="flame" size={16} />Cocción</dt><dd>{minutos(d.tiempoCoccion)}</dd></div>}
+        <div><dt><Icon name="clock" size={16} />Total</dt><dd>{minutos(d.tiempoPrep + d.tiempoCoccion)}</dd></div>
+        <div><dt><Icon name="users" size={16} />Raciones</dt><dd>{d.raciones}</dd></div>
+      </dl>
+    </div>
+    <Photo src={d.image} alt={d.imageAlt ?? d.title} credit={d.imageCredit} eager />
+  </header>
 
   <div class="layout">
     <article>
       <div class="prose"><Content /></div>
       <AdSlot />
-      <h2>Preparación paso a paso</h2>
-      <ol class="pasos">{d.pasos.map((p) => <li>{p}</li>)}</ol>
+      <h2 id="preparacion" style="margin:48px 0 32px">Preparación paso a paso</h2>
+      <ol class="steps">{d.pasos.map((p) => <li><span>{p}</span></li>)}</ol>
+      <div style="margin-top:64px"><Faq items={d.faq} /></div>
     </article>
+
     <aside class="side first-mobile">
-      <section class="box ingredientes">
-        <h2>Ingredientes ({d.raciones} {d.raciones === 1 ? 'ración' : 'raciones'})</h2>
-        <ul>{d.ingredientes.map((i) => <li>{i}</li>)}</ul>
+      <section class="panel nutri" aria-labelledby="nutri-h">
+        <h2 id="nutri-h">Por ración</h2>
+        <div class="kcal"><strong>{d.kcal}</strong><span>kcal</span></div>
+        <Macros proteina={d.proteina} carbs={d.carbs} grasa={d.grasa} />
+        <dl>
+          <div><dt><i style="background:var(--m-prot)"></i>Proteína</dt><dd>{d.proteina} g<small>{pct.p}%</small></dd></div>
+          <div><dt><i style="background:var(--m-carb)"></i>Hidratos</dt><dd>{d.carbs} g<small>{pct.c}%</small></dd></div>
+          <div><dt><i style="background:var(--m-fat)"></i>Grasa</dt><dd>{d.grasa} g<small>{pct.f}%</small></dd></div>
+        </dl>
+        <p class="note">Valores aproximados, calculados con tablas de composición de alimentos. El % es la parte de las calorías que aporta cada macro.</p>
       </section>
+
+      <section class="panel ingredients" aria-labelledby="ing-h">
+        <h2 id="ing-h">Ingredientes <span class="kicker" style="font-family:var(--font-sans)">· {raciones}</span></h2>
+        <ul>{d.ingredientes.map((i) => <li><label><input type="checkbox" /><span>{i}</span></label></li>)}</ul>
+      </section>
+
       {d.material.length > 0 && (
-        <section class="box">
-          <h2>Lo que vas a necesitar</h2>
+        <section class="panel aff" aria-labelledby="mat-h">
+          <h2 id="mat-h">Lo que vas a necesitar</h2>
           <ul>{d.material.map((m) => <li><AffiliateLink {...m} /></li>)}</ul>
           <p class="note">Enlaces de afiliado: si compras, recibimos una pequeña comisión sin coste para ti.</p>
         </section>
@@ -70,15 +94,15 @@ const cat = CATEGORIA_INFO[d.categoria];
 
   {rutinas.length > 0 && (
     <section>
-      <h2>Combínala con este entrenamiento</h2>
-      <div class="grid">{rutinas.map((r) => <RoutineCard rutina={r} />)}</div>
+      <div class="section-head"><div><h2>Combínala con este entreno</h2><p>Rutinas en las que esta receta encaja antes o después de entrenar</p></div></div>
+      <div class="rlist">{rutinas.map((r) => <RoutineCard rutina={r} />)}</div>
     </section>
   )}
-  <Newsletter />
-  {similares.length > 0 && (
-    <section>
-      <h2>Más recetas de {cat.label.toLowerCase()}</h2>
-      <div class="grid">{similares.map((r) => <RecipeCard receta={r} />)}</div>
-    </section>
-  )}
+
+  <section><Newsletter /></section>
+
+  <section>
+    <div class="section-head"><h2>También te puede gustar</h2><a class="link-arrow" href={`/recetas/categoria/${d.categoria}/`}>Más de {cat.label.toLowerCase()} <Icon name="arrow" size={16} /></a></div>
+    <div class="grid">{similares.map((r) => <RecipeCard receta={r} />)}</div>
+  </section>
 </Base>

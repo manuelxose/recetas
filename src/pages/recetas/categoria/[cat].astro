@@ -18,11 +18,14 @@ const recetas = (await getRecetas()).filter((r) => r.data.categoria === cat);
   description={info.intro}
   jsonLd={[breadcrumbLd([{ name: 'Inicio', path: '/' }, { name: 'Recetas', path: '/recetas/' }, { name: info.label, path: `/recetas/categoria/${cat}/` }])]}
 >
-  <nav class="breadcrumbs" aria-label="Migas de pan"><a href="/">Inicio</a> › <a href="/recetas/">Recetas</a> › {info.label}</nav>
-  <h1>Recetas de {info.label.toLowerCase()}</h1>
-  <p class="lead">{info.intro}</p>
-  <ul class="chips">
-    {Object.entries(CATEGORIA_INFO).map(([c, i]) => <li><a href={`/recetas/categoria/${c}/`} aria-current={c === cat ? 'page' : undefined}>{i.label}</a></li>)}
-  </ul>
-  {recetas.length ? <div class="grid">{recetas.map((r) => <RecipeCard receta={r} />)}</div> : <p>Pronto añadiremos recetas en esta categoría.</p>}
+  <header class="page-head">
+    <nav class="breadcrumbs" aria-label="Migas de pan" style="padding:0"><a href="/">Inicio</a><span>/</span><a href="/recetas/">Recetas</a><span>/</span><span>{info.label}</span></nav>
+    <h1>Recetas de {info.label.toLowerCase()}</h1>
+    <p class="lead">{info.intro}</p>
+    <ul class="chips">
+      <li><a href="/recetas/">Todas</a></li>
+      {Object.entries(CATEGORIA_INFO).map(([c, i]) => <li><a href={`/recetas/categoria/${c}/`} aria-current={c === cat ? 'page' : undefined}>{i.label}</a></li>)}
+    </ul>
+  </header>
+  {recetas.length ? <div class="grid">{recetas.map((r, i) => <RecipeCard receta={r} eager={i < 3} />)}</div> : <p>Pronto añadiremos recetas en esta categoría.</p>}
 </Base>

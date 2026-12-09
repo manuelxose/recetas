@@ -43,6 +43,28 @@ export function recipeLd(r: CollectionEntry<'recetas'>) {
   };
 }
 
+export const faqLd = (items: { q: string; a: string }[]) =>
+  items.length
+    ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: items.map((it) => ({ '@type': 'Question', name: it.q, acceptedAnswer: { '@type': 'Answer', text: it.a } })) }]
+    : [];
+
+export function articleLd(g: CollectionEntry<'guias'>) {
+  const d = g.data;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: d.title,
+    description: d.description,
+    ...(d.image && { image: [abs(d.image)] }),
+    author: org,
+    publisher: org,
+    datePublished: d.fecha.toISOString().slice(0, 10),
+    dateModified: (d.actualizado ?? d.fecha).toISOString().slice(0, 10),
+    inLanguage: 'es-ES',
+    mainEntityOfPage: abs(`/guias/${g.id}/`),
+  };
+}
+
 export function exercisePlanLd(r: CollectionEntry<'rutinas'>) {
   const d = r.data;
   return {
@@ -51,6 +73,7 @@ export function exercisePlanLd(r: CollectionEntry<'rutinas'>) {
     name: d.title,
     description: d.description,
     activityDuration: isoDuration(d.duracionMin),
+    ...(d.image && { image: [abs(d.image)] }),
     author: org,
     url: abs(`/rutinas/${r.id}/`),
   };

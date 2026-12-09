@@ -1,7 +1,9 @@
 ---
 import '../styles/global.css';
+import { Font } from 'astro:assets';
 import JsonLd from '../components/JsonLd.astro';
-import { SITE, ENV } from '../lib/site';
+import Icon from '../components/Icon.astro';
+import { SITE, ENV, CATEGORIA_INFO } from '../lib/site';
 
 interface Props {
   title: string;
@@ -13,7 +15,14 @@ interface Props {
 const { title, description, image, jsonLd = [], type = 'website' } = Astro.props;
 const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const ogImage = image ? new URL(image, Astro.site).href : undefined;
+const ogImage = new URL(image ?? '/og.jpg', Astro.site).href;
+const path = Astro.url.pathname;
+const nav = [
+  { href: '/recetas/', label: 'Recetas' },
+  { href: '/rutinas/', label: 'Rutinas' },
+  { href: '/guias/', label: 'Guías' },
+];
+const current = (href: string) => (path.startsWith(href) ? 'page' : undefined);
 ---
 <!doctype html>
 <html lang="es-ES">
@@ -25,14 +34,17 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta name="theme-color" content="#f7f4ee" />
+    <Font cssVariable="--font-display" preload />
+    <Font cssVariable="--font-sans" preload />
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:locale" content="es_ES" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    {ogImage && <meta property="og:image" content={ogImage} />}
-    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
     {jsonLd.map((data) => <JsonLd data={data} />)}
     {ENV.adsenseClient && (
       <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ENV.adsenseClient}`} crossorigin="anonymous"></script>
@@ -45,12 +57,18 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
     <a class="skip" href="#main">Saltar al contenido</a>
     <header class="site-header">
       <div class="wrap">
-        <a class="logo" href="/">Recetas<span>y</span>Ejercicio</a>
-        <nav aria-label="Principal">
-          <a href="/recetas/">Recetas</a>
-          <a href="/recetas/categoria/post-entreno/">Post-entreno</a>
-          <a href="/rutinas/">Rutinas</a>
+        <a class="logo" href="/">Recetas <span>y</span> Ejercicio</a>
+        <nav class="nav" aria-label="Principal">
+          {nav.map((n) => <a href={n.href} aria-current={current(n.href)}>{n.label}</a>)}
+          <a class="btn btn-primary btn-sm" href="/calculadora-calorias-proteina/">Calculadora</a>
         </nav>
+        <details class="menu">
+          <summary aria-label="Abrir menú"><Icon name="menu" size={20} /></summary>
+          <nav aria-label="Principal móvil">
+            {nav.map((n) => <a href={n.href}>{n.label}</a>)}
+            <a href="/calculadora-calorias-proteina/">Calculadora de calorías</a>
+          </nav>
+        </details>
       </div>
     </header>
     <main id="main" class="wrap">
@@ -58,15 +76,35 @@ const ogImage = image ? new URL(image, Astro.site).href : undefined;
     </main>
     <footer class="site-footer">
       <div class="wrap">
-        <p>Como afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
-        <nav aria-label="Legal">
-          <a href="/sobre-nosotros/">Sobre nosotros</a>
-          <a href="/aviso-legal/">Aviso legal</a>
-          <a href="/privacidad/">Privacidad</a>
-          <a href="/cookies/">Cookies</a>
-          <a href="/afiliados/">Afiliados</a>
-        </nav>
-        <p>© {new Date().getFullYear()} {SITE.name}</p>
+        <div class="cols">
+          <div>
+            <a class="logo" href="/">Recetas <span>y</span> Ejercicio</a>
+            <p style="margin-top:12px;max-width:28rem">{SITE.description}</p>
+          </div>
+          <div>
+            <h2>Recetas</h2>
+            <ul>{Object.entries(CATEGORIA_INFO).map(([cat, info]) => <li><a href={`/recetas/categoria/${cat}/`}>{info.label}</a></li>)}</ul>
+          </div>
+          <div>
+            <h2>Entrenar</h2>
+            <ul>
+              <li><a href="/rutinas/">Rutinas</a></li>
+              <li><a href="/guias/">Guías</a></li>
+              <li><a href="/calculadora-calorias-proteina/">Calculadora</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Sitio</h2>
+            <ul>
+              <li><a href="/sobre-nosotros/">Sobre nosotros</a></li>
+              <li><a href="/aviso-legal/">Aviso legal</a></li>
+              <li><a href="/privacidad/">Privacidad</a></li>
+              <li><a href="/cookies/">Cookies</a></li>
+              <li><a href="/afiliados/">Afiliados</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="fine">© {new Date().getFullYear()} {SITE.name}. Como afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables. La información de esta web es divulgativa y no sustituye el consejo de un profesional sanitario.</p>
       </div>
     </footer>
   </body>

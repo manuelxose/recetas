@@ -1,12 +1,21 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import Icon from './Icon.astro';
+import Macros from './Macros.astro';
 import { CATEGORIA_INFO, minutos } from '../lib/site';
-interface Props { receta: CollectionEntry<'recetas'> }
-const { id, data } = Astro.props.receta;
+interface Props { receta: CollectionEntry<'recetas'>; eager?: boolean }
+const { receta: { id, data }, eager } = Astro.props;
 ---
-<a class="card" href={`/recetas/${id}/`} data-cat={data.categoria}>
-  {data.image && <img src={data.image} alt={data.title} loading="lazy" width="400" height="250" />}
-  <span class="card-kicker">{CATEGORIA_INFO[data.categoria].label}</span>
+<a class="rcard" href={`/recetas/${id}/`}>
+  <div class="media">
+    {data.image && <img src={data.image} alt={data.imageAlt ?? data.title} width="600" height="450" loading={eager ? 'eager' : 'lazy'} decoding="async" />}
+  </div>
+  <span class="kicker">{CATEGORIA_INFO[data.categoria].label}</span>
   <h3>{data.title}</h3>
-  <p class="card-meta">{minutos(data.tiempoPrep + data.tiempoCoccion)} · {data.kcal} kcal · {data.proteina} g proteína</p>
+  <div class="meta">
+    <span><Icon name="clock" size={16} />{minutos(data.tiempoPrep + data.tiempoCoccion)}</span>
+    <span><Icon name="flame" size={16} />{data.kcal} kcal</span>
+    <span>{data.proteina} g proteína</span>
+  </div>
+  <Macros proteina={data.proteina} carbs={data.carbs} grasa={data.grasa} small />
 </a>

@@ -1,0 +1,11 @@
+---
+import { macroPct } from '../lib/site';
+interface Props { proteina: number; carbs: number; grasa: number; small?: boolean }
+const { proteina, carbs, grasa, small } = Astro.props;
+const pct = macroPct({ proteina, carbs, grasa });
+---
+<div class:list={['macros', { 'macros-sm': small }]} role="img" aria-label={`Calorías: ${pct.p}% proteína, ${pct.c}% hidratos, ${pct.f}% grasa`}>
+  <span class="p" style={`width:${pct.p}%`}></span>
+  <span class="c" style={`width:${pct.c}%`}></span>
+  <span class="f" style={`width:${pct.f}%`}></span>
+</div>

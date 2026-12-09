@@ -4,28 +4,148 @@ import RecipeCard from '../components/RecipeCard.astro';
 import RoutineCard from '../components/RoutineCard.astro';
 import Newsletter from '../components/Newsletter.astro';
 import AdSlot from '../components/AdSlot.astro';
-import { SITE, CATEGORIA_INFO, getRecetas, getRutinas } from '../lib/site';
+import Macros from '../components/Macros.astro';
+import Icon from '../components/Icon.astro';
+import { SITE, CATEGORIA_INFO, getRecetas, getRutinas, getGuias } from '../lib/site';
+import { calcular } from '../lib/calc';
 import { websiteLd } from '../lib/jsonld';
 
-const recetas = (await getRecetas()).slice(0, 6);
-const rutinas = (await getRutinas()).slice(0, 3);
+const recetas = await getRecetas();
+const rutinas = await getRutinas();
+const guias = await getGuias();
+const pick = <T extends { id: string }>(list: T[], id: string) => list.find((x) => x.id === id) ?? list[0];
+const planRutina = pick(rutinas, 'rutina-cuerpo-completo-casa-sin-material');
+const planComida = pick(recetas, 'batido-proteico-platano-cacao');
+const heroFoto = pick(recetas, 'bowl-pollo-arroz-aguacate').data;
+const ejemplo = calcular({ sexo: 'mujer', edad: 32, peso: 62, altura: 165, actividad: 'ligero', objetivo: 'mantener' })!;
 ---
 <Base title={SITE.name} description={SITE.description} jsonLd={[websiteLd()]}>
   <section class="hero">
-    <h1>Come bien, entrena mejor</h1>
-    <p class="lead">Recetas saludables y rutinas de ejercicio pensadas para ir juntas: qué comer antes y después de cada entrenamiento, en casa o en el gimnasio.</p>
-    <ul class="chips">
+    <div class="hero-text">
+      <h1>Recetas y rutinas que encajan entre sí</h1>
+      <p class="lead">{recetas.length} recetas con sus macros y {rutinas.length} rutinas para casa o gimnasio. Cada entreno te dice qué comer antes y después, y cada receta con qué entreno combinarla.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="/recetas/">Ver recetas</a>
+        <a class="btn btn-secondary" href="/calculadora-calorias-proteina/">Calcular mis calorías</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-photo">
+        {heroFoto.image && <img src={heroFoto.image} alt={heroFoto.imageAlt ?? heroFoto.title} width="1200" height="1500" fetchpriority="high" />}
+      </div>
+      <div class="plan" aria-label="Ejemplo de plan del día">
+        <div class="plan-head"><span>Plan de hoy</span><span class="num">{planRutina.data.duracionMin + planComida.data.tiempoPrep} min en total</span></div>
+        <a class="plan-step" href={`/rutinas/${planRutina.id}/`}>
+          <span class="plan-dot"></span>
+          <span><small>Entreno · {planRutina.data.duracionMin} min · {planRutina.data.lugar}</small><strong>{planRutina.data.title.replace(/\s*\(.*\)$/, '')}</strong></span>
+        </a>
+        <a class="plan-step" href={`/recetas/${planComida.id}/`}>
+          <span class="plan-dot filled"></span>
+          <span><small>Después · {CATEGORIA_INFO[planComida.data.categoria].label.toLowerCase()}</small><strong>{planComida.data.title}</strong></span>
+        </a>
+        <div class="plan-macros">
+          <div class="plan-kcal"><strong class="num">{planComida.data.kcal}</strong> kcal</div>
+          <Macros proteina={planComida.data.proteina} carbs={planComida.data.carbs} grasa={planComida.data.grasa} />
+          <div class="legend num">
+            <span><i style="background:var(--m-prot)"></i>{planComida.data.proteina} g proteína</span>
+            <span><i style="background:var(--m-carb)"></i>{planComida.data.carbs} g hidratos</span>
+            <span><i style="background:var(--m-fat)"></i>{planComida.data.grasa} g grasa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="goals">
+    <a class="calc-card" href="/calculadora-calorias-proteina/">
+      <span class="kicker"><Icon name="calculator" size={16} /> Calculadora</span>
+      <h2>¿Cuánto tienes que comer?</h2>
+      <p>Calcula tus calorías y tu proteína diaria según tu peso, tu actividad y tu objetivo.</p>
+      <dl class="calc-sample num">
+        <div><dt>Mantenimiento</dt><dd>{ejemplo.kcal.toLocaleString('es-ES')} kcal</dd></div>
+        <div><dt>Proteína</dt><dd>{ejemplo.proteina} g</dd></div>
+      </dl>
+      <p class="note">Ejemplo: mujer de 32 años, 62 kg, 1,65 m y 2 entrenos por semana</p>
+      <span class="link-arrow">Calcular las mías <Icon name="arrow" size={16} /></span>
+    </a>
+    <div class="guide-list">
+      <div class="section-head" style="margin-bottom:8px"><h2>Guías para empezar</h2><a class="link-arrow" href="/guias/">Todas <Icon name="arrow" size={16} /></a></div>
+      {guias.slice(0, 4).map((g) => (
+        <a class="guide-row" href={`/guias/${g.id}/`}>
+          <span><strong>{g.data.title}</strong><small>{g.data.resumen}</small></span>
+          <Icon name="arrow" size={18} />
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <div><h2>Recetas recientes</h2><p>Con ingredientes de cualquier supermercado y sus macros por ración</p></div>
+      <a class="link-arrow" href="/recetas/">Ver las {recetas.length} <Icon name="arrow" size={16} /></a>
+    </div>
+    <div class="grid">{recetas.slice(0, 6).map((r) => <RecipeCard receta={r} />)}</div>
+    <ul class="chips" style="margin-top:40px">
       {Object.entries(CATEGORIA_INFO).map(([cat, info]) => <li><a href={`/recetas/categoria/${cat}/`}>{info.label}</a></li>)}
     </ul>
   </section>
 
-  <div class="section-head"><h2>Recetas recientes</h2><a href="/recetas/">Ver todas</a></div>
-  <div class="grid">{recetas.map((r) => <RecipeCard receta={r} />)}</div>
-
   <AdSlot />
 
-  <div class="section-head"><h2>Rutinas de ejercicio</h2><a href="/rutinas/">Ver todas</a></div>
-  <div class="grid">{rutinas.map((r) => <RoutineCard rutina={r} />)}</div>
+  <section>
+    <div class="section-head">
+      <div><h2>Rutinas de ejercicio</h2><p>Series, repeticiones y descansos, y las comidas que mejor encajan con cada una</p></div>
+      <a class="link-arrow" href="/rutinas/">Ver todas <Icon name="arrow" size={16} /></a>
+    </div>
+    <div class="rlist">{rutinas.slice(0, 5).map((r) => <RoutineCard rutina={r} />)}</div>
+  </section>
 
-  <Newsletter />
+  <section><Newsletter /></section>
 </Base>
+
+<style>
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; min-height: calc(100svh - 64px); padding: 48px 0 64px; }
+  .hero-text { display: grid; gap: 24px; }
+  .hero h1 { font-size: clamp(40px, 5.6vw, 68px); letter-spacing: -0.03em; line-height: 1.03; max-width: 12ch; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+  .hero-visual { position: relative; padding-left: 48px; }
+  .hero-photo { aspect-ratio: 4 / 5; max-height: 640px; width: 100%; border-radius: var(--r-xl); overflow: hidden; background: var(--raised); }
+  .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+  .plan { position: absolute; left: 0; bottom: 40px; width: min(340px, 80%); background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 20px; box-shadow: var(--shadow-float); display: grid; gap: 4px; }
+  .plan-head { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+  .plan-head span:first-child { color: var(--ink); font-weight: 500; }
+  .plan-step { position: relative; display: grid; grid-template-columns: 16px 1fr; gap: 12px; padding: 8px 0; text-decoration: none; }
+  .plan-step + .plan-step::before { content: ''; position: absolute; left: 7px; top: -14px; height: 22px; border-left: 1.5px dashed rgb(31 27 22 / 0.25); }
+  .plan-dot { width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid var(--ink-2); margin-top: 2px; background: var(--card); }
+  .plan-dot.filled { background: var(--accent); border-color: var(--accent); }
+  .plan-step small { display: block; font-size: 12px; color: var(--muted); }
+  .plan-step strong { display: block; font: 500 17px/1.3 var(--font-display); }
+  .plan-step:hover strong { color: var(--accent-ink); }
+  .plan-macros { margin-top: 12px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .plan-kcal { font-size: 14px; color: var(--ink-2); margin-bottom: 10px; }
+  .plan-kcal strong { font: 500 28px/1 var(--font-display); color: var(--ink); margin-right: 2px; }
+  .plan .macros { height: 8px; border-radius: 4px; }
+
+  .goals { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start; }
+  .calc-card { display: grid; gap: 12px; padding: 32px; border-radius: var(--r-xl); background: var(--card); border: 1px solid var(--line); text-decoration: none; transition: border-color 160ms var(--ease); }
+  .calc-card:hover { border-color: rgb(31 27 22 / 0.2); }
+  .calc-card .kicker { display: inline-flex; gap: 6px; align-items: center; }
+  .calc-card p { margin: 0; color: var(--ink-2); }
+  .calc-sample { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 12px 0 0; padding: 20px 0 0; border-top: 1px solid var(--line); }
+  .calc-sample dt { font-size: 13px; color: var(--muted); }
+  .calc-sample dd { margin: 4px 0 0; font: 500 32px/1 var(--font-display); letter-spacing: -0.02em; }
+  .guide-row { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+  .guide-row strong { display: block; font: 500 20px/1.3 var(--font-display); }
+  .guide-row small { display: block; margin-top: 4px; font-size: 15px; color: var(--ink-2); }
+  .guide-row .icon { color: var(--muted); transition: transform 160ms var(--ease); }
+  .guide-row:hover .icon { transform: translateX(3px); color: var(--ink); }
+  .guide-row:hover strong { color: var(--accent-ink); }
+
+  @media (max-width: 960px) {
+    .hero { grid-template-columns: 1fr; min-height: 0; gap: 40px; padding-top: 40px; }
+    .hero-visual { padding-left: 0; }
+    .hero-photo { aspect-ratio: 4 / 3; }
+    .plan { position: relative; left: auto; bottom: auto; width: auto; margin: -64px 16px 0; }
+    .goals { grid-template-columns: 1fr; }
+  }
+</style>

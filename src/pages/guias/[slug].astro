@@ -1,0 +1,75 @@
+---
+import { render, getEntries } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import RecipeCard from '../../components/RecipeCard.astro';
+import RoutineCard from '../../components/RoutineCard.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import Newsletter from '../../components/Newsletter.astro';
+import Faq from '../../components/Faq.astro';
+import Photo from '../../components/Photo.astro';
+import Icon from '../../components/Icon.astro';
+import { SITE, getGuias } from '../../lib/site';
+import { articleLd, breadcrumbLd, faqLd } from '../../lib/jsonld';
+
+export async function getStaticPaths() {
+  return (await getGuias()).map((guia) => ({ params: { slug: guia.id }, props: { guia } }));
+}
+
+const { guia } = Astro.props;
+const d = guia.data;
+const { Content, headings } = await render(guia);
+const toc = headings.filter((h) => h.depth === 2);
+const recetas = await getEntries(d.recetas);
+const rutinas = await getEntries(d.rutinas);
+const fecha = (d.actualizado ?? d.fecha).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+const palabras = (guia.body ?? '').split(/\s+/).length;
+---
+<Base
+  title={d.title}
+  description={d.description}
+  image={d.image}
+  type="article"
+  jsonLd={[articleLd(guia), breadcrumbLd([{ name: 'Inicio', path: '/' }, { name: 'Guías', path: '/guias/' }, { name: d.title, path: `/guias/${guia.id}/` }]), ...faqLd(d.faq)]}
+>
+  <nav class="breadcrumbs" aria-label="Migas de pan"><a href="/">Inicio</a><span>/</span><a href="/guias/">Guías</a></nav>
+
+  <header class="entry-head">
+    <div class="text">
+      <span class="kicker">Guía · {Math.max(1, Math.round(palabras / 220))} min de lectura</span>
+      <h1>{d.title}</h1>
+      <p class="lead">{d.resumen}</p>
+      <p class="note" style="margin:0">Por la redacción de {SITE.name} · Actualizado el {fecha}</p>
+    </div>
+    <Photo src={d.image} alt={d.imageAlt ?? d.title} credit={d.imageCredit} eager />
+  </header>
+
+  <div class="layout">
+    <article>
+      <div class="prose"><Content /></div>
+      <AdSlot />
+      <div style="margin-top:64px"><Faq items={d.faq} /></div>
+    </article>
+    {toc.length > 2 && (
+      <aside class="side">
+        <nav class="panel toc" aria-label="En esta guía">
+          <h2>En esta guía</h2>
+          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </nav>
+      </aside>
+    )}
+  </div>
+
+  {recetas.length > 0 && (
+    <section>
+      <div class="section-head"><h2>Recetas para ponerlo en práctica</h2><a class="link-arrow" href="/recetas/">Todas las recetas <Icon name="arrow" size={16} /></a></div>
+      <div class="grid">{recetas.map((r) => <RecipeCard receta={r} />)}</div>
+    </section>
+  )}
+  {rutinas.length > 0 && (
+    <section>
+      <div class="section-head"><h2>Rutinas recomendadas</h2></div>
+      <div class="rlist">{rutinas.map((r) => <RoutineCard rutina={r} />)}</div>
+    </section>
+  )}
+  <section><Newsletter /></section>
+</Base>

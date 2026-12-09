@@ -16,7 +16,8 @@ npm run check      # tipos + build + autocomprobación (JSON-LD, enlaces rotos)
 - Los campos y sus límites están en `src/content.config.ts`. Si falta un campo o un enlace cruzado apunta a un slug inexistente, el build falla.
 - Cruce receta↔rutina: basta con declararlo en un lado (`recetas:` en la rutina o `rutinas:` en la receta). Aparece en ambas páginas.
 - Afiliados: cada `material` admite `asin` (10 caracteres, desde la URL de Amazon `/dp/XXXXXXXXXX`). Sin ASIN enlaza a una búsqueda en Amazon.es: funciona, pero convierte peor.
-- Imágenes: ponlas en `public/img/` y usa `image: /img/foto.jpg` (1200 px de ancho o más). **Sin foto, Google no muestra el rich result de receta.**
+- Imágenes: ponlas en `public/img/` y usa `image: /img/foto.jpg` (1200 px de ancho o más), con `imageAlt` e `imageCredit`. **Sin foto, Google no muestra el rich result de receta.**
+- Fotos de stock: las actuales vienen de Unsplash (licencia gratuita, uso comercial) y están listadas con su autor en `scripts/fotos.json`. Para añadir una, agrega su entrada (tipo, slug, id de Unsplash, autor, alt) y ejecuta `node scripts/fotos.mjs <slug>`: descarga el WebP 1200×900 y rellena el frontmatter. Con el tiempo, sustitúyelas por fotos propias (mejor para E-E-A-T).
 
 ## Lanzamiento (checklist)
 

@@ -36,6 +36,15 @@ export const isoDuration = (m: number) => `PT${m}M`;
 const porFecha = <T extends { data: { fecha: Date } }>(a: T, b: T) => b.data.fecha.getTime() - a.data.fecha.getTime();
 export const getRecetas = async () => (await getCollection('recetas')).sort(porFecha);
 export const getRutinas = async () => (await getCollection('rutinas')).sort(porFecha);
+export const getGuias = async () => (await getCollection('guias')).sort(porFecha);
+
+// Reparto de calorías por macro (4/4/9 kcal por gramo), en % enteros que suman 100.
+export function macroPct({ proteina, carbs, grasa }: { proteina: number; carbs: number; grasa: number }) {
+  const kp = proteina * 4, kc = carbs * 4, kf = grasa * 9;
+  const total = kp + kc + kf || 1;
+  const p = Math.round((kp / total) * 100), c = Math.round((kc / total) * 100);
+  return { p, c, f: 100 - p - c };
+}
 
 // Los cruces receta↔rutina se declaran en un solo lado; aquí se unen ambos sentidos.
 export async function rutinasDeReceta(receta: CollectionEntry<'recetas'>) {

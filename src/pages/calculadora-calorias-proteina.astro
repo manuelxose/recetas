@@ -1,0 +1,167 @@
+---
+import Base from '../layouts/Base.astro';
+import RecipeCard from '../components/RecipeCard.astro';
+import Faq from '../components/Faq.astro';
+import Icon from '../components/Icon.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getRecetas } from '../lib/site';
+import { ACTIVIDAD, OBJETIVO } from '../lib/calc';
+import { breadcrumbLd, faqLd } from '../lib/jsonld';
+
+const altas = (await getRecetas()).filter((r) => r.data.proteina >= 30).slice(0, 3);
+const faq = [
+  { q: '¿Qué fórmula usa esta calculadora de calorías?', a: 'Usa la ecuación de Mifflin-St Jeor, la que mejor estima el metabolismo basal en adultos según los estudios comparativos. Después multiplica ese valor por un factor de actividad para obtener tus calorías de mantenimiento y aplica un ajuste según tu objetivo.' },
+  { q: '¿Cuántas calorías tengo que quitar para perder grasa?', a: 'Un déficit de alrededor del 20 % sobre tu mantenimiento permite perder grasa a buen ritmo (en torno al 0,5-1 % del peso corporal por semana) sin perder demasiado músculo ni rendimiento. Déficits mayores son difíciles de sostener.' },
+  { q: '¿Cuánta proteína necesito al día si entreno?', a: 'Entre 1,6 y 2,2 g por kilo de peso corporal al día. La calculadora usa 1,6 g/kg para mantener, 1,8 g/kg para ganar músculo y 2 g/kg en déficit, porque comer más proteína cuando comes menos ayuda a conservar la masa muscular.' },
+  { q: '¿Es exacto el resultado?', a: 'Es una estimación con un margen de error de en torno al 10 %. Úsalo como punto de partida: pésate durante 2-3 semanas y, si tu peso no evoluciona como esperas, ajusta 100-200 kcal arriba o abajo.' },
+  { q: '¿Sirve para menores o embarazadas?', a: 'No. La fórmula está pensada para adultos sanos. En el embarazo, la lactancia, en menores de 18 años o con cualquier condición médica, las necesidades las debe valorar un profesional sanitario.' },
+];
+---
+<Base
+  title="Calculadora de calorías y proteína diaria"
+  description="Calcula gratis cuántas calorías y cuánta proteína necesitas al día para perder grasa, mantener tu peso o ganar músculo, según tu edad, peso y actividad."
+  jsonLd={[breadcrumbLd([{ name: 'Inicio', path: '/' }, { name: 'Calculadora de calorías', path: '/calculadora-calorias-proteina/' }]), ...faqLd(faq)]}
+>
+  <header class="page-head" style="padding-bottom:32px">
+    <nav class="breadcrumbs" aria-label="Migas de pan" style="padding:0"><a href="/">Inicio</a><span>/</span><span>Calculadora</span></nav>
+    <h1>Calculadora de calorías y proteína</h1>
+    <p class="lead">Descubre cuántas calorías y cuánta proteína necesitas al día según tu cuerpo, tu actividad y tu objetivo. Tarda 30 segundos y no guarda tus datos.</p>
+  </header>
+
+  <div class="calc">
+    <form id="calc-form" class="panel calc-form" novalidate>
+      <fieldset>
+        <legend>Sexo</legend>
+        <div class="seg">
+          <label><input type="radio" name="sexo" value="mujer" checked /><span>Mujer</span></label>
+          <label><input type="radio" name="sexo" value="hombre" /><span>Hombre</span></label>
+        </div>
+      </fieldset>
+      <div class="row3">
+        <label class="field"><span>Edad</span><input name="edad" type="number" inputmode="numeric" min="15" max="90" value="32" required /><small>años</small></label>
+        <label class="field"><span>Peso</span><input name="peso" type="number" inputmode="decimal" min="35" max="250" step="0.1" value="62" required /><small>kg</small></label>
+        <label class="field"><span>Altura</span><input name="altura" type="number" inputmode="numeric" min="130" max="230" value="165" required /><small>cm</small></label>
+      </div>
+      <label class="field full"><span>Actividad</span>
+        <select name="actividad">{Object.entries(ACTIVIDAD).map(([k, v]) => <option value={k} selected={k === 'ligero'}>{v.label}</option>)}</select>
+      </label>
+      <fieldset>
+        <legend>Objetivo</legend>
+        <div class="seg seg3">
+          {Object.entries(OBJETIVO).map(([k, v]) => <label><input type="radio" name="objetivo" value={k} checked={k === 'mantener'} /><span>{v.label}</span></label>)}
+        </div>
+      </fieldset>
+    </form>
+
+    <section class="panel calc-out nutri" aria-live="polite" aria-labelledby="res-h">
+      <h2 id="res-h">Tu resultado</h2>
+      <div id="calc-ok">
+        <p class="note" style="margin:0 0 4px">Calorías al día</p>
+        <div class="kcal"><strong id="o-kcal" class="num">—</strong><span>kcal</span></div>
+        <div class="macros" style="height:10px;border-radius:5px"><span class="p" id="b-p"></span><span class="c" id="b-c"></span><span class="f" id="b-f"></span></div>
+        <dl>
+          <div><dt><i style="background:var(--m-prot)"></i>Proteína</dt><dd><span id="o-p">—</span> g</dd></div>
+          <div><dt><i style="background:var(--m-carb)"></i>Hidratos</dt><dd><span id="o-c">—</span> g</dd></div>
+          <div><dt><i style="background:var(--m-fat)"></i>Grasa</dt><dd><span id="o-f">—</span> g</dd></div>
+        </dl>
+        <dl class="extra num">
+          <div><dt>Metabolismo basal</dt><dd><span id="o-bmr">—</span> kcal</dd></div>
+          <div><dt>Mantenimiento</dt><dd><span id="o-mant">—</span> kcal</dd></div>
+        </dl>
+        <p class="note" id="o-hint"></p>
+      </div>
+      <p id="calc-err" class="warn" hidden><Icon name="alert" size={18} /><span>Revisa los datos: edad entre 15 y 90 años, peso entre 35 y 250 kg y altura entre 130 y 230 cm.</span></p>
+    </section>
+  </div>
+
+  <AdSlot />
+
+  <div class="layout" style="margin-top:64px">
+    <article class="prose">
+      <h2>Cómo se calculan tus calorías</h2>
+      <p>El cálculo tiene tres pasos. Primero estimamos tu <strong>metabolismo basal</strong>, la energía que gasta tu cuerpo en reposo para mantenerse vivo, con la ecuación de Mifflin-St Jeor:</p>
+      <ul>
+        <li>Hombres: 10 × peso (kg) + 6,25 × altura (cm) − 5 × edad + 5</li>
+        <li>Mujeres: 10 × peso (kg) + 6,25 × altura (cm) − 5 × edad − 161</li>
+      </ul>
+      <p>Después lo multiplicamos por un <strong>factor de actividad</strong> (de 1,2 si no haces ejercicio a 1,9 si entrenas a diario y tienes un trabajo físico). El resultado son tus calorías de mantenimiento: lo que puedes comer sin ganar ni perder peso.</p>
+      <p>Por último aplicamos tu <strong>objetivo</strong>: un 20 % menos para perder grasa o un 10 % más para ganar músculo. Un superávit pequeño es suficiente para construir músculo sin acumular grasa de más.</p>
+      <h2>Cómo se reparten los macronutrientes</h2>
+      <p>La <strong>proteína</strong> se calcula por kilo de peso, porque es lo que necesita tu músculo: 1,6 g/kg para mantener, 1,8 g/kg para ganar músculo y 2 g/kg cuando estás en déficit. Las <strong>grasas</strong> son el 25 % de las calorías, suficiente para el equilibrio hormonal. El resto de calorías van a <strong>hidratos de carbono</strong>, el combustible del entrenamiento.</p>
+      <p>Si quieres profundizar, lee nuestra guía sobre <a href="/guias/cuanta-proteina-necesito/">cuánta proteína necesitas al día</a> y la de <a href="/guias/que-comer-despues-de-entrenar/">qué comer después de entrenar</a>.</p>
+      <h2>Cómo usar el resultado</h2>
+      <p>Reparte la proteína en 3-5 comidas de 25-40 g cada una: es más fácil de cumplir y aprovechas mejor cada toma. Pésate 2-3 veces por semana a la misma hora y mira la media semanal. Si en tres semanas no cambia en la dirección que buscas, ajusta 100-200 kcal.</p>
+    </article>
+    <aside class="side">
+      <div class="panel">
+        <h2>Recetas con más de 30 g de proteína</h2>
+        <div style="display:grid;gap:32px">{altas.map((r) => <RecipeCard receta={r} />)}</div>
+      </div>
+    </aside>
+  </div>
+
+  <section><Faq items={faq} /></section>
+</Base>
+
+<script>
+  import { calcular, type Datos } from '../lib/calc';
+  const form = document.getElementById('calc-form') as HTMLFormElement;
+  const $ = (id: string) => document.getElementById(id)!;
+  const fmt = (n: number) => n.toLocaleString('es-ES');
+  const hints = {
+    perder: 'Con un déficit del 20 %: si en 3 semanas tu peso no baja, quita 150 kcal.',
+    mantener: 'Si tu peso cambia más de 1 kg en un mes, ajusta 150 kcal.',
+    ganar: 'Con un superávit del 10 %: busca ganar 0,25-0,5 kg al mes.',
+  } as const;
+  function update() {
+    const f = new FormData(form);
+    const d = {
+      sexo: f.get('sexo'), objetivo: f.get('objetivo'), actividad: f.get('actividad'),
+      edad: Number(f.get('edad')), peso: Number(String(f.get('peso')).replace(',', '.')), altura: Number(f.get('altura')),
+    } as Datos;
+    const r = calcular(d);
+    $('calc-ok').hidden = !r;
+    $('calc-err').hidden = !!r;
+    if (!r) return;
+    $('o-kcal').textContent = fmt(r.kcal);
+    $('o-p').textContent = String(r.proteina);
+    $('o-c').textContent = String(r.carbs);
+    $('o-f').textContent = String(r.grasa);
+    $('o-bmr').textContent = fmt(r.bmr);
+    $('o-mant').textContent = fmt(r.mantenimiento);
+    const total = r.proteina * 4 + r.carbs * 4 + r.grasa * 9;
+    $('b-p').style.width = `${(r.proteina * 400) / total}%`;
+    $('b-c').style.width = `${(r.carbs * 400) / total}%`;
+    $('b-f').style.width = `${(r.grasa * 900) / total}%`;
+    $('o-hint').textContent = hints[d.objetivo];
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('submit', (e) => e.preventDefault());
+  update();
+</script>
+
+<style>
+  .calc { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px; align-items: start; }
+  .calc-form { display: grid; gap: 24px; padding: 32px; }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  legend, .field > span { font-size: 14px; font-weight: 500; margin-bottom: 8px; display: block; }
+  .seg { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; background: var(--raised); border-radius: var(--r-md); }
+  .seg3 { grid-template-columns: repeat(3, 1fr); }
+  .seg label { position: relative; }
+  .seg input { position: absolute; opacity: 0; inset: 0; }
+  .seg span { display: grid; place-items: center; height: 40px; padding: 0 8px; border-radius: var(--r-sm); font-size: 14px; font-weight: 500; color: var(--ink-2); cursor: pointer; text-align: center; transition: background-color 160ms var(--ease), color 160ms var(--ease); }
+  .seg input:checked + span { background: var(--card); color: var(--ink); box-shadow: var(--shadow-sm); }
+  .seg input:focus-visible + span { outline: 2px solid var(--accent); }
+  .row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .field { position: relative; display: block; }
+  .field input, .field select { width: 100%; height: 48px; padding: 0 44px 0 14px; border-radius: var(--r-md); border: 1px solid rgb(31 27 22 / 0.14); background: var(--card); font: 500 16px var(--font-sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .field select { padding-right: 14px; }
+  .field input:focus, .field select:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: transparent; }
+  .field small { position: absolute; right: 14px; bottom: 15px; font-size: 13px; color: var(--muted); pointer-events: none; }
+  .calc-out { position: sticky; top: 88px; padding: 32px; }
+  .calc-out .kcal strong { font-size: 56px; }
+  .extra { grid-template-columns: 1fr 1fr !important; padding-top: 16px; margin-top: 20px !important; border-top: 1px solid var(--line); }
+  .extra dd { font-size: 17px !important; }
+  @media (max-width: 860px) { .calc { grid-template-columns: 1fr; } .calc-out { position: static; } .calc-form, .calc-out { padding: 24px; } }
+  @media (max-width: 480px) { .row3 { grid-template-columns: 1fr 1fr; } .seg3 span { font-size: 13px; } }
+</style>

@@ -6,8 +6,11 @@ import RoutineCard from '../../components/RoutineCard.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import AffiliateLink from '../../components/AffiliateLink.astro';
 import Newsletter from '../../components/Newsletter.astro';
+import Faq from '../../components/Faq.astro';
+import Photo from '../../components/Photo.astro';
+import Icon from '../../components/Icon.astro';
 import { getRutinas, recetasDeRutina } from '../../lib/site';
-import { exercisePlanLd, breadcrumbLd } from '../../lib/jsonld';
+import { exercisePlanLd, breadcrumbLd, faqLd } from '../../lib/jsonld';
 
 export async function getStaticPaths() {
   return (await getRutinas()).map((rutina) => ({ params: { slug: rutina.id }, props: { rutina } }));
@@ -17,69 +20,77 @@ const { rutina } = Astro.props;
 const d = rutina.data;
 const { Content } = await render(rutina);
 const recetas = await recetasDeRutina(rutina);
-const otras = (await getRutinas()).filter((r) => r.id !== rutina.id).slice(0, 3);
+const otras = (await getRutinas()).filter((r) => r.id !== rutina.id).slice(0, 4);
+const series = d.ejercicios.reduce((n, e) => n + e.series, 0);
 ---
 <Base
   title={d.title}
   description={d.description}
+  image={d.image}
   type="article"
-  jsonLd={[exercisePlanLd(rutina), breadcrumbLd([{ name: 'Inicio', path: '/' }, { name: 'Rutinas', path: '/rutinas/' }, { name: d.title, path: `/rutinas/${rutina.id}/` }])]}
+  jsonLd={[exercisePlanLd(rutina), breadcrumbLd([{ name: 'Inicio', path: '/' }, { name: 'Rutinas', path: '/rutinas/' }, { name: d.title, path: `/rutinas/${rutina.id}/` }]), ...faqLd(d.faq)]}
 >
-  <nav class="breadcrumbs" aria-label="Migas de pan"><a href="/">Inicio</a> › <a href="/rutinas/">Rutinas</a></nav>
-  <h1>{d.title}</h1>
-  <p class="lead">{d.description}</p>
+  <nav class="breadcrumbs" aria-label="Migas de pan"><a href="/">Inicio</a><span>/</span><a href="/rutinas/">Rutinas</a></nav>
 
-  <dl class="facts">
-    <div><dt>Duración</dt><dd>{d.duracionMin} min</dd></div>
-    <div><dt>Nivel</dt><dd>{d.nivel}</dd></div>
-    <div><dt>Lugar</dt><dd>{d.lugar}</dd></div>
-    <div><dt>Ejercicios</dt><dd>{d.ejercicios.length}</dd></div>
-  </dl>
-  <p class="warn">Antes de empezar un programa de ejercicio, consulta con un profesional sanitario si tienes alguna lesión o condición médica. Para si sientes dolor.</p>
+  <header class="entry-head">
+    <div class="text">
+      <span class="kicker">Rutina · {d.lugar}</span>
+      <h1>{d.title}</h1>
+      <p class="lead">{d.description}</p>
+      <dl class="facts">
+        <div><dt><Icon name="clock" size={16} />Duración</dt><dd>{d.duracionMin} min</dd></div>
+        <div><dt><Icon name="level" size={16} />Nivel</dt><dd>{d.nivel}</dd></div>
+        <div><dt><Icon name="home" size={16} />Lugar</dt><dd>{d.lugar}</dd></div>
+        <div><dt><Icon name="activity" size={16} />Series</dt><dd>{series}</dd></div>
+      </dl>
+    </div>
+    <Photo src={d.image} alt={d.imageAlt ?? d.title} credit={d.imageCredit} eager />
+  </header>
 
   <div class="layout">
     <article>
-      <div class="prose"><Content /></div>
-      <h2>Los ejercicios</h2>
-      <div class="table-scroll">
-        <table>
-          <thead><tr><th>Ejercicio</th><th>Series</th><th>Reps / tiempo</th><th>Descanso</th></tr></thead>
-          <tbody>
-            {d.ejercicios.map((e) => (
-              <tr>
-                <td><strong>{e.nombre}</strong>{e.nota && <><br /><span class="note">{e.nota}</span></>}</td>
-                <td>{e.series}</td>
-                <td>{e.reps ? `${e.reps} reps` : `${e.segundos} s`}</td>
-                <td>{e.descanso} s</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <h2 style="margin-bottom:24px">Los ejercicios</h2>
+      <ol class="exercises">
+        {d.ejercicios.map((e) => (
+          <li>
+            <div><h3>{e.nombre}</h3>{e.nota && <p>{e.nota}</p>}</div>
+            <div class="dose">
+              <span>{e.series} × {e.reps ? `${e.reps} reps` : `${e.segundos} s`}</span>
+              {e.descanso > 0 && <span>{e.descanso} s descanso</span>}
+            </div>
+          </li>
+        ))}
+      </ol>
       <AdSlot />
+      <div class="prose" style="margin-top:48px"><Content /></div>
+      <div style="margin-top:64px"><Faq items={d.faq} /></div>
     </article>
+
     <aside class="side">
-      <section class="box">
-        <h2>Material</h2>
+      <p class="warn"><Icon name="alert" size={18} /><span>Si tienes alguna lesión o condición médica, consulta con un profesional antes de empezar. Para si sientes dolor.</span></p>
+      <section class="panel aff" aria-labelledby="mat-h">
+        <h2 id="mat-h">Material</h2>
         {d.material.length > 0 ? (
           <>
             <ul>{d.material.map((m) => <li><AffiliateLink {...m} /></li>)}</ul>
             <p class="note">Enlaces de afiliado: si compras, recibimos una pequeña comisión sin coste para ti.</p>
           </>
-        ) : <p>No necesitas material: solo tu peso corporal.</p>}
+        ) : <p style="margin:0;color:var(--ink-2)">No necesitas material: solo tu peso corporal y un poco de espacio.</p>}
       </section>
     </aside>
   </div>
 
   {recetas.length > 0 && (
     <section>
-      <h2>Qué comer con esta rutina</h2>
+      <div class="section-head"><div><h2>Qué comer con esta rutina</h2><p>Comidas para antes y después de entrenar que encajan con este esfuerzo</p></div></div>
       <div class="grid">{recetas.map((r) => <RecipeCard receta={r} />)}</div>
     </section>
   )}
-  <Newsletter />
+
+  <section><Newsletter /></section>
+
   <section>
-    <h2>Otras rutinas</h2>
-    <div class="grid">{otras.map((r) => <RoutineCard rutina={r} />)}</div>
+    <div class="section-head"><h2>Otras rutinas</h2><a class="link-arrow" href="/rutinas/">Ver todas <Icon name="arrow" size={16} /></a></div>
+    <div class="rlist">{otras.map((r) => <RoutineCard rutina={r} />)}</div>
   </section>
 </Base>

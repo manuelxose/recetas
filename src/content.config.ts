@@ -7,6 +7,13 @@ export const NIVELES = ['principiante', 'intermedio', 'avanzado'] as const;
 
 // ASIN de Amazon.es: 10 caracteres alfanuméricos.
 const material = z.array(z.object({ nombre: z.string(), asin: z.string().regex(/^[A-Z0-9]{10}$/).optional() })).default([]);
+const faq = z.array(z.object({ q: z.string(), a: z.string() })).default([]);
+// Foto en /public/img; el crédito se muestra bajo la imagen (Unsplash/Pexels lo agradecen y da confianza).
+const foto = {
+  image: z.string().startsWith('/img/').optional(),
+  imageAlt: z.string().optional(),
+  imageCredit: z.object({ autor: z.string(), url: z.url() }).optional(),
+};
 
 const recetas = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/recetas' }),
@@ -26,7 +33,8 @@ const recetas = defineCollection({
     tags: z.array(z.string()).default([]),
     material,
     rutinas: z.array(reference('rutinas')).default([]),
-    image: z.string().optional(),
+    faq,
+    ...foto,
     fecha: z.coerce.date(),
   }),
 });
@@ -53,8 +61,25 @@ const rutinas = defineCollection({
       )
       .min(1),
     recetas: z.array(reference('recetas')).default([]),
+    faq,
+    ...foto,
     fecha: z.coerce.date(),
   }),
 });
 
-export const collections = { recetas, rutinas };
+const guias = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/guias' }),
+  schema: z.object({
+    title: z.string().max(70),
+    description: z.string().min(50).max(160),
+    resumen: z.string(),
+    recetas: z.array(reference('recetas')).default([]),
+    rutinas: z.array(reference('rutinas')).default([]),
+    faq,
+    ...foto,
+    fecha: z.coerce.date(),
+    actualizado: z.coerce.date().optional(),
+  }),
+});
+
+export const collections = { recetas, rutinas, guias };

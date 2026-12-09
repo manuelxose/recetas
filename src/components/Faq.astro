@@ -1,0 +1,18 @@
+---
+import Icon from './Icon.astro';
+interface Props { items: { q: string; a: string }[]; title?: string }
+const { items, title = 'Preguntas frecuentes' } = Astro.props;
+---
+{items.length > 0 && (
+  <section class="faq-section">
+    <h2 style="margin-bottom:24px">{title}</h2>
+    <div class="faq">
+      {items.map((it) => (
+        <details>
+          <summary>{it.q}<Icon name="chevron" size={18} /></summary>
+          <p>{it.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+)}

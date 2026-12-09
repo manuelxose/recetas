@@ -1,5 +1,6 @@
-# Despliega la web en el servidor Contabo (host "contabo" de ~/.ssh/config).
-# Uso: npm run deploy   (compila con npm run check, sube una release nueva y cambia el enlace "current")
+# Despliegue manual en el servidor Contabo (host "contabo" de ~/.ssh/config).
+# Lo normal es el workflow .github/workflows/deploy.yml, que despliega cada push a main; esto queda como alternativa.
+# Uso: npm run deploy   (compila con npm run check, sube una release nueva y la activa con /usr/local/bin/recetas-deploy)
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 Set-Location $root
@@ -11,25 +12,11 @@ npm run check
 if ($LASTEXITCODE) { throw 'npm run check ha fallado: no se despliega.' }
 
 $sha = (git rev-parse --short HEAD).Trim()
-$release = "/var/www/recetas/releases/$(Get-Date -Format yyyyMMddHHmmss)-$sha"
 $tar = Join-Path $env:TEMP "recetas-$sha.tar.gz"
-
 tar -czf $tar -C dist .
 scp -q $tar "contabo:/tmp/recetas-$sha.tar.gz"
 if ($LASTEXITCODE) { throw 'scp ha fallado.' }
 
-# Sube, activa de forma atómica y conserva las 5 últimas releases.
-$remote = @"
-set -e
-mkdir -p $release
-tar -xzf /tmp/recetas-$sha.tar.gz -C $release
-rm /tmp/recetas-$sha.tar.gz
-chmod -R a+rX $release
-ln -sfn $release /var/www/recetas/current.tmp
-mv -Tf /var/www/recetas/current.tmp /var/www/recetas/current
-cd /var/www/recetas/releases && ls -1t | tail -n +6 | xargs -r rm -rf
-echo "Activa: $release"
-"@
-ssh contabo ($remote -replace "`r", '')
+ssh contabo "/usr/local/bin/recetas-deploy $sha < /tmp/recetas-$sha.tar.gz; s=`$?; rm -f /tmp/recetas-$sha.tar.gz; exit `$s"
 if ($LASTEXITCODE) { throw 'La activación en el servidor ha fallado.' }
 Remove-Item $tar

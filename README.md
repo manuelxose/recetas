@@ -35,18 +35,16 @@ npm run check      # tipos + build + autocomprobación (JSON-LD, enlaces rotos)
 
 ## Despliegue (servidor Contabo + Cloudflare)
 
-La web se compila en local y se sube al VPS de Contabo, donde nginx la sirve. Cloudflare hace de DNS y proxy delante.
+nginx sirve la web desde el VPS de Contabo y Cloudflare hace de DNS y proxy delante.
 
-```powershell
-npm run deploy
-```
+**Cada push a `main` (incluido el merge de un PR) despliega solo** con `.github/workflows/deploy.yml`: `npm ci`, `npm run check` (un enlace roto o un JSON-LD inválido para el despliegue) y envío de `dist` al servidor. Allí `/usr/local/bin/recetas-deploy` (copia en `deploy/recetas-deploy.sh`) lo deja en `/var/www/recetas/releases/<fecha>-<sha>`, cambia el enlace `current` de forma atómica y conserva las 5 últimas releases. También se puede lanzar a mano desde Actions > Desplegar > Run workflow, o desde tu equipo con `npm run deploy`.
 
-`scripts/deploy.ps1` exige el árbol limpio (cada release corresponde a un commit), pasa `npm run check` (un enlace roto o un JSON-LD inválido para el despliegue), sube `dist` a `/var/www/recetas/releases/<fecha>-<sha>` por el host SSH `contabo`, cambia el enlace `current` de forma atómica y conserva las 5 últimas releases. Para volver atrás: `ssh contabo` y apunta `current` a la release anterior con `ln -sfn`.
-
-- **Variables de entorno:** las de `.env.example`, en un `.env` local (no se versiona). Se leen al compilar, así que tras cambiarlas hay que volver a desplegar.
+- **Secretos del repo:** `DEPLOY_SSH_KEY` (clave que en `authorized_keys` solo puede ejecutar `recetas-deploy`), `DEPLOY_HOST` y `DEPLOY_KNOWN_HOSTS`.
+- **Variables de entorno:** las de `.env.example`, como variables del repo (Settings > Secrets and variables > Actions > Variables) y, para `npm run deploy`, en un `.env` local. Se leen al compilar, así que tras cambiarlas hay que volver a desplegar.
+- **Volver atrás:** `ssh contabo`, `ls /var/www/recetas/releases` y apunta `current` a la release anterior con `ln -sfn`.
 - **nginx:** `deploy/nginx.conf` → `/etc/nginx/sites-enabled/recetasyejercicio.com.conf` y `deploy/recetas_headers.conf` → `/etc/nginx/snippets/`. HTTP y `www` redirigen (301) a `https://recetasyejercicio.com`, `/_astro/` es inmutable un año e `/img/` una semana. Tras editarlos: súbelos, `nginx -t` y `systemctl reload nginx`.
 - **Certificado:** Let's Encrypt por webroot (`/var/www/letsencrypt`), renovación automática con recarga de nginx.
-- **Cloudflare:** zona `recetasyejercicio.com` con A `@` y `www` → `109.123.248.164` (con proxy), SSL "Full (strict)" y Email Routing activo (sin reglas: añade direcciones de destino en Correo electrónico > Email Routing). Nameservers en Namecheap: `celeste.ns.cloudflare.com` y `cullen.ns.cloudflare.com`.
+- **Cloudflare:** zona `recetasyejercicio.com` con A `@` y `www` → IP del VPS (con proxy), SSL "Full (strict)" y Email Routing activo (sin reglas: añade direcciones de destino en Correo electrónico > Email Routing). Nameservers en Namecheap: `celeste.ns.cloudflare.com` y `cullen.ns.cloudflare.com`.
 
 Tras cada cambio de plantilla, comprueba una receta en la [prueba de resultados enriquecidos](https://search.google.com/test/rich-results).
 

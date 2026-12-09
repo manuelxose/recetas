@@ -10,7 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "test": "node --test src/lib/calc.test.ts",
-    "check": "npm test && astro check && astro build && node scripts/check-dist.mjs"
+    "check": "npm test && astro check && astro build && node scripts/check-dist.mjs",
+    "deploy": "pwsh -NoProfile -File scripts/deploy.ps1"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",

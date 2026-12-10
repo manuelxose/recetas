@@ -148,7 +148,7 @@ section + section { margin-top: 96px; }
 
 .layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 64px; align-items: start; }
 .layout .side { position: sticky; top: 88px; display: grid; gap: 16px; }
-@media (max-width: 960px) { .layout { grid-template-columns: 1fr; gap: 40px; } .layout .side { position: static; } .layout .first-mobile { order: -1; } }
+@media (max-width: 960px) { .layout { grid-template-columns: minmax(0, 1fr); gap: 40px; } .layout .side { position: static; } .layout .first-mobile { order: -1; } }
 
 .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 24px; }
 .panel h2 { font-size: 22px; margin-bottom: 16px; }
@@ -188,6 +188,8 @@ section + section { margin-top: 96px; }
 .prose li { margin-bottom: 8px; }
 .prose strong { font-weight: 600; }
 .prose table { margin: 24px 0; font-size: 15px; }
+/* Las tablas de Markdown no llevan .table-scroll: en móvil se desplazan ellas, no la página. */
+@media (max-width: 640px) { .prose table { display: block; overflow-x: auto; } }
 .prose blockquote { margin: 24px 0; padding: 4px 0 4px 20px; border-left: 2px solid var(--accent); color: var(--ink-2); }
 .prose > :first-child { margin-top: 0; }
 

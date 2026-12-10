@@ -52,6 +52,10 @@ faq:
   - q: ¿Para qué sirve el cacao en el chili?
     a: Una pequeña cantidad de cacao puro aporta profundidad y un ligero amargor que equilibra la acidez del tomate y el picante, sin que sepa a chocolate. Es un truco habitual en muchas recetas tradicionales.
 fecha: 2026-12-10
+image: /img/chili-con-carne-saludable.webp
+imageAlt: "Cuenco de chili con carne con yogur, cilantro y lima"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El **chili con carne** es uno de esos platos que reconfortan: un guiso espeso, especiado y lleno de sabor, perfecto para los días fríos y para cocinar en cantidad. Aunque a menudo se asocia a la comida rápida tex-mex, en realidad es un plato muy nutritivo si se prepara con carne magra, muchas legumbres y verduras.

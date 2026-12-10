@@ -38,6 +38,10 @@ faq:
   - q: ¿Puedo hacerlo sin lácteos?
     a: Sí. Usa bebida de soja y yogur de soja natural. La proteína bajará un poco; puedes compensarlo con media medida de proteína vegetal en polvo.
 fecha: 2026-12-10
+image: /img/pudding-chia-cacao.webp
+imageAlt: "Vaso de pudding de chía y cacao con frambuesas"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Si te gustan los postres de chocolate pero quieres desayunar algo nutritivo, este **pudding de chía y cacao proteico** es para ti. Tiene una textura cremosa parecida a unas natillas, un sabor intenso a chocolate y, sin embargo, no lleva azúcar añadido y aporta 18 g de proteína por ración. Y lo mejor: no hay que cocinar nada.

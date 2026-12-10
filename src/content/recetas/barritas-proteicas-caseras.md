@@ -39,6 +39,10 @@ faq:
   - q: ¿Sirven como sustituto de una comida?
     a: No. Son un tentempié de unas 200 kcal. Les faltan verduras, volumen y micronutrientes para reemplazar una comida completa.
 fecha: 2026-12-10
+image: /img/barritas-proteicas-caseras.webp
+imageAlt: "Barritas caseras de avena, dátiles y crema de cacahuete"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Las **barritas proteicas** son uno de los productos estrella de los pasillos de nutrición deportiva. Son cómodas, caben en cualquier bolsa y prometen mucha proteína. El problema llega al darles la vuelta: listas de ingredientes larguísimas, jarabes, polialcoholes que a algunas personas les sientan fatal y un precio que puede rondar los 2 o 3 euros por unidad.

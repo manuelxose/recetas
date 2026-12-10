@@ -45,6 +45,10 @@ faq:
   - q: ¿Qué lechuga es mejor?
     a: La lechuga romana es la tradicional porque sus hojas son crujientes y aguantan bien la salsa. Los cogollos también funcionan muy bien.
 fecha: 2026-12-10
+image: /img/ensalada-cesar-ligera.webp
+imageAlt: "Ensalada César con pollo a la plancha, picatostes y parmesano"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La **ensalada César** es una de las ensaladas más famosas del mundo y una de las favoritas en cualquier carta de restaurante. Pero también es una de las más engañosas: con su salsa a base de aceite, yema y queso, los picatostes fritos y el pollo empanado que a veces la acompaña, puede superar fácilmente las 800 kcal. Muchas personas la piden pensando que es una opción ligera y se llevan una sorpresa.

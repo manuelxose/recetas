@@ -47,6 +47,10 @@ faq:
   - q: ¿Puedo hacerla vegetariana?
     a: Sí. Sustituye el pollo por más garbanzos, tofu a la plancha o huevo cocido. Con 200 g de garbanzos y 2 huevos, mantendrás unos 30 g de proteína por ración.
 fecha: 2026-12-10
+image: /img/ensalada-quinoa-pollo.webp
+imageAlt: "Ensalada de quinoa con pollo, garbanzos, pepino, tomate y feta"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Las ensaladas tienen fama de ser un plato ligero que te deja con hambre a las dos horas. Esta **ensalada de quinoa con pollo** es justo lo contrario: un plato único completo, con proteína, hidratos de calidad, grasas saludables y mucha verdura, que te mantiene saciado durante horas. Y además aguanta perfectamente en un táper, así que es ideal para llevar al trabajo.

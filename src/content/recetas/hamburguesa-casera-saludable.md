@@ -49,6 +49,10 @@ faq:
   - q: ¿Una hamburguesa puede ser saludable?
     a: Sí. Una hamburguesa casera de carne magra con pan integral y verduras es una comida equilibrada con mucha proteína. Lo que suele hacerla poco saludable son las patatas fritas, las salsas y el pan refinado que la acompañan.
 fecha: 2026-12-10
+image: /img/hamburguesa-casera-saludable.webp
+imageAlt: "Hamburguesa de ternera en pan integral con lechuga y tomate"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Las hamburguesas tienen fama de comida basura, pero la culpa no es de la hamburguesa en sí, sino de cómo se prepara y con qué se acompaña. Una **hamburguesa casera** con carne magra de calidad, pan integral, verduras frescas y una salsa ligera es una comida completa, con mucha proteína, que puede formar parte perfectamente de una dieta saludable.

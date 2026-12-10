@@ -40,6 +40,10 @@ faq:
   - q: ¿Con cebolla o sin cebolla?
     a: Es el debate eterno. Con cebolla queda más dulce y jugosa; sin cebolla, el sabor de la patata y el huevo es más puro. La receta funciona igual de bien de las dos formas.
 fecha: 2026-12-10
+image: /img/tortilla-de-patatas-al-horno.webp
+imageAlt: "Tortilla de patatas al horno con una porción cortada"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La **tortilla de patatas** es probablemente el plato más emblemático de la cocina española, y también uno de los más debatidos: con cebolla o sin cebolla, cuajada o jugosa... En lo que todo el mundo coincide es en que la receta tradicional lleva una buena cantidad de aceite para confitar las patatas, lo que la convierte en un plato bastante calórico.

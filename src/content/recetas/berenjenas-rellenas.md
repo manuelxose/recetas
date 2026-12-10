@@ -46,6 +46,10 @@ faq:
   - q: ¿Se pueden congelar?
     a: Sí, una vez rellenas y sin gratinar. Congélalas hasta 3 meses y gratínalas directamente desde congeladas, añadiendo 15-20 minutos al horneado.
 fecha: 2026-12-10
+image: /img/berenjenas-rellenas.webp
+imageAlt: "Berenjenas rellenas de carne y verduras, gratinadas"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Las **berenjenas rellenas** son uno de esos platos de toda la vida que nunca pasan de moda: barcas de berenjena tierna llenas de un sofrito de carne, verduras y tomate, gratinadas con queso hasta que se dora por encima. Son vistosas, sabrosas y mucho más ligeras de lo que parecen, siempre que no se frían las berenjenas ni se abuse de la bechamel y el queso.

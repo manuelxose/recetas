@@ -49,6 +49,10 @@ faq:
   - q: ¿Puedo hacerla con bechamel?
     a: Sí. Puedes preparar una bechamel ligera con leche semidesnatada, una cucharada de maicena y nuez moscada, sin mantequilla. El requesón aporta más proteína.
 fecha: 2026-12-10
+image: /img/lasana-de-calabacin.webp
+imageAlt: "Porción de lasaña de calabacín con carne y queso gratinado"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La lasaña es uno de los platos más queridos de la cocina italiana, pero también uno de los más contundentes: capas de pasta, salsa boloñesa grasa, bechamel con mantequilla y mucho queso. Una ración puede superar fácilmente las 700 kcal.

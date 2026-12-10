@@ -45,6 +45,10 @@ faq:
   - q: ¿Cómo le añado proteína para que sea una cena completa?
     a: Acompáñala de un huevo poché, pollo desmenuzado, gambas salteadas, garbanzos tostados o queso fresco. También puedes triturarla con alubias blancas cocidas.
 fecha: 2026-12-10
+image: /img/crema-de-calabaza.webp
+imageAlt: "Crema de calabaza con yogur y semillas de calabaza"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Pocas cosas apetecen tanto en otoño e invierno como un plato de **crema de calabaza** caliente: suave, dulce, reconfortante y con un color naranja que alegra cualquier cena. Es uno de los platos más sencillos que existen y, bien hecho, no necesita nata ni mantequilla para quedar increíblemente cremoso.

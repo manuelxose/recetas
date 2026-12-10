@@ -38,6 +38,10 @@ faq:
   - q: ¿Sirve como sustituto de una comida?
     a: Como recurso puntual puedes completarlo con avena y frutos secos. De forma habitual no, porque le faltan verduras, fibra y variedad.
 fecha: 2026-12-10
+image: /img/batido-proteico-fresa.webp
+imageAlt: "Vaso de batido de fresa junto a fresas frescas"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 De todos los sabores de batido, el de **fresa** es el que más pierde en su versión industrial. Lo que suele venir en botella es leche con azúcar, aroma y colorante, y a veces una cantidad simbólica de fruta. Hecho en casa, con fresas de verdad, es otra bebida: fresca, ligeramente ácida y con ese color rosa pálido que no necesita ayuda.

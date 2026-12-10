@@ -40,6 +40,10 @@ faq:
   - q: ¿Las crepes de avena sirven para rellenos salados?
     a: Sí. Elimina la canela y añade una pizca de pimienta o hierbas secas a la masa. Quedan perfectas con jamón, queso, espinacas, champiñones, pollo o salmón.
 fecha: 2026-12-10
+image: /img/crepes-de-avena.webp
+imageAlt: "Crepes de avena dobladas con queso fresco y fresas"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Las crepes son uno de esos platos que parecen complicados pero que, una vez les pillas el truco, se hacen en un momento. Estas **crepes de avena** sustituyen la harina de trigo por copos de avena triturados y combinan huevo entero con claras para conseguir una masa fina, flexible y mucho más rica en proteína que la receta tradicional.

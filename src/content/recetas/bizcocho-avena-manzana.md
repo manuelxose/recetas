@@ -45,6 +45,10 @@ faq:
   - q: ¿Se puede congelar?
     a: Sí. Córtalo en porciones, envuélvelas una a una y congélalas hasta 3 meses. Descongélalas en la nevera o 30 segundos en el microondas.
 fecha: 2026-12-10
+image: /img/bizcocho-avena-manzana.webp
+imageAlt: "Bizcocho de avena con láminas de manzana por encima"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Un buen bizcocho casero no necesita un vaso entero de azúcar. Este **bizcocho de avena y manzana** se endulza únicamente con fruta, sustituye la harina de trigo por copos de avena triturados y se mantiene jugoso durante cuatro o cinco días, algo poco habitual en la repostería sin azúcar.

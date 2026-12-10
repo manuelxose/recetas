@@ -46,6 +46,10 @@ faq:
   - q: ¿Con qué se acompaña el pisto?
     a: Con huevo frito o escalfado, con pan para mojar, con arroz blanco, con patatas asadas o como guarnición de carnes y pescados. También es un relleno perfecto para empanadas y tostas.
 fecha: 2026-12-10
+image: /img/pisto-con-huevo.webp
+imageAlt: "Pisto de verduras con huevos en una cazuela"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El **pisto** es uno de los platos de verduras más emblemáticos de la cocina española, sobre todo en La Mancha. Calabacín, pimientos, cebolla, tomate y, en muchas casas, berenjena, cocinados lentamente en aceite de oliva hasta formar una especie de guiso meloso y lleno de sabor. Coronado con un huevo, se convierte en una comida o cena completa, sencilla y reconfortante.

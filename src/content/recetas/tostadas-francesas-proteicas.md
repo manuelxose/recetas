@@ -41,6 +41,10 @@ faq:
   - q: ¿Cómo puedo endulzarlas sin azúcar?
     a: Con fruta madura por encima, canela, vainilla, un poco de miel o sirope de arce medido, o edulcorante en la mezcla de huevo si buscas reducir al máximo las calorías.
 fecha: 2026-12-10
+image: /img/tostadas-francesas-proteicas.webp
+imageAlt: "Tostadas francesas integrales con yogur y frutos rojos"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Las tostadas francesas (el *french toast* de los desayunos americanos) son prácticamente primas hermanas de nuestras torrijas: pan empapado en una mezcla de leche y huevo, cocinado hasta que se dora por fuera y queda tierno por dentro. Son un desayuno delicioso, pero en su versión tradicional suelen llevar azúcar, mantequilla abundante y siropes por encima.

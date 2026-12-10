@@ -48,6 +48,10 @@ faq:
   - q: ¿Se puede congelar la masa?
     a: Sí. Congela las bolas de masa ya levadas, envueltas en film, hasta 3 meses. Descongélalas en la nevera la noche anterior.
 fecha: 2026-12-10
+image: /img/pizza-masa-integral.webp
+imageAlt: "Pizza integral con jamón, champiñones, pimiento y rúcula"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La pizza es una de las comidas más populares del mundo, y también una de las que más asociamos a comida rápida y poco saludable. Pero eso tiene más que ver con las pizzas congeladas y de cadena, con masas refinadas, mucho queso y embutidos grasos, que con la pizza en sí. Una **pizza casera con masa integral** puede ser una comida completa, equilibrada y deliciosa.

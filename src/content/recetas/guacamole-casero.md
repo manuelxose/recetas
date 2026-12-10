@@ -39,6 +39,10 @@ faq:
   - q: ¿Se puede congelar?
     a: Se puede congelar el aguacate triturado con lima hasta 3 meses. Añade el tomate, la cebolla y el cilantro frescos después de descongelarlo.
 fecha: 2026-12-10
+image: /img/guacamole-casero.webp
+imageAlt: "Guacamole casero con tomate, cebolla y cilantro"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El **guacamole** es una de esas recetas que demuestran que cocinar bien no consiste en añadir cosas, sino en respetar las pocas que hay. Aguacate, lima, cebolla, chile, cilantro y sal. Con buenos ingredientes y diez minutos, el resultado deja en ridículo a cualquier tarrina del supermercado.

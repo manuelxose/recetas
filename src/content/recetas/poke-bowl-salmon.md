@@ -48,6 +48,10 @@ faq:
   - q: ¿Se puede preparar con antelación?
     a: Puedes cocer el arroz, preparar el aliño y cortar las verduras con hasta 2 días de antelación. El salmón crudo es mejor marinarlo y montarlo el mismo día.
 fecha: 2026-12-10
+image: /img/poke-bowl-salmon.webp
+imageAlt: "Poke bowl de salmón con arroz, aguacate, edamame y pepino"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El **poke bowl** es un plato de origen hawaiano que se ha hecho enormemente popular en todo el mundo: un bol con una base de arroz, pescado crudo marinado y una combinación de verduras, frutas y salsas. Es fresco, colorido, nutritivo y, una vez tienes los ingredientes preparados, se monta en cinco minutos.

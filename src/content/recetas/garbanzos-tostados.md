@@ -40,6 +40,10 @@ faq:
   - q: ¿Puedo usar garbanzos secos?
     a: Sí, pero hay que remojarlos y cocerlos antes. No tuestes garbanzos crudos, porque quedan durísimos y son indigestos.
 fecha: 2026-12-10
+image: /img/garbanzos-tostados.webp
+imageAlt: "Cuenco de garbanzos tostados con pimentón"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Cuando apetece algo salado y crujiente, lo habitual es acabar con una bolsa de patatas fritas en la mano. Los **garbanzos tostados** cubren ese mismo antojo con otro perfil: proteína, fibra, muy poco aceite y todo el sabor de las especias que elijas. Se hacen con un bote de garbanzos que ya tienes en la despensa y cuestan menos de un euro.

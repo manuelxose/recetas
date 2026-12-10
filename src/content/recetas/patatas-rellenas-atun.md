@@ -45,6 +45,10 @@ faq:
   - q: ¿Cuánto atún puedo comer a la semana?
     a: El atún en lata suele ser de especies pequeñas, con menos mercurio que el atún rojo. Para un adulto, 2-4 latas pequeñas a la semana es una cantidad prudente. Embarazadas y niños deben seguir las recomendaciones oficiales.
 fecha: 2026-12-10
+image: /img/patatas-rellenas-atun.webp
+imageAlt: "Patatas asadas rellenas de atún y maíz, gratinadas"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Una patata asada, abierta y rellena hasta arriba, con el queso dorado y burbujeante. Las **patatas rellenas de atún** tienen pinta de capricho, pero son una de las comidas más completas que puedes preparar después de entrenar: 62 g de hidratos para recuperar energía, **38 g de proteína** para reparar el músculo y menos de 10 g de grasa.

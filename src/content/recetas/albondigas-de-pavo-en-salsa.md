@@ -50,6 +50,10 @@ faq:
   - q: ¿Con qué se acompañan?
     a: Con arroz, pasta integral, puré de patata, cuscús o simplemente con pan para mojar en la salsa. Para una versión ligera, sírvelas con verduras al vapor o espaguetis de calabacín.
 fecha: 2026-12-10
+image: /img/albondigas-de-pavo-en-salsa.webp
+imageAlt: "Albóndigas de pavo en salsa de tomate con perejil"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Las albóndigas en salsa son uno de los platos más queridos de la cocina casera española. Recuerdan a la comida de las abuelas, gustan a niños y adultos, y son perfectas para preparar en cantidad. El problema es que la receta tradicional suele llevar carne picada grasa, se fríen en aceite abundante y se rebozan en harina.

@@ -48,6 +48,10 @@ faq:
   - q: ¿Cómo espeso el caldo sin harina?
     a: Aplasta con un tenedor unas cucharadas de alubias y patata contra el borde de la cazuela y remueve. El almidón espesará el caldo de forma natural.
 fecha: 2026-12-10
+image: /img/alubias-blancas-con-verduras.webp
+imageAlt: "Plato de alubias blancas guisadas con zanahoria, pimiento y espinacas"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Los guisos de alubias son parte de la cocina de cuchara de toda la vida: fabada, judías con chorizo, alubias de Tolosa, potaje... Platos reconfortantes y sabrosos que, sin embargo, suelen ir acompañados de embutidos y tocino que disparan las calorías y la grasa saturada. La buena noticia es que las alubias son deliciosas por sí solas, y con un buen sofrito de verduras no echarás nada de menos.

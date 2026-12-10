@@ -45,6 +45,10 @@ faq:
   - q: ¿La granola casera engorda?
     a: Es un alimento calórico por los frutos secos y la avena, unas 240 kcal por ración de 50 g. Bien medida es un desayuno muy completo; el problema suele ser servirse cantidades mucho mayores.
 fecha: 2026-12-10
+image: /img/granola-casera-sin-azucar.webp
+imageAlt: "Granola casera con almendras, nueces y semillas"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La granola es uno de esos alimentos que parecen saludables pero que, en su versión comercial, esconden mucho azúcar. Muchas granolas del supermercado llevan entre 15 y 25 g de azúcar por cada 100 g, en forma de miel, sirope, azúcar moreno o jarabe de glucosa, además de aceites de baja calidad. Esta **granola casera sin azúcar añadido** se endulza solo con plátano maduro y canela, queda igual de crujiente y te permite controlar exactamente lo que comes.

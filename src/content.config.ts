@@ -12,7 +12,8 @@ const faq = z.array(z.object({ q: z.string(), a: z.string() })).default([]);
 const foto = {
   image: z.string().startsWith('/img/').optional(),
   imageAlt: z.string().optional(),
-  imageCredit: z.object({ autor: z.string(), url: z.url() }).optional(),
+  // Sin url, el crédito se muestra tal cual («Imagen generada con IA»).
+  imageCredit: z.object({ autor: z.string(), url: z.url().optional() }).optional(),
 };
 
 const recetas = defineCollection({

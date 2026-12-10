@@ -42,6 +42,10 @@ faq:
   - q: ¿Con qué puedo acompañar este salteado?
     a: Para una cena ligera, solo o con una ensalada verde. Para más hidratos, con arroz integral, quinoa, espaguetis integrales o una rebanada de pan para mojar en el aceite.
 fecha: 2026-12-10
+image: /img/salteado-gambas-calabacin.webp
+imageAlt: "Salteado de gambas con calabacín, tomates cherry y ajo"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Si buscas una cena rápida, ligera y con mucho sabor, este **salteado de gambas y calabacín** es difícil de superar. Se prepara en menos de 20 minutos, con pocos ingredientes, y combina el sabor clásico de las gambas al ajillo con la frescura del calabacín, los tomates cherry y el limón.

@@ -37,6 +37,10 @@ faq:
   - q: ¿Cuánto dura en el congelador?
     a: Está mejor recién hecho. Aguanta unas 2 semanas, pero se endurece. Déjalo 10-15 minutos fuera antes de servir o vuelve a triturarlo.
 fecha: 2026-12-10
+image: /img/helado-de-platano.webp
+imageAlt: "Bolas de helado cremoso de plátano en un cuenco"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Parece un truco de magia: metes plátano congelado en la batidora, esperas dos minutos y sale **helado**. No un sorbete con cristales ni un batido espeso, sino una crema suave que se sirve con cuchara. Sin nata, sin yemas, sin azúcar y sin heladera.

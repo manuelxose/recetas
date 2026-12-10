@@ -46,6 +46,10 @@ faq:
   - q: ¿Cuánto dura?
     a: 2-3 días a temperatura ambiente, 5 en la nevera y 3 meses en el congelador cortado en rebanadas.
 fecha: 2026-12-10
+image: /img/banana-bread-saludable.webp
+imageAlt: "Banana bread integral cortado en rebanadas, con plátano y nueces"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El **banana bread** es la prueba de que los plátanos negros del frutero no son un problema, sino una oportunidad. Este pan dulce de origen estadounidense nació para aprovecharlos, y es tan húmedo y aromático que cuesta creer que sea una receta de sobras.

@@ -50,6 +50,10 @@ faq:
   - q: ¿Qué es el ras el hanout y con qué lo sustituyo?
     a: Es una mezcla marroquí de especias. Puedes improvisarla con comino, cilantro molido, canela, jengibre y pimentón a partes iguales, con una pizca de pimienta.
 fecha: 2026-12-10
+image: /img/cuscus-pollo-verduras.webp
+imageAlt: "Cuscús con pollo, garbanzos, calabacín y zanahoria"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Si tuviéramos que elegir un solo hidrato para los días sin tiempo, sería el cuscús. No se cuece: se cubre con caldo caliente, se tapa y en cinco minutos está listo. Con pollo dorado, verduras salteadas y especias marroquíes, se convierte en un plato único con **43 g de proteína** que se prepara en media hora y sabe a haber cocinado toda la mañana.

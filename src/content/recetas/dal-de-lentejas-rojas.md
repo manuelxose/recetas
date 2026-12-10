@@ -51,6 +51,10 @@ faq:
   - q: ¿Cuánto tiempo dura en la nevera?
     a: Aguanta 4-5 días en la nevera y hasta 3 meses en el congelador. Espesa al enfriarse, así que añade un poco de agua al recalentarlo.
 fecha: 2026-12-10
+image: /img/dal-de-lentejas-rojas.webp
+imageAlt: "Cuenco de dal de lentejas rojas con espinacas y cilantro"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El **dal** es uno de los platos más básicos y queridos de la cocina india: un guiso de legumbres especiado, cremoso y reconfortante que se come a diario en millones de hogares. Hay cientos de versiones, pero la de **lentejas rojas** es probablemente la más sencilla y rápida, porque estas lentejas no necesitan remojo y se deshacen solas en unos 15 minutos, creando una crema espesa sin necesidad de triturar.

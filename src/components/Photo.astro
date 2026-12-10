@@ -1,10 +1,10 @@
 ---
-interface Props { src?: string; alt?: string; credit?: { autor: string; url: string }; eager?: boolean; class?: string }
+interface Props { src?: string; alt?: string; credit?: { autor: string; url?: string }; eager?: boolean; class?: string }
 const { src, alt = '', credit, eager, class: cls = 'photo' } = Astro.props;
 ---
 {src && <figure style="margin:0">
   <div class={cls}>
     <img src={src} alt={alt} width="1200" height="900" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" />
   </div>
-  {credit && <figcaption class="credit">Foto: <a href={credit.url} rel="nofollow noopener" target="_blank">{credit.autor}</a></figcaption>}
+  {credit && <figcaption class="credit">{credit.url ? <>Foto: <a href={credit.url} rel="nofollow noopener" target="_blank">{credit.autor}</a></> : credit.autor}</figcaption>}
 </figure>}

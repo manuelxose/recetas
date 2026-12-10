@@ -39,6 +39,10 @@ faq:
   - q: ¿Cuánto duran?
     a: 2 días a temperatura ambiente, 5 días en la nevera y 3 meses en el congelador, en un recipiente hermético.
 fecha: 2026-12-10
+image: /img/galletas-avena-platano.webp
+imageAlt: "Galletas de avena y plátano con trozos de chocolate"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Hay recetas que se aprenden de memoria a la primera, y estas **galletas de avena y plátano** son una de ellas. Dos plátanos pasados, un bol de avena, una cucharada de crema de cacahuete y unas onzas de chocolate. Se mezclan con un tenedor, sin batidora ni balanza si no te apetece, y en 25 minutos están en la mesa.

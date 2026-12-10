@@ -47,6 +47,10 @@ faq:
   - q: ¿Por qué mis patatas quedan crudas?
     a: Normalmente por cortarlas demasiado gruesas o por amontonarlas en la bandeja. Córtalas de un grosor uniforme y repártelas en una sola capa.
 fecha: 2026-12-10
+image: /img/pollo-al-horno-con-patatas.webp
+imageAlt: "Muslos de pollo al horno con patatas, pimientos y ajo"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Pocas cosas son tan reconfortantes como el olor de un **pollo al horno con patatas** llenando la casa. Es un plato clásico de domingo, sencillo y económico, que se prepara en una sola bandeja: metes todo en el horno, esperas y sale una comida completa, con proteína, hidratos y verduras, y casi sin cacharros que fregar.

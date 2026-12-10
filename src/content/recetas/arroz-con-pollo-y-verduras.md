@@ -49,6 +49,10 @@ faq:
   - q: ¿Cuánto dura en la nevera?
     a: Aguanta 3-4 días en la nevera en recipientes herméticos. Al recalentarlo, añade un chorrito de agua o caldo para que no quede seco.
 fecha: 2026-12-10
+image: /img/arroz-con-pollo-y-verduras.webp
+imageAlt: "Arroz con pollo, judías verdes, guisantes y pimiento en la cazuela"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El **arroz con pollo y verduras** es uno de esos platos que nunca fallan: reconfortante, completo, barato y con ese sabor a cocina de casa que gusta a todo el mundo. Se prepara en una sola cazuela, aguanta perfectamente varios días en la nevera y tiene un equilibrio nutricional ideal para quien entrena: proteína del pollo, hidratos del arroz y mucha verdura.

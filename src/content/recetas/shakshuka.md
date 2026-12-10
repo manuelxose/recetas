@@ -44,6 +44,10 @@ faq:
   - q: ¿La shakshuka es picante?
     a: Puede serlo o no, según la cantidad de pimentón picante o cayena que añadas. La versión base de esta receta es suave y apta para todos los públicos.
 fecha: 2026-12-10
+image: /img/shakshuka.webp
+imageAlt: "Shakshuka con cuatro huevos, feta y perejil en la sartén"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La **shakshuka** es un plato de origen norteafricano, muy popular en Túnez, Libia, Israel y todo Oriente Medio, que consiste en huevos escalfados en una salsa especiada de tomate y pimiento. Es sencilla, económica, sabrosa y se prepara en una sola sartén. En los últimos años se ha convertido en un clásico del brunch, pero es igual de buena como cena rápida entre semana.

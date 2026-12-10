@@ -42,6 +42,10 @@ faq:
   - q: ¿Puedo hacerlo sin huevo?
     a: Es más difícil porque el huevo da estructura. Puedes probar con 3 cucharadas de lino molido mezcladas con 9 cucharadas de agua, aunque el pan quedará más denso.
 fecha: 2026-12-10
+image: /img/pan-de-avena-sin-harina.webp
+imageAlt: "Pan de avena con semillas, cortado en rebanadas"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Hacer pan casero suele asociarse a amasar, esperar horas a que suba la masa y tener cierta experiencia. Este **pan de avena sin harina** es todo lo contrario: no se amasa, no necesita levadura de panadería ni tiempos de levado, y se prepara con ingredientes que probablemente ya tienes en casa. Mezclas, viertes en un molde y al horno.

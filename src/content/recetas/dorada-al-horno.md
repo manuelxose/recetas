@@ -42,6 +42,10 @@ faq:
   - q: ¿La dorada es pescado azul o blanco?
     a: Se considera un pescado semigraso o blanco, según la clasificación. Tiene más grasa que la merluza o el bacalao, y por tanto algo más de omega 3, pero menos que el salmón o la sardina.
 fecha: 2026-12-10
+image: /img/dorada-al-horno.webp
+imageAlt: "Doradas al horno con patatas, cebolla y limón"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La **dorada al horno** es uno de los grandes clásicos de la cocina mediterránea: un pescado entero, jugoso y lleno de sabor, horneado sobre una cama de patatas y cebolla con limón, ajo y hierbas aromáticas. Es un plato sencillísimo de preparar, que queda espectacular en la mesa y que te permite comer pescado de calidad con un mínimo esfuerzo.

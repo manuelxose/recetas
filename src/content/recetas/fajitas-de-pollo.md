@@ -51,6 +51,10 @@ faq:
   - q: ¿Qué tortillas son mejores?
     a: Las de trigo integral o las de maíz. Revisa la etiqueta y elige las que tengan harina integral como primer ingrediente y pocos aditivos.
 fecha: 2026-12-10
+image: /img/fajitas-de-pollo.webp
+imageAlt: "Fajitas de pollo con pimientos, aguacate y yogur"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Las **fajitas de pollo** son una de esas comidas que convierten una cena normal en algo especial: pones la sartén humeante en el centro de la mesa, cada uno monta sus tortillas como más le gusta, y todo el mundo queda contento. Además, se preparan en 25 minutos y son mucho más saludables de lo que parece.

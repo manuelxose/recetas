@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Dirección habitual del sitemap; el de verdad lo genera Astro en sitemap-index.xml.
+     shortcut: solo enlaza sitemap-0.xml, añadir sitemap-1.xml si la web pasa de 45.000 páginas. -->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://recetasyejercicio.com/sitemap-0.xml</loc></sitemap>
+</sitemapindex>

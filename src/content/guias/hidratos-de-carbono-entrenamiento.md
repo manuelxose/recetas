@@ -21,6 +21,10 @@ faq:
   - q: ¿Qué hidratos son mejores antes de entrenar?
     a: Los de fácil digestión y bajos en fibra y grasa, como el plátano, el pan blanco con mermelada, el arroz o la avena en poca cantidad. Así tienes energía disponible sin molestias digestivas.
 fecha: 2026-12-10
+image: /img/hidratos-de-carbono-entrenamiento.webp
+imageAlt: "Arroz, pasta, patatas, avena, pan y plátanos"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Pocos nutrientes han sido tan demonizados como los hidratos de carbono. Primero fue la grasa, después el azúcar y ahora parece que el pan, el arroz y la pasta son los culpables de todos los males. Sin embargo, para cualquier persona que entrena, los hidratos son el combustible principal de los esfuerzos intensos. Comer demasiado pocos puede hacer que rindas peor, te recuperes más lento y progreses menos.

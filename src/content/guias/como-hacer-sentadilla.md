@@ -19,6 +19,10 @@ faq:
   - q: ¿Qué músculos trabaja la sentadilla?
     a: Principalmente cuádriceps y glúteos, y también aductores, isquiotibiales, gemelos, lumbares y abdominales, que estabilizan el tronco durante todo el movimiento.
 fecha: 2026-12-10
+image: /img/como-hacer-sentadilla.webp
+imageAlt: "Persona haciendo una sentadilla con barra en la posición baja"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La sentadilla es probablemente el ejercicio más completo que existe. Trabaja los músculos más grandes del cuerpo, mejora la fuerza, la potencia y la movilidad, y es un movimiento que hacemos a diario cada vez que nos sentamos y levantamos de una silla. No es casualidad que se la llame "la reina de los ejercicios".

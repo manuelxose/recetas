@@ -20,6 +20,10 @@ faq:
   - q: ¿Cuándo debo consultar al médico por retención de líquidos?
     a: Si la hinchazón aparece de forma repentina, es solo en una pierna, se acompaña de dolor, falta de aire, cambios en la orina o no desaparece, consulta con tu médico porque puede indicar un problema de salud.
 fecha: 2026-12-10
+image: /img/retencion-de-liquidos.webp
+imageAlt: "Jarra de agua con pepino y limón junto a fruta"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 "Estoy hinchada", "retengo mucho líquido", "he subido un kilo de un día para otro". La retención de líquidos es una de las quejas más habituales, especialmente entre las mujeres, y una de las principales fuentes de frustración cuando se intenta perder peso. Ves que la báscula sube de repente, aunque hayas hecho todo bien, y piensas que estás engordando.

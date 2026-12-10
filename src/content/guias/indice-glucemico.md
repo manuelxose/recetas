@@ -20,6 +20,10 @@ faq:
   - q: ¿Los deportistas deben evitar los alimentos de índice glucémico alto?
     a: No. Durante el ejercicio largo y después de entrenar, los alimentos de índice glucémico alto pueden ser útiles para aportar energía rápida y recuperar el glucógeno. Fuera de esos momentos, conviene priorizar opciones con más fibra.
 fecha: 2026-12-10
+image: /img/indice-glucemico.webp
+imageAlt: "Pan blanco y arroz blanco frente a legumbres y pan integral"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El índice glucémico es uno de esos conceptos de nutrición que todo el mundo ha oído pero pocos entienden bien. Se ha usado para clasificar los alimentos en "buenos" y "malos", para justificar dietas de moda y para demonizar alimentos como la patata, el arroz blanco o la sandía. Pero la realidad es bastante más matizada.

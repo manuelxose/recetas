@@ -21,6 +21,10 @@ faq:
   - q: ¿Cuánto tiempo puedo estar en déficit calórico?
     a: Depende de cuánto tengas que perder. Fases de 8 a 16 semanas seguidas de 2 a 4 semanas comiendo en mantenimiento funcionan bien para la mayoría y reducen la fatiga física y mental.
 fecha: 2026-12-10
+image: /img/deficit-calorico.webp
+imageAlt: "Plato con pollo, muchas verduras y una ración pequeña de arroz"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El déficit calórico es la única condición imprescindible para perder grasa. Da igual que sigas una dieta mediterránea, cetogénica, vegana o con ayuno intermitente: si pierdes grasa es porque, de media, estás consumiendo menos energía de la que gastas. Entender esto te ahorra años de dietas milagro y te permite diseñar una forma de comer que puedas mantener.

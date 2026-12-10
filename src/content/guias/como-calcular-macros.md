@@ -19,6 +19,10 @@ faq:
   - q: ¿Qué app puedo usar para contar macros?
     a: Hay muchas aplicaciones gratuitas con bases de datos de alimentos y lector de código de barras. Cualquiera sirve si registras los alimentos con cuidado, pesando en crudo y revisando que los valores sean correctos.
 fecha: 2026-12-10
+image: /img/como-calcular-macros.webp
+imageAlt: "Pollo, arroz y aguacate en cuencos junto a una báscula de cocina"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 "Contar macros" se ha convertido en una de las expresiones más habituales del mundo fitness. Pero, ¿qué son exactamente los macros? ¿Cómo se calculan? ¿Es necesario contarlos para perder grasa o ganar músculo?

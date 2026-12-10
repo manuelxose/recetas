@@ -19,6 +19,10 @@ faq:
   - q: ¿Se puede ganar músculo solo con flexiones?
     a: Sí, sobre todo al principio. Para seguir progresando necesitarás variantes más difíciles, como flexiones con pies elevados, con pausa, con mochila con peso o a una mano.
 fecha: 2026-12-10
+image: /img/como-hacer-flexiones.webp
+imageAlt: "Persona haciendo una flexión con el cuerpo recto"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Las flexiones de brazos son uno de los ejercicios más antiguos, sencillos y eficaces que existen. No necesitas material, puedes hacerlas en cualquier sitio y trabajan pecho, hombros, tríceps y core a la vez. Además, son una excelente prueba de fuerza relativa: poder hacer 20 flexiones seguidas con buena técnica es señal de una buena base física.

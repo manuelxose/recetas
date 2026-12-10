@@ -19,6 +19,10 @@ faq:
   - q: ¿Cuándo debo preocuparme por un dolor después de entrenar?
     a: Si el dolor es agudo y aparece durante el ejercicio, se localiza en una articulación, hay hinchazón importante, hematoma o la orina se vuelve muy oscura, consulta con un profesional sanitario. Eso no son agujetas.
 fecha: 2026-12-10
+image: /img/agujetas.webp
+imageAlt: "Persona sentada masajeándose el gemelo con un rodillo de espuma"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Todo el que ha empezado a entrenar, vuelto tras unas vacaciones o probado un ejercicio nuevo conoce la sensación: al día siguiente, bajar las escaleras se convierte en una odisea, sentarse en el sofá duele y levantar los brazos para peinarse parece un esfuerzo heroico. Son las agujetas, y aunque las sufrimos todos, siguen rodeadas de mitos.

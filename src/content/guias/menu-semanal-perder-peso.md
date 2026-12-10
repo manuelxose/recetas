@@ -23,6 +23,10 @@ faq:
   - q: ¿Hay que pesar la comida?
     a: No es obligatorio, pero pesar los alimentos durante las primeras semanas ayuda a aprender cómo son las raciones. Después puedes calcular a ojo con bastante precisión.
 fecha: 2026-12-10
+image: /img/menu-semanal-perder-peso.webp
+imageAlt: "Platos ligeros con verduras, pescado, legumbres y fruta"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Saber que tienes que comer menos para perder peso es fácil. Lo difícil es traducirlo a lo que pones en el plato cada día: qué desayunar, qué comer, qué cenar, qué comprar, y hacerlo sin pasar hambre ni aburrirte. Por eso un menú semanal es una de las herramientas más útiles cuando quieres adelgazar.

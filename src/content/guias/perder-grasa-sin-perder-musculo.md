@@ -21,6 +21,10 @@ faq:
   - q: ¿Hace falta tomar suplementos para conservar el músculo?
     a: No son imprescindibles. La proteína en polvo ayuda a llegar a la cantidad diaria y la creatina favorece el rendimiento en déficit, pero lo decisivo es la comida, el entreno y el descanso.
 fecha: 2026-12-10
+image: /img/perder-grasa-sin-perder-musculo.webp
+imageAlt: "Persona haciendo remo con mancuerna apoyada en un banco"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Perder peso es relativamente fácil. Perder **grasa** manteniendo el músculo ya es otra historia. La diferencia entre ambas cosas es lo que separa a quien termina una dieta con un cuerpo más firme, fuerte y definido de quien acaba más delgado pero flácido, cansado y con un metabolismo más lento.

@@ -19,6 +19,10 @@ faq:
   - q: ¿Cuánto tiempo debo esperar para entrenar después de beber?
     a: Lo ideal es esperar al menos 24 horas tras un consumo elevado. Entrenar con resaca aumenta el riesgo de lesión, empeora el rendimiento y la deshidratación puede ser peligrosa.
 fecha: 2026-12-10
+image: /img/alcohol-y-entrenamiento.webp
+imageAlt: "Copa de vino junto a unas zapatillas y una mancuerna"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Las cervezas después del partido, el vino de la cena del sábado, las copas del fin de semana. El alcohol está muy presente en nuestra vida social y, para muchas personas que entrenan, es una pregunta recurrente: ¿cuánto afecta realmente a mis resultados? ¿Echo a perder el entrenamiento de la semana con una noche de fiesta? ¿Puedo tomar una cerveza después del gimnasio?

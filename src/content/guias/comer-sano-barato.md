@@ -22,6 +22,10 @@ faq:
   - q: ¿Merece la pena comprar productos ecológicos?
     a: Desde el punto de vista nutricional, no hay diferencias relevantes. Si tienes un presupuesto ajustado, es mucho más importante comer más fruta, verdura y legumbres, sean o no ecológicas.
 fecha: 2026-12-10
+image: /img/comer-sano-barato.webp
+imageAlt: "Legumbres, huevos, verduras y arroz sobre una mesa de cocina"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Una de las excusas más habituales para no comer bien es el precio: "comer sano es caro". Es cierto que algunos productos de moda son caros (salmón salvaje, frutos rojos frescos fuera de temporada, superalimentos, productos proteicos), pero la base de una alimentación saludable está formada por algunos de los alimentos **más baratos del supermercado**.

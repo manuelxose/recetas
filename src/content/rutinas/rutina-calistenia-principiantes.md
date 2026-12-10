@@ -31,6 +31,10 @@ faq:
   - q: ¿Qué hago si llueve?
     a: En casa puedes hacer flexiones, sentadillas, plancha y remo bajo una mesa resistente. Una barra de puerta bien fijada cubre el resto.
 fecha: 2026-12-10
+image: /img/rutina-calistenia-principiantes.webp
+imageAlt: "Persona haciendo remo invertido en una barra baja del parque"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La **calistenia** consiste en entrenar la fuerza con el propio peso. Barras de parque, un banco y el suelo son todo el gimnasio que necesitas. Es gratis, está abierta las veinticuatro horas y tiene algo que engancha: cada avance es una habilidad nueva. Un día no puedes hacer una dominada y, unas semanas después, sí.

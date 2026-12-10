@@ -21,6 +21,10 @@ faq:
   - q: ¿La proteína de soja afecta a las hormonas?
     a: En las cantidades de una dieta normal, los estudios no muestran efectos negativos de la soja sobre la testosterona en hombres ni sobre las hormonas en mujeres. Es una de las mejores proteínas vegetales.
 fecha: 2026-12-10
+image: /img/dieta-vegetariana-deportistas.webp
+imageAlt: "Bol vegetariano con tofu, garbanzos, quinoa y huevo"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Cada vez más deportistas siguen una alimentación vegetariana o vegana, ya sea por motivos éticos, medioambientales o de salud. Y cada vez hay más ejemplos de atletas de élite que demuestran que se puede rendir al máximo nivel sin comer carne ni pescado.

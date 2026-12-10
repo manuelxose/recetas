@@ -19,6 +19,10 @@ faq:
   - q: ¿Press banca con barra o con mancuernas?
     a: Ambos son excelentes. La barra permite mover más peso y es más fácil de progresar en carga. Las mancuernas permiten más recorrido, trabajan cada lado por separado y suelen ser más amables con los hombros.
 fecha: 2026-12-10
+image: /img/como-hacer-press-banca.webp
+imageAlt: "Persona haciendo press banca en un rack con soportes"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El press banca es el ejercicio de tren superior más popular del gimnasio. Es la pregunta favorita de cualquier conversación de vestuario ("¿cuánto levantas en banca?") y un ejercicio excelente para desarrollar la fuerza y el tamaño del pecho, los hombros y los tríceps.

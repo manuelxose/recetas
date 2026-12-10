@@ -28,6 +28,10 @@ faq:
   - q: ¿Se gana músculo solo con una kettlebell?
     a: Sí, sobre todo al principio. Con el tiempo necesitarás más peso, más repeticiones o variantes a una mano para seguir progresando.
 fecha: 2026-12-10
+image: /img/rutina-kettlebell.webp
+imageAlt: "Persona haciendo un swing con kettlebell"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Si solo pudieras tener un trozo de hierro en casa, una kettlebell sería una gran elección. Ocupa menos que una maceta, sirve para empujar, tirar, hacer sentadillas y cargar, y permite algo que las mancuernas hacen peor: **movimientos explosivos** que ponen a trabajar la fuerza y el corazón a la vez.

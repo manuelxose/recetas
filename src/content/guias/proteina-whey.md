@@ -21,6 +21,10 @@ faq:
   - q: ¿Cuántos batidos de proteína puedo tomar al día?
     a: No hay un límite fijo, pero lo razonable es uno o dos al día. La proteína en polvo debe completar tu dieta, no sustituir comidas con alimentos que aportan fibra, vitaminas y minerales.
 fecha: 2026-12-10
+image: /img/proteina-whey.webp
+imageAlt: "Cazo con proteína en polvo junto a un vaso mezclador"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La proteína whey, o proteína de suero de leche, es el suplemento más vendido en cualquier tienda deportiva. Y tiene sentido: es una forma cómoda, rápida y relativamente barata de sumar proteína de alta calidad a tu dieta. Pero entre concentradas, aisladas, hidrolizadas, sabores, marcas y precios, elegir una puede resultar confuso.

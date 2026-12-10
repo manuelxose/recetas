@@ -20,6 +20,10 @@ faq:
   - q: ¿Cómo evito comprar comida poco saludable?
     a: Planifica el menú antes de ir, lleva una lista cerrada, no vayas con hambre y pasa más tiempo en la zona de frescos que en los pasillos de productos procesados. Si no lo compras, no lo tendrás en casa.
 fecha: 2026-12-10
+image: /img/lista-compra-saludable.webp
+imageAlt: "Bolsa de tela con verduras, fruta, huevos y pan integral"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Comer sano empieza mucho antes de cocinar: empieza en el supermercado. Lo que metes en el carro es lo que acabará en tu plato durante la semana. Si llenas la nevera de verduras, huevos, legumbres y pescado, te será fácil comer bien. Si la llenas de precocinados, galletas y refrescos, será casi imposible.

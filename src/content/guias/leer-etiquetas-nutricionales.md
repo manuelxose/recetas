@@ -18,6 +18,10 @@ faq:
   - q: ¿Qué significa light en una etiqueta?
     a: Que el producto tiene al menos un 30 % menos de calorías, grasa o azúcar que la versión original de referencia. No significa que sea saludable ni bajo en calorías, solo que tiene menos que el original.
 fecha: 2026-12-10
+image: /img/leer-etiquetas-nutricionales.webp
+imageAlt: "Persona mirando el reverso de un envase en el supermercado"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Los envases de los alimentos están diseñados para vender. Palabras como "natural", "integral", "sin azúcares añadidos", "fuente de proteínas" o "light" aparecen en letras grandes en el frontal, mientras que la información realmente importante está en letra pequeña en la parte de atrás.

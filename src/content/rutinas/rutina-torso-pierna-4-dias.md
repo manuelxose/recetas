@@ -44,6 +44,10 @@ faq:
   - q: ¿Cuánto tiempo debo seguir esta rutina?
     a: Al menos 8-12 semanas. Mientras sigas sumando peso o repeticiones no hay motivo para cambiarla.
 fecha: 2026-12-10
+image: /img/rutina-torso-pierna-4-dias.webp
+imageAlt: "Rack con barra cargada en un gimnasio"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La **rutina torso-pierna** es, para mucha gente, el punto de equilibrio perfecto. Entrenas cuatro días, descansas tres, trabajas cada músculo dos veces por semana y ninguna sesión se eterniza. Cuando una rutina de cuerpo completo se te queda corta, este suele ser el siguiente paso más sensato.

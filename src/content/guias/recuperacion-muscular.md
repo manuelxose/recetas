@@ -20,6 +20,10 @@ faq:
   - q: ¿Los días de descanso tengo que comer menos?
     a: No necesariamente. El músculo se recupera también en los días de descanso y necesita proteína y energía. Puedes reducir algo los hidratos si quieres, pero mantén la proteína igual.
 fecha: 2026-12-10
+image: /img/recuperacion-muscular.webp
+imageAlt: "Persona estirando tranquila en una esterilla en casa"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Entrenar es solo la mitad de la ecuación. El entrenamiento es el estímulo que desencadena las adaptaciones, pero esas adaptaciones (más músculo, más fuerza, más resistencia) se producen **durante la recuperación**. Si no te recuperas bien, no progresas. Y si encadenas semanas de entrenamientos duros sin descanso suficiente, puedes acabar rindiendo peor, estancado e incluso lesionado.

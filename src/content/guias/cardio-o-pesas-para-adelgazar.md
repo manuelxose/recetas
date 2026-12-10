@@ -20,6 +20,10 @@ faq:
   - q: ¿El HIIT es mejor que el cardio suave para adelgazar?
     a: El HIIT gasta más calorías por minuto y es eficiente si tienes poco tiempo, pero genera más fatiga. El cardio suave gasta menos por minuto pero se tolera mejor y se puede hacer más a menudo. Ambos funcionan si encajan en tu semana.
 fecha: 2026-12-10
+image: /img/cardio-o-pesas-para-adelgazar.webp
+imageAlt: "Zapatillas de correr y un par de mancuernas sobre el suelo"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Es uno de los grandes debates del fitness. Por un lado, el cardio de toda la vida: correr, nadar, bici, elíptica. Por otro, las pesas y el entrenamiento de fuerza, cada vez más populares y recomendados. Si tu objetivo es perder grasa, ¿en qué deberías invertir tu tiempo?

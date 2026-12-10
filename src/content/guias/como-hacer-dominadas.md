@@ -19,6 +19,10 @@ faq:
   - q: ¿Puedo hacer dominadas todos los días?
     a: No es necesario ni recomendable al principio. Dos o tres sesiones semanales con días de descanso entre medias son suficientes para progresar y dejan tiempo para que espalda, bíceps y tendones se recuperen.
 fecha: 2026-12-10
+image: /img/como-hacer-dominadas.webp
+imageAlt: "Persona haciendo una dominada en una barra"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Pocas cosas en el gimnasio dan tanta satisfacción como conseguir tu primera dominada. Es uno de esos hitos que marcan un antes y un después: colgar de una barra y subir tu propio cuerpo hasta pasar la barbilla por encima demuestra una fuerza relativa real, y además es uno de los mejores ejercicios para desarrollar la espalda y los brazos.

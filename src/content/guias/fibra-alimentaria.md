@@ -20,6 +20,10 @@ faq:
   - q: ¿Los suplementos de fibra son igual de buenos?
     a: Pueden ayudar en casos concretos como el estreñimiento, pero no sustituyen a los alimentos ricos en fibra, que además aportan vitaminas, minerales y antioxidantes.
 fecha: 2026-12-10
+image: /img/fibra-alimentaria.webp
+imageAlt: "Legumbres, pan integral, fruta, verdura y frutos secos"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La fibra es probablemente el nutriente más infravalorado de la alimentación. No aporta apenas calorías, no tiene el atractivo de la proteína ni la mala fama de los hidratos, y sin embargo influye en casi todo: en la digestión, en el hambre, en el peso, en el colesterol, en el azúcar en sangre y en la salud de tu intestino.

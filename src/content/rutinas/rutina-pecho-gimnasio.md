@@ -25,6 +25,10 @@ faq:
   - q: ¿Se puede ganar pecho sin press banca?
     a: Sí. El press con mancuernas, las máquinas convergentes, los fondos y las flexiones lastradas estimulan el pecho igual de bien si progresas en ellos.
 fecha: 2026-12-10
+image: /img/rutina-pecho-gimnasio.webp
+imageAlt: "Persona haciendo press inclinado con mancuernas"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Pocas zonas se entrenan con tantas ganas y con tan poco orden como el pecho. Lo habitual es llegar el lunes, encadenar seis presses parecidos y terminar con el hombro cargado. Esta **rutina de pecho para el gimnasio** hace lo contrario: cuatro ejercicios, doce series y una razón concreta para cada uno.

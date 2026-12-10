@@ -28,6 +28,10 @@ faq:
   - q: ¿Cuánto tarda en notarse el entrenamiento de brazos?
     a: La fuerza mejora en 3-4 semanas. Los cambios visibles suelen llegar entre los 2 y los 4 meses, según tu experiencia, tu alimentación y tu porcentaje de grasa.
 fecha: 2026-12-10
+image: /img/rutina-brazos-biceps-triceps.webp
+imageAlt: "Persona haciendo curl con barra Z"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Nadie admite que va al gimnasio por los brazos y casi todo el mundo les dedica un rato. No hay nada de malo en ello. El problema es cómo suele hacerse: diez variantes de curl, ninguna progresión y el tríceps como relleno de los últimos cinco minutos.

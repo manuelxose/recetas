@@ -21,6 +21,10 @@ faq:
   - q: ¿El entrenamiento de fuerza ayuda en la menopausia?
     a: Sí, mucho. Ayuda a conservar la masa muscular y la densidad ósea, que se pierden más rápido tras la menopausia, mejora la composición corporal y la sensibilidad a la insulina, y reduce el riesgo de caídas y fracturas.
 fecha: 2026-12-10
+image: /img/entrenamiento-de-fuerza-mujeres.webp
+imageAlt: "Mujer haciendo una sentadilla con una mancuerna en el pecho"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Durante mucho tiempo, el gimnasio estaba dividido: los hombres en la zona de pesas y las mujeres en la de cardio, las clases colectivas y las máquinas de abductores. Por suerte, eso ha cambiado. Cada vez más mujeres descubren que el entrenamiento de fuerza no solo no las convierte en culturistas, sino que es una de las mejores cosas que pueden hacer por su cuerpo, su salud y su confianza.

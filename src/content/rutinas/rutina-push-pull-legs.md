@@ -38,6 +38,10 @@ faq:
   - q: ¿Es mejor PPL o torso-pierna?
     a: Con el mismo volumen semanal, los resultados son parecidos. Elige torso-pierna si tienes 4 días y PPL si puedes entrenar 5 o 6 de forma constante.
 fecha: 2026-12-10
+image: /img/rutina-push-pull-legs.webp
+imageAlt: "Persona haciendo remo con barra inclinada en el gimnasio"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La **rutina push pull legs**, o PPL, divide el entrenamiento según lo que hace el cuerpo: empujar, tirar y mover las piernas. Es una organización lógica, fácil de recordar y muy flexible, y por eso es una de las favoritas de quienes llevan años entrenando.

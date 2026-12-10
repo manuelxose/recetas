@@ -23,6 +23,10 @@ faq:
   - q: ¿Es mejor un desayuno dulce o salado?
     a: Ambos pueden funcionar. Lo importante es que tenga proteína suficiente, algo de fibra y no esté basado en azúcar y harinas refinadas. Un porridge proteico o un yogur griego con fruta son tan válidos como unos huevos con tostada.
 fecha: 2026-12-10
+image: /img/que-desayunar-para-perder-peso.webp
+imageAlt: "Desayuno con huevos, tostada integral, yogur y fruta"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 "El desayuno es la comida más importante del día". Seguro que lo has oído muchas veces. La realidad es que no hay una comida más importante que otra: lo que importa es el conjunto del día. Pero también es cierto que **un buen desayuno puede marcar la diferencia** cuando intentas perder peso: te ayuda a llegar con menos hambre a la comida, a controlar el picoteo de media mañana y a empezar el día con energía.

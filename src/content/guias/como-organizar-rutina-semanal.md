@@ -21,6 +21,10 @@ faq:
   - q: ¿Cada cuánto hay que cambiar de rutina?
     a: No hace falta cambiar de rutina con frecuencia. Mientras sigas progresando, mantenla. Cambia ejercicios o la estructura cuando te estanques durante varias semanas, te aburras o cambien tus objetivos o tu disponibilidad.
 fecha: 2026-12-10
+image: /img/como-organizar-rutina-semanal.webp
+imageAlt: "Agenda semanal en blanco junto a una botella y una banda elástica"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Una de las primeras dudas cuando empiezas a entrenar en serio es cómo organizar la semana. ¿Entreno todo el cuerpo en cada sesión o divido por grupos musculares? ¿Full body, torso-pierna, push pull legs o la clásica weider de un músculo al día? ¿Cuántos días necesito?

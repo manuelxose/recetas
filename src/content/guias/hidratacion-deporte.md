@@ -19,6 +19,10 @@ faq:
   - q: ¿Se puede beber demasiada agua?
     a: Sí. Beber cantidades muy grandes de agua sin sales durante pruebas largas puede provocar hiponatremia, una bajada peligrosa de sodio en sangre. Es poco frecuente, pero conviene beber según la sed y las pérdidas, no de forma forzada.
 fecha: 2026-12-10
+image: /img/hidratacion-deporte.webp
+imageAlt: "Persona bebiendo agua después de entrenar al aire libre"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El agua es el nutriente más olvidado. Cuidamos la proteína, contamos calorías y nos informamos sobre suplementos, pero muchas veces llegamos al entrenamiento sin haber bebido en horas. Y sin embargo, incluso una deshidratación leve puede reducir tu rendimiento, aumentar la sensación de esfuerzo y hacer que te recuperes peor.

@@ -21,6 +21,10 @@ faq:
   - q: ¿Cuánta proteína debe tener un snack?
     a: Como orientación, entre 10 y 25 g de proteína. Es suficiente para aportar saciedad y contribuir a tu proteína diaria sin sumar demasiadas calorías.
 fecha: 2026-12-10
+image: /img/snacks-altos-en-proteina.webp
+imageAlt: "Yogur, huevos cocidos, queso fresco, frutos secos y edamame"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Picar entre horas no es malo. De hecho, un buen tentempié puede ayudarte a controlar el hambre, a llegar con menos ansiedad a la siguiente comida y a sumar proteína a lo largo del día. El problema es lo que solemos picar: galletas, patatas fritas, bollería, barritas de cereales... Muchas calorías, mucho azúcar y casi nada de proteína.

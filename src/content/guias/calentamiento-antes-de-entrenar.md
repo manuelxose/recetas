@@ -19,6 +19,10 @@ faq:
   - q: ¿Qué son las series de aproximación?
     a: Son series ligeras del mismo ejercicio que vas a entrenar, subiendo progresivamente el peso hasta llegar a tu peso de trabajo. Preparan los músculos y las articulaciones implicadas y te permiten practicar la técnica.
 fecha: 2026-12-10
+image: /img/calentamiento-antes-de-entrenar.webp
+imageAlt: "Persona haciendo una zancada con los brazos en alto para calentar"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El calentamiento es esa parte del entrenamiento que casi todo el mundo se salta cuando va con prisa. Total, son solo unos minutos, ¿no? Pero esos minutos marcan la diferencia entre empezar la sesión con el cuerpo frío y rígido o hacerlo preparado para rendir al máximo, y también pueden ser la diferencia entre una sesión productiva y una lesión.

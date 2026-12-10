@@ -20,6 +20,10 @@ faq:
   - q: ¿Debo comer menos si me estanco?
     a: Antes de recortar, revisa que estés registrando bien lo que comes y que tu actividad diaria no haya bajado. Si todo está bien, reduce 100-200 kcal o aumenta la actividad, sin bajar de forma drástica.
 fecha: 2026-12-10
+image: /img/estancamiento-perdida-de-peso.webp
+imageAlt: "Báscula de baño y cinta métrica en el suelo"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Empiezas una dieta con energía, los primeros kilos bajan rápido y te sientes motivado. Pero un día la báscula se para. Una semana, dos, tres... Sigues haciendo lo mismo, pero no pierdes nada. Es uno de los momentos más frustrantes de cualquier proceso de pérdida de peso, y uno de los que más abandonos provoca.

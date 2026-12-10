@@ -19,6 +19,10 @@ faq:
   - q: ¿Puedo hacer la plancha todos los días?
     a: Sí, es un ejercicio de baja fatiga que se puede hacer a diario si te apetece. Aun así, 3-4 sesiones semanales de trabajo de core son suficientes para la mayoría.
 fecha: 2026-12-10
+image: /img/plancha-abdominal.webp
+imageAlt: "Persona haciendo una plancha sobre los antebrazos"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La plancha abdominal se ha convertido en el ejercicio de core por excelencia. Es sencilla, no necesita material, se puede hacer en cualquier sitio y, a diferencia de los abdominales tradicionales, no carga la columna con flexiones repetidas. Por eso aparece en casi todas las rutinas, desde fisioterapia hasta entrenamientos de élite.

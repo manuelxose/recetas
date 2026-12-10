@@ -18,6 +18,10 @@ faq:
   - q: ¿Usar una mesa elevada para trabajar de pie ayuda a adelgazar?
     a: Estar de pie gasta solo algo más que estar sentado, unas 10-20 kcal por hora. Ayuda sobre todo si te invita a moverte más, por ejemplo a caminar mientras hablas por teléfono o a cambiar de postura con frecuencia.
 fecha: 2026-12-10
+image: /img/neat-gasto-calorico.webp
+imageAlt: "Persona subiendo unas escaleras en la ciudad"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Cuando pensamos en gastar calorías, imaginamos una sesión de gimnasio, una carrera o una clase de spinning. Pero la realidad es que, para la mayoría de personas, el ejercicio planificado supone una parte pequeña del gasto energético diario. Mucho más importante es todo lo que haces el resto del día: caminar, estar de pie, subir escaleras, limpiar, jugar con tus hijos o simplemente moverte en la silla.

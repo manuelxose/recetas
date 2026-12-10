@@ -21,6 +21,10 @@ faq:
   - q: ¿Por qué no bajo de peso si estoy haciendo recomposición?
     a: Porque estás perdiendo grasa y ganando músculo a la vez, y ambos cambios se compensan en la báscula. Si tu cintura baja y tu fuerza sube, la recomposición está funcionando.
 fecha: 2026-12-10
+image: /img/recomposicion-corporal.webp
+imageAlt: "Cinta métrica, mancuernas y una manzana sobre una mesa"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Durante mucho tiempo se repitió que era imposible ganar músculo y perder grasa a la vez. La lógica parecía clara: para construir músculo hace falta un superávit de calorías y para perder grasa, un déficit. Una cosa excluía la otra, y por eso surgieron los ciclos clásicos de volumen y definición.

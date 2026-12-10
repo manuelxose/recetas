@@ -21,6 +21,10 @@ faq:
   - q: ¿Cuánta proteína tiene un huevo?
     a: Un huevo de tamaño mediano o grande aporta unos 6-7 g de proteína de altísima calidad, repartida entre la clara (unos 3,5 g) y la yema (unos 2,7 g).
 fecha: 2026-12-10
+image: /img/cuantos-huevos-al-dia.webp
+imageAlt: "Huevos en un cuenco y un huevo cocido partido por la mitad"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Durante décadas, el huevo fue uno de los alimentos más temidos. Por su contenido en colesterol, se recomendaba no comer más de dos o tres a la semana, y muchas personas lo eliminaron de su dieta o comían solo las claras. Hoy, la ciencia ha cambiado de opinión: el huevo es uno de los alimentos más nutritivos, baratos y versátiles que existen, y para la mayoría de personas no hay motivo para limitarlo tanto.

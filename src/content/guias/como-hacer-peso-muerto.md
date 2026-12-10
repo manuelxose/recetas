@@ -19,6 +19,10 @@ faq:
   - q: ¿Hay que usar cinturón en el peso muerto?
     a: No es imprescindible. Puede ayudar a crear presión abdominal con cargas muy altas, pero los principiantes deben aprender primero a estabilizar el tronco sin él.
 fecha: 2026-12-10
+image: /img/como-hacer-peso-muerto.webp
+imageAlt: "Persona iniciando un peso muerto con la espalda recta"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El peso muerto es, junto a la sentadilla, uno de los ejercicios más completos y eficaces que existen. Consiste en algo tan básico como levantar un peso del suelo, pero implica a prácticamente toda la musculatura posterior del cuerpo: glúteos, isquiotibiales, espalda baja, espalda alta, trapecios, antebrazos y core. Pocos ejercicios desarrollan tanta fuerza real.

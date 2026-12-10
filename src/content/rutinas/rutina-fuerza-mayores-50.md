@@ -31,6 +31,10 @@ faq:
   - q: ¿Cuántos días a la semana?
     a: Dos o tres no consecutivos. La Organización Mundial de la Salud recomienda al menos dos días de fortalecimiento por semana y, en mayores de 65, trabajo de equilibrio tres o más días.
 fecha: 2026-12-10
+image: /img/rutina-fuerza-mayores-50.webp
+imageAlt: "Mujer mayor levantándose de una silla como ejercicio en casa"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Levantarse del sofá sin usar las manos. Subir la compra a un segundo piso. Jugar en el suelo con los nietos y volver a ponerse en pie. Nada de eso depende de la edad tanto como de la **fuerza**, y la fuerza se puede entrenar a los 50, a los 65 y a los 80.

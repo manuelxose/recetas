@@ -23,6 +23,10 @@ faq:
   - q: ¿Es mejor la avena cruda o cocida?
     a: Ambas son nutritivas. La avena cocida o remojada se digiere mejor y es más cómoda para muchas personas. La avena cruda en copos puede tomarse sin problema, aunque a algunas personas les sienta peor.
 fecha: 2026-12-10
+image: /img/avena-beneficios.webp
+imageAlt: "Cuenco de copos de avena con espigas y una cuchara de madera"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La avena se ha convertido en uno de los alimentos estrella de la cocina saludable y del mundo del fitness. Porridge, overnight oats, tortitas, galletas, batidos... Está en todas partes. Y no es una moda sin fundamento: la avena es uno de los cereales más nutritivos que existen, con beneficios demostrados para el corazón, el control de la glucosa y la saciedad.

@@ -20,6 +20,10 @@ faq:
   - q: ¿Es obligatorio apuntar los entrenamientos?
     a: No es obligatorio, pero sí muy recomendable. Sin registro es casi imposible saber si estás progresando y qué tienes que hacer en la siguiente sesión.
 fecha: 2026-12-10
+image: /img/sobrecarga-progresiva.webp
+imageAlt: "Discos de pesas de distintos tamaños apilados junto a una barra"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Si tuvieras que quedarte con una sola idea sobre el entrenamiento, debería ser esta: **para seguir progresando, el estímulo tiene que aumentar con el tiempo**. Es lo que se conoce como sobrecarga progresiva, y es la razón por la que dos personas que van al gimnasio el mismo número de días pueden obtener resultados completamente diferentes.

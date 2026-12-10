@@ -20,6 +20,10 @@ faq:
   - q: ¿Necesito tomar suplementos de omega 3?
     a: Si comes pescado azul dos o tres veces por semana, probablemente no. Si no comes pescado, un suplemento de omega 3 o de aceite de algas puede ser una opción razonable.
 fecha: 2026-12-10
+image: /img/grasas-saludables.webp
+imageAlt: "Aguacate, aceite de oliva, nueces y salmón"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Durante décadas, la grasa fue el enemigo número uno de la alimentación saludable. Los supermercados se llenaron de productos "light" y "0 % materia grasa" y se recomendaba reducir al mínimo el aceite, los frutos secos y los huevos. Hoy sabemos que aquel enfoque fue un error: no todas las grasas son iguales, y algunas son imprescindibles para la salud.

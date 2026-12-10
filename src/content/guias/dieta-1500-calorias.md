@@ -21,6 +21,10 @@ faq:
   - q: ¿Cuánta proteína debe tener una dieta de 1500 calorías?
     a: Entre 100 y 130 g al día, aproximadamente el 27-35 % de las calorías. Una proteína alta ayuda a conservar el músculo y a controlar el hambre.
 fecha: 2026-12-10
+image: /img/dieta-1500-calorias.webp
+imageAlt: "Desayuno, comida y cena ligeros servidos en tres platos"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La dieta de 1.500 calorías es una de las más buscadas por quienes quieren perder peso. Es una cifra redonda, fácil de recordar, y para muchas personas supone un déficit calórico moderado que permite adelgazar de forma progresiva. Pero no es una cifra mágica ni adecuada para todo el mundo.

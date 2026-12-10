@@ -23,6 +23,10 @@ faq:
   - q: ¿Qué cenar si entreno por la noche?
     a: Una cena completa con proteína, una ración de hidratos y verduras, como pescado con patata y verduras o un salteado de pollo con arroz. Te ayudará a recuperar y a dormir mejor.
 fecha: 2026-12-10
+image: /img/que-cenar-para-adelgazar.webp
+imageAlt: "Cena ligera de merluza con verduras al vapor"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La cena es la comida que más dudas genera cuando intentas perder peso. ¿Hay que cenar ligero? ¿Los hidratos por la noche engordan? ¿Es mejor no cenar? ¿A qué hora? Entre mitos y consejos contradictorios, mucha gente acaba cenando un yogur o una ensalada triste y despertándose con hambre a medianoche, o abriendo la nevera a las once.

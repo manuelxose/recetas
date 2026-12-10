@@ -19,6 +19,10 @@ faq:
   - q: ¿Cuántas series por músculo a la semana son necesarias?
     a: Entre 10 y 20 series semanales por grupo muscular es el rango en el que progresa la mayoría. Los principiantes pueden empezar con 8-10 y subir poco a poco.
 fecha: 2026-12-10
+image: /img/series-repeticiones-descanso.webp
+imageAlt: "Cronómetro y mancuernas sobre un banco de gimnasio"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 ¿3 series de 10? ¿5 de 5? ¿4 de 12? ¿Hasta el fallo o dejando repeticiones en reserva? ¿Un minuto de descanso o tres? Estas son algunas de las dudas más habituales en el gimnasio, y la información que circula es tan contradictoria que no es raro acabar copiando la rutina del compañero sin saber muy bien por qué.

@@ -19,6 +19,10 @@ faq:
   - q: ¿Caminar después de comer ayuda a adelgazar?
     a: Un paseo de 10-20 minutos después de comer ayuda a controlar la subida de glucosa en sangre y suma pasos. No hace milagros por sí solo, pero es un hábito excelente.
 fecha: 2026-12-10
+image: /img/caminar-para-adelgazar.webp
+imageAlt: "Persona caminando a buen ritmo por un parque"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Caminar es probablemente el ejercicio más infravalorado del mundo. No tiene el atractivo de un entrenamiento HIIT ni la épica de una maratón, no necesitas equipamiento ni gimnasio, y casi nadie presume en redes de haber caminado una hora. Sin embargo, para perder grasa y mejorar la salud, caminar mucho puede ser más eficaz que muchas sesiones de cardio intenso.

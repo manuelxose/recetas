@@ -20,6 +20,10 @@ faq:
   - q: ¿Los edulcorantes ayudan a adelgazar?
     a: Sustituir bebidas azucaradas por bebidas con edulcorantes puede ayudar a reducir calorías y, en algunos estudios, a perder algo de peso. Pero no son una herramienta mágica, y el agua sigue siendo la mejor opción.
 fecha: 2026-12-10
+image: /img/azucar-y-edulcorantes.webp
+imageAlt: "Terrones de azúcar, azúcar moreno y hojas de estevia en cuencos"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El azúcar se ha convertido en el gran enemigo de la nutrición moderna. Y no sin motivo: un consumo excesivo de azúcares añadidos se relaciona con obesidad, caries, diabetes tipo 2 y enfermedad cardiovascular. Pero también hay mucha confusión: ¿la fruta engorda por su azúcar? ¿La miel es más sana que el azúcar? ¿Los edulcorantes son peligrosos? ¿Y el azúcar moreno?

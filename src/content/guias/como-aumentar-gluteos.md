@@ -21,6 +21,10 @@ faq:
   - q: ¿Hay que comer más para aumentar glúteos?
     a: Para ganar músculo de forma óptima se recomienda un ligero superávit calórico y suficiente proteína. En principiantes es posible ganar músculo en los glúteos manteniendo o incluso perdiendo algo de grasa.
 fecha: 2026-12-10
+image: /img/como-aumentar-gluteos.webp
+imageAlt: "Persona haciendo zancadas con mancuernas en el gimnasio"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Los glúteos son uno de los grupos musculares más populares en el gimnasio, y no solo por estética. Son los músculos más grandes y potentes del cuerpo, fundamentales para caminar, correr, saltar, subir escaleras, levantar peso y mantener una buena postura. Unos glúteos fuertes protegen la zona lumbar, las rodillas y la cadera.

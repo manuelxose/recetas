@@ -20,6 +20,10 @@ faq:
   - q: ¿Es mejor entrenar en ayunas o después de comer?
     a: Depende de ti. Para sesiones de fuerza o alta intensidad, la mayoría rinde mejor tras comer algo. Si te sientes bien entrenando en ayunas, también es válido, pero procura comer proteína poco después de terminar.
 fecha: 2026-12-10
+image: /img/ayuno-intermitente-entrenamiento.webp
+imageAlt: "Plato vacío con cubiertos junto a un reloj y un vaso de agua"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 El ayuno intermitente se ha convertido en una de las estrategias más populares para perder peso. Libros, influencers y aplicaciones prometen desde quemar más grasa hasta vivir más años, simplemente concentrando las comidas en unas pocas horas del día. Y para mucha gente que entrena surge la duda: ¿es compatible con ganar o mantener músculo? ¿Cuándo debo entrenar? ¿Qué como al romper el ayuno?

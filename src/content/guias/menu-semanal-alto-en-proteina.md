@@ -23,6 +23,10 @@ faq:
   - q: ¿Cómo reparto la proteína a lo largo del día?
     a: Lo ideal es repartirla en 3-5 tomas de 25-50 g cada una. Así estimulas la síntesis de proteína muscular varias veces al día.
 fecha: 2026-12-10
+image: /img/menu-semanal-alto-en-proteina.webp
+imageAlt: "Recipientes con pollo, salmón, huevo, legumbres y verduras"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Si entrenas fuerza y quieres ganar músculo, o mantenerlo mientras pierdes grasa, la proteína es el nutriente al que más atención debes prestar. Y aunque conocer la cifra objetivo es fácil (1,6-2,2 g por kilo), llevarla al plato cada día ya no lo es tanto. Muchas personas que creen comer "mucha proteína" se quedan en 80-100 g cuando necesitarían 140 o 150.

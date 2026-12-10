@@ -21,6 +21,10 @@ faq:
   - q: ¿Hay que entrenar abdominales todos los días?
     a: No es necesario. Los abdominales son músculos como cualquier otro y se benefician de 2-4 sesiones semanales con suficiente intensidad y progresión.
 fecha: 2026-12-10
+image: /img/como-marcar-abdominales.webp
+imageAlt: "Persona haciendo un ejercicio de abdominales en una esterilla"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Unos abdominales marcados son uno de los objetivos estéticos más deseados en el mundo del fitness. Y también uno de los más rodeados de mitos, productos milagro y rutinas imposibles. Cientos de abdominales al día, fajas reductoras, cremas quemagrasas, aparatos de electroestimulación... Nada de eso funciona.

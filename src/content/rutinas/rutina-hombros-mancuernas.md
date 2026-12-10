@@ -29,6 +29,10 @@ faq:
   - q: ¿Hay que hacer elevaciones frontales?
     a: En general no. El deltoides anterior ya recibe mucho trabajo en los presses. Es más rentable dedicar ese tiempo al lateral y al posterior.
 fecha: 2026-12-10
+image: /img/rutina-hombros-mancuernas.webp
+imageAlt: "Persona haciendo elevaciones laterales con mancuernas en casa"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Unos hombros fuertes cambian la silueta más que casi cualquier otro músculo. Dan anchura, hacen que la cintura parezca más estrecha y, sobre todo, te permiten subir una maleta al compartimento sin pensarlo. La buena noticia es que no necesitas un gimnasio: con esta **rutina de hombros con mancuernas** y 35 minutos en casa trabajas las tres porciones del deltoides.

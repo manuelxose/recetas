@@ -28,6 +28,10 @@ faq:
   - q: ¿Puedo hacerla con dolor de espalda o de cuello?
     a: Los movimientos suaves suelen ayudar en las molestias leves. Si hay hormigueo, pérdida de fuerza, dolor que baja por un brazo o una pierna, o no mejora, consulta con un profesional.
 fecha: 2026-12-10
+image: /img/rutina-ejercicios-oficina.webp
+imageAlt: "Persona estirando la espalda sentada en su silla de oficina"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Son las cinco de la tarde. Llevas tres horas sin moverte, tienes el cuello rígido y has cambiado de postura veinte veces sin encontrar ninguna buena. Es probable que no necesites una silla de 800 euros. Necesitas **levantarte más a menudo**.

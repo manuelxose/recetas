@@ -21,6 +21,10 @@ faq:
   - q: ¿Cuánto debe durar cada sesión?
     a: Entre 45 y 75 minutos suele ser suficiente para una sesión de fuerza completa. Más que la duración, importa la calidad de las series y que puedas mantenerlo semana tras semana.
 fecha: 2026-12-10
+image: /img/cuantos-dias-entrenar-a-la-semana.webp
+imageAlt: "Bolsa de deporte preparada junto a la puerta de casa"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Es una de las preguntas más frecuentes de quien empieza a entrenar, y también de quien lleva tiempo y siente que no progresa: ¿cuántos días a la semana debería entrenar? ¿Tres? ¿Cinco? ¿Todos?

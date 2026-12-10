@@ -20,6 +20,10 @@ faq:
   - q: ¿Es peligroso entrenar en ayunas?
     a: Para la mayoría de adultos sanos no. Pero puede provocar mareos o bajadas de azúcar en algunas personas, y no se recomienda a personas con diabetes en tratamiento, embarazadas o con historial de trastornos alimentarios sin supervisión.
 fecha: 2026-12-10
+image: /img/entrenar-en-ayunas.webp
+imageAlt: "Persona corriendo al amanecer por un paseo"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Levantarse, ponerse las zapatillas y salir a correr sin desayunar. O ir directo al gimnasio a primera hora con el estómago vacío. Entrenar en ayunas es una práctica muy extendida, ya sea por comodidad, por falta de tiempo o por la creencia de que así se quema más grasa.

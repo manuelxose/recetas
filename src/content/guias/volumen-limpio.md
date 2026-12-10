@@ -21,6 +21,10 @@ faq:
   - q: ¿Qué hago si me cuesta mucho comer tanto?
     a: Usa alimentos densos en calorías como frutos secos, aceite de oliva, crema de cacahuete, avena o batidos caseros. Comer más veces al día y beber parte de las calorías ayuda mucho a quien tiene poco apetito.
 fecha: 2026-12-10
+image: /img/volumen-limpio.webp
+imageAlt: "Plato abundante de pasta integral con pollo y verduras"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Durante años, el "volumen" en el gimnasio era sinónimo de comer todo lo que se pusiera por delante. El resultado era ganar mucho peso en pocos meses... y pasar después la mitad del año intentando perder la grasa acumulada. Hoy sabemos que esa estrategia no tiene sentido: el cuerpo solo puede construir músculo a un ritmo limitado y todo el exceso de calorías por encima de ese ritmo se convierte en grasa.

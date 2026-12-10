@@ -18,6 +18,10 @@ faq:
   - q: ¿Sirve de algo la melatonina?
     a: Puede ayudar a conciliar el sueño en situaciones concretas, como el jet lag o el trabajo a turnos. No es un somnífero potente y no sustituye a unos buenos hábitos. Consulta con un profesional antes de tomarla de forma habitual.
 fecha: 2026-12-10
+image: /img/sueno-y-rendimiento.webp
+imageAlt: "Persona durmiendo en una habitación en penumbra"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Si existiera una pastilla que te hiciera más fuerte, mejorara tu resistencia, acelerara la pérdida de grasa, protegiera tu músculo, redujera el riesgo de lesiones, mejorara tu estado de ánimo y tu concentración, y además fuera gratis, todo el mundo la tomaría. Esa pastilla existe, y se llama **dormir bien**.

@@ -19,6 +19,10 @@ faq:
   - q: ¿Puedo tomar cafeína si entreno por la tarde?
     a: Puedes, pero ten en cuenta que su efecto dura varias horas. Si entrenas después de las 17-18 h, usa dosis más bajas o evítala si notas que duermes peor.
 fecha: 2026-12-10
+image: /img/cafeina-rendimiento-deportivo.webp
+imageAlt: "Taza de café solo junto a una cuerda de saltar"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La cafeína es la sustancia que mejora el rendimiento más consumida del mundo, y también una de las mejor estudiadas. Está en el café de cada mañana, en el té, en las bebidas de cola y en casi todos los pre-entrenos del mercado. Y funciona: tomada en la dosis y el momento adecuados, te ayuda a entrenar con más intensidad, durante más tiempo y con menos sensación de esfuerzo.

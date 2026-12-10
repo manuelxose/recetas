@@ -21,6 +21,10 @@ faq:
   - q: ¿Se puede tomar creatina sin entrenar?
     a: Se puede, pero su efecto sobre el músculo depende del entrenamiento. Sin entreno de fuerza, el beneficio en composición corporal es muy pequeño.
 fecha: 2026-12-10
+image: /img/creatina.webp
+imageAlt: "Cuchara medidora con creatina en polvo junto a un vaso de agua"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La creatina es, con diferencia, el suplemento deportivo con más evidencia científica detrás. Se ha estudiado durante más de tres décadas en cientos de ensayos, en hombres y mujeres, jóvenes y mayores, deportistas de élite y personas que simplemente van al gimnasio. Y los resultados son consistentes: mejora la fuerza, ayuda a ganar masa muscular y es segura en personas sanas.

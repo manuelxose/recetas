@@ -22,6 +22,10 @@ faq:
   - q: ¿Cuánto tarda en notarse el músculo?
     a: Las primeras semanas mejoras sobre todo la fuerza por adaptaciones nerviosas. Los cambios visibles suelen aparecer entre las 8 y las 12 semanas de entrenamiento constante.
 fecha: 2026-12-10
+image: /img/como-ganar-masa-muscular.webp
+imageAlt: "Hombre haciendo curl con mancuernas en el gimnasio"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Ganar masa muscular no tiene secretos, pero sí tiene reglas. Hay que entrenar con la intensidad suficiente, ir aumentando la exigencia con el tiempo, comer lo necesario, dormir bien y, sobre todo, ser constante durante meses. Cuando falla una de esas piezas, el progreso se frena.

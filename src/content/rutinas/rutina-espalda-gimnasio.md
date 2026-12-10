@@ -28,6 +28,10 @@ faq:
   - q: ¿Está mal usar straps?
     a: No. Evitan que el agarre limite el trabajo de la espalda. Úsalos en las series más pesadas y haz las primeras sin ellos para no perder fuerza de mano.
 fecha: 2026-12-10
+image: /img/rutina-espalda-gimnasio.webp
+imageAlt: "Persona haciendo jalón al pecho en polea"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La espalda es el grupo muscular más grande del tren superior y, al mismo tiempo, el que más cuesta sentir. No la ves mientras entrenas, los brazos se llevan el protagonismo y es fácil terminar una sesión con los bíceps hinchados y el dorsal intacto.

@@ -19,6 +19,10 @@ faq:
   - q: ¿Los suplementos son seguros?
     a: Los suplementos más estudiados, como la creatina, la proteína o la cafeína en dosis normales, son seguros para adultos sanos. El riesgo está en productos mal etiquetados o contaminados, por eso conviene elegir marcas con sellos de control de calidad.
 fecha: 2026-12-10
+image: /img/suplementos-que-funcionan.webp
+imageAlt: "Creatina en polvo, proteína, café y cápsulas en cuencos"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La industria de los suplementos deportivos mueve miles de millones de euros cada año. Botes con nombres agresivos, promesas de "músculo explosivo", "quema de grasa extrema" o "energía ilimitada", y mezclas con decenas de ingredientes exóticos. Es fácil acabar gastando cientos de euros en productos que, en el mejor de los casos, no hacen nada.

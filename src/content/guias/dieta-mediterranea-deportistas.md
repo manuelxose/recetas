@@ -21,6 +21,10 @@ faq:
   - q: ¿Hay que comer pasta y pan todos los días?
     a: No es obligatorio, pero los cereales, mejor integrales, son la base energética de la dieta mediterránea y combustible para entrenar. La cantidad depende de tu actividad y tu objetivo.
 fecha: 2026-12-10
+image: /img/dieta-mediterranea-deportistas.webp
+imageAlt: "Pescado, aceite de oliva, tomates, legumbres y pan integral"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 La dieta mediterránea es probablemente el patrón alimentario con más evidencia científica a favor de la salud. Se asocia a menos enfermedad cardiovascular, menos diabetes tipo 2, menos deterioro cognitivo y mayor esperanza de vida. Y, además, es deliciosa, variada y forma parte de nuestra cultura.

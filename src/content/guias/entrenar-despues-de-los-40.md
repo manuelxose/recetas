@@ -21,6 +21,10 @@ faq:
   - q: ¿Necesito más proteína después de los 40?
     a: Sí. Con la edad, el músculo responde peor a la proteína, por lo que se recomienda una ingesta algo mayor, en torno a 1,2-1,6 g por kilo para la población mayor activa y 1,6-2,2 g si se busca ganar músculo, repartida en tomas de al menos 30-40 g.
 fecha: 2026-12-10
+image: /img/entrenar-despues-de-los-40.webp
+imageAlt: "Persona de unos 50 años entrenando con mancuernas"
+imageCredit:
+  autor: Imagen generada con IA
 ---
 
 Cumplir 40 años no significa que tus mejores años de forma física hayan quedado atrás. Muchas personas empiezan a entrenar en serio después de los 40, o incluso de los 50, y consiguen estar en mejor forma que a los 25. Pero también es cierto que el cuerpo cambia: la recuperación es más lenta, las articulaciones se quejan más, el metabolismo cambia y el músculo se pierde con más facilidad.

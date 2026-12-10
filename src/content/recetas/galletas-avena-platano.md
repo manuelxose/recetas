@@ -29,6 +29,10 @@ tags: [avena, plátano, sin azúcar añadido, sin harina, para llevar, fácil, n
 rutinas:
   - rutina-empezar-a-correr-principiantes
   - rutina-hiit-20-minutos
+material:
+  - nombre: Bandeja de horno antiadherente
+  - nombre: Papel de horno en rollo
+  - nombre: Rejilla para enfriar repostería
 faq:
   - q: ¿Se pueden hacer solo con avena y plátano?
     a: Sí. Con dos plátanos y 150 g de avena ya se forman. Quedan más sencillas de sabor y algo más secas, porque la crema de cacahuete aporta grasa y ternura.

@@ -30,6 +30,8 @@ tags: [huevos, patata, sin freír, vegetariano, sin gluten, clásico español, p
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-gluteos-piernas-bandas-elasticas
+material:
+  - nombre: Molde redondo desmontable 22 cm
 faq:
   - q: ¿La tortilla de patatas al horno sabe igual que la frita?
     a: Se parece mucho. Pierde algo del sabor de la patata confitada en aceite abundante, pero gana en ligereza. Con un buen aceite de oliva, patatas bien doradas en el horno y huevo jugoso, la diferencia es pequeña.

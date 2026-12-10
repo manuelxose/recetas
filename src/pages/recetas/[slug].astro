@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import RoutineCard from '../../components/RoutineCard.astro';
 import RecipeCard from '../../components/RecipeCard.astro';
 import AdSlot from '../../components/AdSlot.astro';
-import AffiliateLink from '../../components/AffiliateLink.astro';
+import Material from '../../components/Material.astro';
 import Newsletter from '../../components/Newsletter.astro';
 import Macros from '../../components/Macros.astro';
 import Faq from '../../components/Faq.astro';
@@ -82,13 +82,7 @@ const raciones = `${d.raciones} ${d.raciones === 1 ? 'ración' : 'raciones'}`;
         <ul>{d.ingredientes.map((i) => <li><label><input type="checkbox" /><span>{i}</span></label></li>)}</ul>
       </section>
 
-      {d.material.length > 0 && (
-        <section class="panel aff" aria-labelledby="mat-h">
-          <h2 id="mat-h">Lo que vas a necesitar</h2>
-          <ul>{d.material.map((m) => <li><AffiliateLink {...m} /></li>)}</ul>
-          <p class="note">Enlaces de afiliado: si compras, recibimos una pequeña comisión sin coste para ti.</p>
-        </section>
-      )}
+      <Material titulo="Lo que vas a necesitar" items={d.material} />
     </aside>
   </div>
 

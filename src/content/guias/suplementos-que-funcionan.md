@@ -9,6 +9,9 @@ recetas:
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-push-pull-legs
+material:
+  - nombre: Creatina monohidrato en polvo
+  - nombre: Proteína whey en polvo
 faq:
   - q: ¿Qué suplemento es el más eficaz para ganar músculo?
     a: La creatina monohidrato es el suplemento con más evidencia para mejorar la fuerza y la ganancia de masa muscular. La proteína en polvo ayuda a llegar a la cantidad diaria, pero no tiene efectos especiales frente a la proteína de los alimentos.

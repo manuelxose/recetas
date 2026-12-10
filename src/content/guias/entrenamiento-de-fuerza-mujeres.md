@@ -11,6 +11,9 @@ rutinas:
   - rutina-gluteos-piernas-bandas-elasticas
   - rutina-principiantes-gimnasio-maquinas
   - rutina-fuerza-gimnasio-full-body
+material:
+  - nombre: Mancuernas ajustables
+  - nombre: Set de bandas elásticas de resistencia
 faq:
   - q: ¿Las mujeres se ponen muy musculosas si levantan pesas?
     a: No. Las mujeres tienen niveles de testosterona entre 10 y 20 veces más bajos que los hombres, por lo que ganan músculo más despacio. Conseguir un físico muy musculado requiere años de entrenamiento muy específico y una dieta orientada a ello.

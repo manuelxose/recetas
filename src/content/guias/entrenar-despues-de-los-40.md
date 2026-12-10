@@ -11,6 +11,8 @@ rutinas:
   - rutina-fuerza-mayores-50
   - rutina-fuerza-gimnasio-full-body
   - rutina-movilidad-estiramientos-15-minutos
+material:
+  - nombre: Mancuernas ajustables
 faq:
   - q: ¿Se puede ganar músculo después de los 40?
     a: Sí. Aunque la capacidad de ganar músculo disminuye con la edad, las personas de 40, 50, 60 e incluso más de 80 años responden al entrenamiento de fuerza ganando músculo y fuerza. Lo importante es entrenar de forma progresiva y comer suficiente proteína.

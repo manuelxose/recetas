@@ -29,6 +29,8 @@ tags: [aguacate, mexicano, vegano, sin gluten, grasas saludables, para compartir
 rutinas:
   - rutina-tren-superior-mancuernas-casa
   - rutina-cuerpo-completo-casa-sin-material
+material:
+  - nombre: Mortero de granito
 faq:
   - q: ¿Dejar el hueso dentro evita que el guacamole se oxide?
     a: No. El hueso solo protege la zona que toca. Lo que funciona es evitar el contacto con el aire, con film pegado a la superficie o una capa fina de agua o zumo de lima.

@@ -30,6 +30,9 @@ tags: [legumbres, snack salado, vegano, sin gluten, alto en fibra, barato]
 rutinas:
   - rutina-cuerpo-completo-casa-sin-material
   - rutina-empezar-a-correr-principiantes
+material:
+  - nombre: Bandeja de horno antiadherente
+  - nombre: Papel de horno en rollo
 faq:
   - q: ¿Por qué mis garbanzos tostados quedan blandos?
     a: Casi siempre porque estaban húmedos al entrar en el horno o porque se amontonaron en la bandeja. Sécalos a conciencia, ponlos en una sola capa y deja que se enfríen dentro del horno apagado.

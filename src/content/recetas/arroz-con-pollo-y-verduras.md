@@ -39,6 +39,8 @@ tags: [arroz, pollo, una cazuela, meal prep, alto en proteína, sin gluten]
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-torso-pierna-4-dias
+material:
+  - nombre: Cazuela baja antiadherente con tapa
 faq:
   - q: ¿Es mejor usar muslo o pechuga de pollo?
     a: El muslo deshuesado queda más jugoso y sabroso, y es más barato. La pechuga tiene menos grasa, pero puede quedar seca si se cocina demasiado. Si usas pechuga, dórala poco y añádela de nuevo cuando falten 8 minutos de cocción.

@@ -9,6 +9,9 @@ rutinas:
   - rutina-pierna-gimnasio
   - rutina-fuerza-gimnasio-full-body
   - rutina-cuerpo-completo-casa-sin-material
+material:
+  - nombre: Zapatillas de levantamiento planas
+  - nombre: Cinturón de levantamiento
 faq:
   - q: ¿Es malo que las rodillas pasen la punta de los pies en la sentadilla?
     a: No. Es un movimiento natural, sobre todo en personas con piernas largas o al hacer sentadilla profunda. Lo importante es que las rodillas sigan la dirección de los pies y que el talón no se levante.

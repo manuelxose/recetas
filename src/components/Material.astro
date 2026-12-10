@@ -1,0 +1,14 @@
+---
+import AffiliateLink from './AffiliateLink.astro';
+import { ENV } from '../lib/site';
+interface Props { titulo: string; items: { nombre: string; asin?: string }[] }
+const { titulo, items } = Astro.props;
+---
+{items.length > 0 && (
+  <section class="panel aff" aria-labelledby="mat-h">
+    <h2 id="mat-h">{titulo}</h2>
+    <!-- El aviso va antes de los enlaces: Amazon y la ley de publicidad piden que se vea antes de hacer clic. -->
+    <p class="note">{ENV.amazonTag ? 'Enlaces de afiliado a Amazon: si compras, recibimos una pequeña comisión sin coste para ti.' : 'Los enlaces llevan a Amazon.es.'}</p>
+    <ul>{items.map((m) => <li><AffiliateLink {...m} /></li>)}</ul>
+  </section>
+)}

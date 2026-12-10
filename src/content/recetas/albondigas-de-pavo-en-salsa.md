@@ -40,6 +40,9 @@ tags: [pavo, alto en proteína, al horno, meal prep, se congela, sin gluten si s
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-push-pull-legs
+material:
+  - nombre: Bandeja de horno antiadherente
+  - nombre: Cazuela baja antiadherente con tapa
 faq:
   - q: ¿Cómo evito que las albóndigas de pavo queden secas?
     a: El pavo es muy magro, por eso conviene añadir pan o avena remojados en leche, que retienen humedad, y no compactar demasiado la masa. Hornéalas lo justo para que se doren y termina la cocción en la salsa.

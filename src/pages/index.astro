@@ -8,7 +8,7 @@ import Macros from '../components/Macros.astro';
 import Icon from '../components/Icon.astro';
 import { SITE, CATEGORIA_INFO, getRecetas, getRutinas, getGuias } from '../lib/site';
 import { calcular } from '../lib/calc';
-import { websiteLd } from '../lib/jsonld';
+import { websiteLd, organizationLd } from '../lib/jsonld';
 
 const recetas = await getRecetas();
 const rutinas = await getRutinas();
@@ -19,7 +19,7 @@ const planComida = pick(recetas, 'batido-proteico-platano-cacao');
 const heroFoto = pick(recetas, 'bowl-pollo-arroz-aguacate').data;
 const ejemplo = calcular({ sexo: 'mujer', edad: 32, peso: 62, altura: 165, actividad: 'ligero', objetivo: 'mantener' })!;
 ---
-<Base title={SITE.name} description={SITE.description} jsonLd={[websiteLd()]}>
+<Base title={SITE.name} description={SITE.description} jsonLd={[websiteLd(), organizationLd()]}>
   <section class="hero">
     <div class="hero-text">
       <h1>Recetas y rutinas que encajan entre sí</h1>

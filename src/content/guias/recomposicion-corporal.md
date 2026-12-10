@@ -11,6 +11,8 @@ recetas:
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-principiantes-gimnasio-maquinas
+material:
+  - nombre: Cinta métrica corporal
 faq:
   - q: ¿De verdad se puede ganar músculo y perder grasa a la vez?
     a: Sí, sobre todo en principiantes, personas que vuelven a entrenar tras un parón y personas con un porcentaje de grasa alto. En personas delgadas y muy entrenadas es posible pero mucho más lento.

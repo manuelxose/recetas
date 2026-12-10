@@ -37,6 +37,10 @@ tags: [quinoa, pollo, ensalada completa, para llevar, meal prep, alto en proteí
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-principiantes-gimnasio-maquinas
+material:
+  - nombre: Plancha de cocina antiadherente
+  - nombre: Colador de malla fina
+  - nombre: Táperes de cristal herméticos
 faq:
   - q: ¿Hay que lavar la quinoa antes de cocinarla?
     a: Sí, aunque muchas marcas ya la venden lavada. La quinoa está recubierta de saponinas, unas sustancias que le dan un sabor amargo y jabonoso. Un buen lavado con agua fría las elimina.

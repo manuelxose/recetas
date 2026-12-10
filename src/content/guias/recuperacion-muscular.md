@@ -10,6 +10,8 @@ recetas:
 rutinas:
   - rutina-movilidad-estiramientos-15-minutos
   - rutina-torso-pierna-4-dias
+material:
+  - nombre: Rodillo de espuma foam roller
 faq:
   - q: ¿Cuántos días hay que descansar entre entrenar el mismo músculo?
     a: Lo habitual es dejar entre 48 y 72 horas entre sesiones intensas del mismo grupo muscular. Con volúmenes moderados, entrenar cada músculo dos o tres veces por semana es perfectamente compatible con una buena recuperación.

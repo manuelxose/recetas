@@ -41,6 +41,8 @@ tags: [pollo, mexicano, alto en proteína, rápido, para compartir, sartén]
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-tren-superior-mancuernas-casa
+material:
+  - nombre: Sartén antiadherente 28 cm
 faq:
   - q: ¿Las fajitas son saludables?
     a: Pueden serlo mucho. Pollo, pimientos y cebolla son ingredientes muy nutritivos. Lo que las hace más calóricas son las tortillas de harina refinada, el queso, la nata agria y las salsas comerciales. Con tortillas integrales y yogur griego son una comida equilibrada.

@@ -74,6 +74,7 @@ const guias = defineCollection({
     title: z.string().max(70),
     description: z.string().min(50).max(160),
     resumen: z.string(),
+    material,
     recetas: z.array(reference('recetas')).default([]),
     rutinas: z.array(reference('rutinas')).default([]),
     faq,

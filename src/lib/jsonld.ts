@@ -1,8 +1,10 @@
 import type { CollectionEntry } from 'astro:content';
 import { SITE, CATEGORIA_INFO, isoDuration } from './site';
 
-const org = { '@type': 'Organization', name: SITE.name, url: SITE.url };
 const abs = (path: string) => new URL(path, SITE.url).href;
+const org = { '@type': 'Organization', name: SITE.name, url: SITE.url, logo: abs('/logo.png') };
+
+export const organizationLd = () => ({ '@context': 'https://schema.org', ...org });
 
 export const websiteLd = () => ({ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, inLanguage: 'es-ES' });
 

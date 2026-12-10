@@ -13,6 +13,8 @@ recetas:
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-empezar-a-correr-principiantes
+material:
+  - nombre: Copos de avena integrales
 faq:
   - q: ¿Cuánta avena se puede comer al día?
     a: Una ración habitual son 40-80 g de avena en crudo. Para la mayoría de personas, entre 30 y 100 g al día encaja bien en una dieta equilibrada, ajustando la cantidad según las calorías y el objetivo.

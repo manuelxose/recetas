@@ -9,6 +9,8 @@ rutinas:
   - rutina-movilidad-estiramientos-15-minutos
   - rutina-fuerza-gimnasio-full-body
   - rutina-hiit-20-minutos
+material:
+  - nombre: Set de bandas elásticas de resistencia
 faq:
   - q: ¿Cuánto tiempo hay que calentar?
     a: Entre 5 y 15 minutos suele ser suficiente. Depende de la intensidad del entrenamiento, la temperatura ambiente, la hora del día y tu edad. Las sesiones pesadas o muy intensas requieren algo más de calentamiento.

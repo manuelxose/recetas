@@ -32,6 +32,8 @@ tags: [marisco, gambas, cena rápida, bajo en calorías, alto en proteína, sin 
 rutinas:
   - rutina-hiit-20-minutos
   - rutina-abdominales-core-10-minutos
+material:
+  - nombre: Sartén honda wok antiadherente
 faq:
   - q: ¿Cómo sé cuándo están hechas las gambas?
     a: Las gambas están hechas cuando cambian de gris translúcido a rosado y opaco, y se curvan en forma de C. Si se cierran en forma de O, se han pasado y quedarán gomosas.

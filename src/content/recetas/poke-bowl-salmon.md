@@ -38,6 +38,9 @@ tags: [pescado, salmón, omega 3, sin cocinar el pescado, alto en proteína, bow
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-push-pull-legs
+material:
+  - nombre: Sartén antiadherente 28 cm
+  - nombre: Colador de malla fina
 faq:
   - q: ¿Es seguro comer salmón crudo en casa?
     a: Sí, si el salmón ha sido congelado previamente a -20 °C durante al menos 5 días, o lo compras ya congelado o etiquetado como apto para consumo en crudo. La congelación elimina el riesgo de anisakis.

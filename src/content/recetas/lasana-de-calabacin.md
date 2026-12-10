@@ -39,6 +39,9 @@ tags: [bajo en hidratos, alto en proteína, sin gluten, al horno, verduras, meal
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-hiit-20-minutos
+material:
+  - nombre: Mandolina de cocina
+  - nombre: Fuente de horno de cerámica
 faq:
   - q: ¿Cómo evito que la lasaña de calabacín quede aguada?
     a: El calabacín tiene mucha agua. Sala las láminas y déjalas reposar para que suelten líquido, sécalas bien y ásalas antes de montar. Además, la boloñesa debe estar bien reducida.

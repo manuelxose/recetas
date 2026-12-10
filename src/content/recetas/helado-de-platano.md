@@ -27,6 +27,8 @@ tags: [postre, sin azúcar añadido, sin gluten, vegetariano, aprovechamiento, v
 rutinas:
   - rutina-hiit-20-minutos
   - rutina-empezar-a-correr-principiantes
+material:
+  - nombre: Procesador de alimentos
 faq:
   - q: ¿Se puede hacer sin procesador de alimentos?
     a: Sí, con una batidora de mano potente y un vaso estrecho. Deja templar el plátano 10 minutos, trabaja en tandas pequeñas y añade el skyr desde el principio para facilitar el triturado.

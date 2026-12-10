@@ -39,6 +39,9 @@ tags: [ternera, alto en proteína, hamburguesa, comida rápida casera, para comp
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-pierna-gimnasio
+material:
+  - nombre: Sartén antiadherente 28 cm
+  - nombre: Papel de horno en rollo
 faq:
   - q: ¿Cómo hago que la hamburguesa casera no se seque?
     a: Usa carne con algo de grasa (8-10 %), no la amases demasiado, no la aplastes en la sartén y no la cocines de más. La cebolla rallada también aporta jugosidad.

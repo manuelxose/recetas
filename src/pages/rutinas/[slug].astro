@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import RecipeCard from '../../components/RecipeCard.astro';
 import RoutineCard from '../../components/RoutineCard.astro';
 import AdSlot from '../../components/AdSlot.astro';
-import AffiliateLink from '../../components/AffiliateLink.astro';
+import Material from '../../components/Material.astro';
 import Newsletter from '../../components/Newsletter.astro';
 import Faq from '../../components/Faq.astro';
 import Photo from '../../components/Photo.astro';
@@ -68,15 +68,13 @@ const series = d.ejercicios.reduce((n, e) => n + e.series, 0);
 
     <aside class="side">
       <p class="warn"><Icon name="alert" size={18} /><span>Si tienes alguna lesión o condición médica, consulta con un profesional antes de empezar. Para si sientes dolor.</span></p>
-      <section class="panel aff" aria-labelledby="mat-h">
-        <h2 id="mat-h">Material</h2>
-        {d.material.length > 0 ? (
-          <>
-            <ul>{d.material.map((m) => <li><AffiliateLink {...m} /></li>)}</ul>
-            <p class="note">Enlaces de afiliado: si compras, recibimos una pequeña comisión sin coste para ti.</p>
-          </>
-        ) : <p style="margin:0;color:var(--ink-2)">No necesitas material: solo tu peso corporal y un poco de espacio.</p>}
-      </section>
+      <Material titulo="Material" items={d.material} />
+      {d.material.length === 0 && (
+        <section class="panel" aria-labelledby="mat-h">
+          <h2 id="mat-h">Material</h2>
+          <p style="margin:0;color:var(--ink-2)">No necesitas material: solo tu peso corporal y un poco de espacio.</p>
+        </section>
+      )}
     </aside>
   </div>
 

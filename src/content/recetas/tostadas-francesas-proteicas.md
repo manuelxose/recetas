@@ -31,6 +31,8 @@ tags: [desayuno dulce, alto en proteína, vegetariano, rápido, aprovechamiento]
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-tren-superior-mancuernas-casa
+material:
+  - nombre: Sartén antiadherente 28 cm
 faq:
   - q: ¿Qué pan es mejor para tostadas francesas?
     a: Un pan de un día, algo seco y con miga firme, absorbe mejor la mezcla sin deshacerse. El pan integral de molde, el pan de hogaza o un pan de avena casero funcionan muy bien.

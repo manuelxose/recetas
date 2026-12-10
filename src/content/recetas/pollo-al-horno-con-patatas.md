@@ -37,6 +37,9 @@ tags: [pollo, al horno, una bandeja, alto en proteína, sin gluten, comida famil
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-pierna-gimnasio
+material:
+  - nombre: Bandeja de horno antiadherente
+  - nombre: Termómetro de cocina digital
 faq:
   - q: ¿Cuánto tiempo hay que hornear el pollo?
     a: Unos 45-50 minutos a 200 °C para muslos enteros con hueso, y unos 35-40 minutos para contramuslos. La pechuga, más magra, necesita unos 25-30 minutos y conviene añadirla más tarde para que no se seque.

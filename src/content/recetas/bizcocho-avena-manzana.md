@@ -35,6 +35,9 @@ tags: [repostería saludable, avena, sin azúcar añadido, vegetariano, merienda
 rutinas:
   - rutina-movilidad-estiramientos-15-minutos
   - rutina-cuerpo-completo-casa-sin-material
+material:
+  - nombre: Molde redondo desmontable 22 cm
+  - nombre: Rejilla para enfriar repostería
 faq:
   - q: ¿Qué manzana es mejor para este bizcocho?
     a: Las dulces, como Golden, Fuji o Royal Gala, porque la receta no lleva azúcar. La Reineta da un resultado aromático, pero más ácido.

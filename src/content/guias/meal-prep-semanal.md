@@ -9,6 +9,8 @@ recetas:
   - overnight-oats-frutos-rojos
   - hummus-casero-crudites
   - bolitas-energeticas-datiles-avena
+material:
+  - nombre: Táperes de cristal herméticos
 faq:
   - q: ¿Cuántos días aguanta la comida de táper en la nevera?
     a: La mayoría de platos cocinados aguantan 3-4 días en la nevera a menos de 5 °C. El pescado y el arroz cocido son más delicados, mejor consumirlos en 1-2 días o congelarlos.

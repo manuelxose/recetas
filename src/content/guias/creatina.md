@@ -9,6 +9,8 @@ recetas:
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-push-pull-legs
+material:
+  - nombre: Creatina monohidrato en polvo
 faq:
   - q: ¿La creatina engorda?
     a: No aporta calorías relevantes ni hace ganar grasa. Puede subir entre 0,5 y 2 kg de peso las primeras semanas porque el músculo almacena más agua, pero ese peso está dentro del músculo y no es retención bajo la piel.

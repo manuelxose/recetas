@@ -9,6 +9,9 @@ recetas:
 rutinas:
   - rutina-empezar-a-correr-principiantes
   - rutina-cuerpo-completo-casa-sin-material
+material:
+  - nombre: Zapatillas para caminar
+  - nombre: Pulsera de actividad con contador de pasos
 faq:
   - q: ¿Cuántos pasos al día hay que dar para adelgazar?
     a: No hay una cifra mágica, pero entre 8.000 y 12.000 pasos diarios es un buen objetivo para la mayoría. Si ahora das 3.000-4.000, cualquier aumento ya marca la diferencia. Lo importante es combinarlo con un déficit calórico.

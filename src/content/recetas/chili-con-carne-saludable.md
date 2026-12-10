@@ -42,6 +42,8 @@ tags: [carne, legumbres, alto en proteína, alto en fibra, meal prep, se congela
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-torso-pierna-4-dias
+material:
+  - nombre: Olla de acero inoxidable con tapa
 faq:
   - q: ¿Con qué se acompaña el chili con carne?
     a: Con arroz blanco o integral, con tortillas de maíz o trigo integral, con patata asada o boniato, o solo con un poco de pan. Para una versión ligera, sírvelo sobre una cama de lechuga o con verduras asadas.

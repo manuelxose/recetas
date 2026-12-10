@@ -36,6 +36,9 @@ tags: [repostería saludable, plátano, integral, sin azúcar añadido, vegetari
 rutinas:
   - rutina-empezar-a-correr-principiantes
   - rutina-pierna-gimnasio
+material:
+  - nombre: Molde alargado para pan y bizcocho
+  - nombre: Rejilla para enfriar repostería
 faq:
   - q: ¿Qué diferencia hay entre un banana bread y un bizcocho de plátano?
     a: Es más una cuestión de forma que de receta. El banana bread se hornea en molde alargado, se corta en rebanadas y tiene una miga más densa y húmeda que un bizcocho esponjoso.

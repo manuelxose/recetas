@@ -40,6 +40,8 @@ rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-push-pull-legs
   - rutina-hiit-20-minutos
+material:
+  - nombre: Sartén antiadherente 28 cm
 faq:
   - q: ¿Qué cantidad de agua lleva el cuscús?
     a: Para cuscús integral precocido, entre 1,2 y 1,25 veces su peso en líquido. Para 180 g, unos 220 ml. El blanco necesita algo menos, aproximadamente el mismo volumen que de grano.

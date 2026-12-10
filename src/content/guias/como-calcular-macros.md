@@ -9,6 +9,8 @@ recetas:
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-torso-pierna-4-dias
+material:
+  - nombre: Báscula de cocina digital
 faq:
   - q: ¿Qué son los macros?
     a: Los macronutrientes son los tres nutrientes que aportan energía en la dieta, la proteína y los hidratos de carbono con 4 kcal por gramo, y las grasas con 9 kcal por gramo. El alcohol también aporta 7 kcal por gramo, aunque no es un nutriente.

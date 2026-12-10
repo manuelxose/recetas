@@ -9,6 +9,8 @@ recetas:
 rutinas:
   - rutina-movilidad-estiramientos-15-minutos
   - rutina-principiantes-gimnasio-maquinas
+material:
+  - nombre: Rodillo de espuma foam roller
 faq:
   - q: ¿El agua con azúcar quita las agujetas?
     a: No. Es un mito muy extendido basado en la idea errónea de que las agujetas son cristales de ácido láctico. El ácido láctico desaparece de los músculos en menos de una hora tras el ejercicio y no tiene relación con las agujetas.

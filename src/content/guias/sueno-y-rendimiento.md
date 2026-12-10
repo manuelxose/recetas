@@ -8,6 +8,8 @@ recetas:
   - pudding-chia-cacao
 rutinas:
   - rutina-movilidad-estiramientos-15-minutos
+material:
+  - nombre: Antifaz para dormir
 faq:
   - q: ¿Cuántas horas hay que dormir si haces deporte?
     a: Los adultos necesitan entre 7 y 9 horas. Quien entrena con frecuencia e intensidad suele beneficiarse de estar en la parte alta de ese rango, y los deportistas de alto rendimiento pueden necesitar incluso más.

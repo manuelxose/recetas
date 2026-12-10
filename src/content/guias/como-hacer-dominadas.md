@@ -9,6 +9,9 @@ rutinas:
   - rutina-calistenia-principiantes
   - rutina-espalda-gimnasio
   - rutina-push-pull-legs
+material:
+  - nombre: Barra de dominadas para puerta
+  - nombre: Bandas elásticas de asistencia
 faq:
   - q: ¿Cuánto tiempo se tarda en hacer la primera dominada?
     a: Depende del punto de partida, el peso corporal y la constancia. Con 2-3 sesiones semanales, la mayoría de personas lo consigue entre 4 y 12 semanas. Quien tiene más peso o parte de cero puede necesitar varios meses.

@@ -30,6 +30,9 @@ pasos:
 tags: [avena, alto en proteína, sin harina de trigo, vegetariano, desayuno rápido]
 rutinas:
   - rutina-fuerza-gimnasio-full-body
+material:
+  - nombre: Sartén para crepes antiadherente
+  - nombre: Batidora de mano
 faq:
   - q: ¿Por qué se rompen mis crepes de avena?
     a: Normalmente por una masa demasiado espesa, por la avena poco triturada o por darles la vuelta demasiado pronto. Tritura bien, deja reposar la masa y espera a que los bordes se despeguen solos antes de girarlas.

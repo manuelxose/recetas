@@ -10,6 +10,9 @@ recetas:
 rutinas:
   - rutina-hiit-20-minutos
   - rutina-fuerza-gimnasio-full-body
+material:
+  - nombre: Báscula de cocina digital
+  - nombre: Cinta métrica corporal
 faq:
   - q: ¿Cuánto tiempo tiene que pasar para considerar que estoy estancado?
     a: Al menos 2-3 semanas sin cambios en la media semanal del peso ni en el perímetro de cintura, siguiendo el plan de forma constante. Las fluctuaciones de agua pueden ocultar la pérdida de grasa durante varios días.

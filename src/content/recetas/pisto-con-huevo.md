@@ -36,6 +36,8 @@ tags: [verduras, huevos, vegetariano, sin gluten, cocina tradicional, meal prep,
 rutinas:
   - rutina-cuerpo-completo-casa-sin-material
   - rutina-movilidad-estiramientos-15-minutos
+material:
+  - nombre: Cazuela baja antiadherente con tapa
 faq:
   - q: ¿Cuál es la diferencia entre el pisto y la ratatouille?
     a: Son platos muy parecidos. El pisto manchego se cocina en una sola cazuela con las verduras troceadas pequeñas hasta formar casi una salsa, mientras que la ratatouille francesa suele cocinar las verduras por separado y mantenerlas más enteras.

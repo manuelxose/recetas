@@ -32,7 +32,8 @@ const current = (href: string) => (path.startsWith(href) ? 'page' : undefined);
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="theme-color" content="#f7f4ee" />
     <Font cssVariable="--font-display" preload />
@@ -57,7 +58,7 @@ const current = (href: string) => (path.startsWith(href) ? 'page' : undefined);
     <a class="skip" href="#main">Saltar al contenido</a>
     <header class="site-header">
       <div class="wrap">
-        <a class="logo" href="/">Recetas <span>y</span> Ejercicio</a>
+        <a class="logo" href="/"><img src="/logo.svg" alt="" width="28" height="28" />Recetas <span>y</span> Ejercicio</a>
         <nav class="nav" aria-label="Principal">
           {nav.map((n) => <a href={n.href} aria-current={current(n.href)}>{n.label}</a>)}
           <a class="btn btn-primary btn-sm" href="/calculadora-calorias-proteina/">Calculadora</a>
@@ -78,7 +79,7 @@ const current = (href: string) => (path.startsWith(href) ? 'page' : undefined);
       <div class="wrap">
         <div class="cols">
           <div>
-            <a class="logo" href="/">Recetas <span>y</span> Ejercicio</a>
+            <a class="logo" href="/"><img src="/logo.svg" alt="" width="28" height="28" />Recetas <span>y</span> Ejercicio</a>
             <p style="margin-top:12px;max-width:28rem">{SITE.description}</p>
           </div>
           <div>
@@ -104,7 +105,7 @@ const current = (href: string) => (path.startsWith(href) ? 'page' : undefined);
             </ul>
           </div>
         </div>
-        <p class="fine">© {new Date().getFullYear()} {SITE.name}. Como afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables. La información de esta web es divulgativa y no sustituye el consejo de un profesional sanitario.</p>
+        <p class="fine">© {new Date().getFullYear()} {SITE.name}. {ENV.amazonTag && 'Como afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables. '}La información de esta web es divulgativa y no sustituye el consejo de un profesional sanitario.</p>
       </div>
     </footer>
   </body>

@@ -1,6 +1,6 @@
 ---
 title: Shakshuka, huevos en salsa de tomate y pimiento
-description: Shakshuka fácil y saludable con huevos escalfados en salsa de tomate, pimiento y especias. Un desayuno o cena en una sola sartén, listo en 25 minutos.
+description: Shakshuka fácil y saludable con huevos escalfados en salsa de tomate, pimiento y especias. Un desayuno o cena en una sola sartén, listo en 30 minutos.
 categoria: desayuno
 tiempoPrep: 10
 tiempoCoccion: 20
@@ -34,6 +34,8 @@ tags: [huevos, una sartén, vegetariano, sin gluten, alto en proteína, brunch]
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-cuerpo-completo-casa-sin-material
+material:
+  - nombre: Sartén antiadherente 28 cm
 faq:
   - q: ¿Con qué se acompaña la shakshuka?
     a: Tradicionalmente con pan para mojar en la salsa, como pan de pita o pan rústico. Para una versión más ligera, puedes acompañarla con una ensalada verde o con una rebanada de pan integral.
@@ -228,12 +230,12 @@ Aunque su origen exacto es objeto de debate, la shakshuka se asocia sobre todo a
 
 - **Personas que quieren comer más verdura** sin que se note.
 - **Vegetarianos** que buscan cenas proteicas y sabrosas. Más en [dieta vegetariana para deportistas](/guias/dieta-vegetariana-deportistas/).
-- **Quien tiene poco tiempo:** se hace en 25 minutos y en una sola sartén.
+- **Quien tiene poco tiempo:** se hace en 30 minutos y en una sola sartén.
 - **Quien cocina con poco presupuesto:** huevos, tomate en lata y verduras son ingredientes muy baratos. Más en [comer sano y barato](/guias/comer-sano-barato/).
 - **Quien busca un brunch saludable** para el fin de semana.
 
 ## En resumen
 
-La shakshuka es un plato sencillo, barato y lleno de sabor: huevos escalfados en una salsa de tomate, pimiento y especias, terminada con queso feta y hierbas frescas. Aporta 19 g de proteína por ración, mucha verdura y grasas saludables, y se prepara en una sola sartén en 25 minutos.
+La shakshuka es un plato sencillo, barato y lleno de sabor: huevos escalfados en una salsa de tomate, pimiento y especias, terminada con queso feta y hierbas frescas. Aporta 19 g de proteína por ración, mucha verdura y grasas saludables, y se prepara en una sola sartén en 30 minutos.
 
 Pocha bien las verduras, cuida que las especias no se quemen, espesa la salsa antes de añadir los huevos y cocina tapado a fuego bajo. Sirve en la sartén, con pan para mojar o con una ensalada si buscas una versión más ligera. Es una receta que admite mil variaciones, así que úsala como base y adáptala a las verduras de temporada que tengas en casa.

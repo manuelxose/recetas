@@ -32,6 +32,10 @@ pasos:
 tags: [avena, pan, sin harina de trigo, meal prep, vegetariano, alto en fibra]
 rutinas:
   - rutina-cuerpo-completo-casa-sin-material
+material:
+  - nombre: Molde alargado para pan y bizcocho
+  - nombre: Papel de horno en rollo
+  - nombre: Rejilla para enfriar repostería
 faq:
   - q: ¿El pan de avena es apto para celíacos?
     a: Solo si usas avena certificada sin gluten y una levadura química sin gluten. La avena normal suele estar contaminada con trigo durante el cultivo y el procesado.

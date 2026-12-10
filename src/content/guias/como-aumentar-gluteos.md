@@ -11,6 +11,9 @@ rutinas:
   - rutina-gluteos-piernas-bandas-elasticas
   - rutina-pierna-gimnasio
   - rutina-fuerza-gimnasio-full-body
+material:
+  - nombre: Bandas elásticas de tela para glúteos
+  - nombre: Mancuernas ajustables
 faq:
   - q: ¿Cuál es el mejor ejercicio para aumentar glúteos?
     a: No hay un único mejor ejercicio. El hip thrust, la sentadilla profunda, el peso muerto rumano, la sentadilla búlgara y las zancadas son algunos de los más eficaces. Lo ideal es combinar varios que trabajen el glúteo en distintas posiciones.

@@ -28,6 +28,9 @@ rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-tren-superior-mancuernas-casa
   - rutina-calistenia-principiantes
+material:
+  - nombre: Batidora de vaso
+  - nombre: Proteína whey en polvo
 faq:
   - q: ¿Hay que tomar el batido justo después de entrenar?
     a: No es imprescindible. Importa más la proteína total del día. Si has comido en las 3-4 horas previas, puedes tomarlo con calma durante las dos horas siguientes.

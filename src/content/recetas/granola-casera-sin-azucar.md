@@ -35,6 +35,9 @@ tags: [avena, sin azúcar añadido, meal prep, vegetariano, frutos secos]
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-empezar-a-correr-principiantes
+material:
+  - nombre: Bandeja de horno antiadherente
+  - nombre: Papel de horno en rollo
 faq:
   - q: ¿Por qué mi granola no queda crujiente?
     a: Normalmente por sacarla antes de tiempo, por extenderla en una capa demasiado gruesa o por removerla antes de que se enfríe. Deja que se enfríe por completo en la bandeja y guárdala en un bote hermético.

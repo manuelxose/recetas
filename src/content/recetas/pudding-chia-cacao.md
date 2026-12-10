@@ -28,6 +28,8 @@ pasos:
 tags: [chía, sin cocinar, alto en proteína, meal prep, vegetariano, sin azúcar añadido]
 rutinas:
   - rutina-cuerpo-completo-casa-sin-material
+material:
+  - nombre: Tarros de cristal con tapa
 faq:
   - q: ¿Cuánto tiempo tiene que reposar el pudding de chía?
     a: Un mínimo de 2-3 horas para que espese, aunque lo ideal es dejarlo toda la noche. Con un reposo largo, las semillas se hidratan por completo y la textura queda más cremosa.

@@ -40,6 +40,22 @@ for (const file of htmlFiles(dist)) {
   }
 }
 
+// 3. Enlaces a Amazon: todos marcados como patrocinados y, si hay ID de afiliado, ninguno sin él.
+const amazon = htmlFiles(dist).flatMap((file) => [...readFileSync(file, 'utf8').matchAll(/<a [^>]*href="https:\/\/www\.amazon\.es[^>]*>/g)].map(([a]) => ({ a, file: relative(dist, file) })));
+const conTag = amazon.filter(({ a }) => /[?&;]tag=[^"&]+/.test(a)).length;
+if (conTag && conTag !== amazon.length) fail(`${amazon.length - conTag} enlaces a Amazon sin ID de afiliado`);
+for (const { a, file } of amazon) if (!/rel="[^"]*sponsored/.test(a)) fail(`${file}: enlace a Amazon sin rel="sponsored"`);
+
+// 4. El sitemap lleva fecha e imagen en cada artículo, y las imágenes existen.
+const sitemap = readFileSync(join(dist, 'sitemap-0.xml'), 'utf8');
+for (const [, url] of sitemap.matchAll(/<url>(.*?)<\/url>/gs)) {
+  const path = new URL(url.match(/<loc>(.*?)<\/loc>/)[1]).pathname;
+  if (!/^\/(recetas|rutinas|guias)\/(?!categoria\/)[^/]+\/$/.test(path)) continue;
+  if (!url.includes('<lastmod>')) fail(`sitemap: ${path} sin lastmod`);
+  const img = url.match(/<image:loc>(.*?)<\/image:loc>/)?.[1];
+  if (!img || !existsSync(join(dist, new URL(img).pathname))) fail(`sitemap: ${path} sin imagen válida`);
+}
+
 if (errors.length) {
   console.error(`check-dist: ${errors.length} error(es)\n- ${[...new Set(errors)].join('\n- ')}`);
   process.exit(1);

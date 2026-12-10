@@ -11,6 +11,9 @@ recetas:
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-torso-pierna-4-dias
+material:
+  - nombre: Proteína whey en polvo
+  - nombre: Vaso mezclador shaker
 faq:
   - q: ¿La proteína whey engorda?
     a: Un cacito de 30 g aporta unas 110-120 kcal. Engorda lo mismo que cualquier alimento con esas calorías. Lo que hace subir de peso es el exceso de calorías totales, no la proteína en polvo en sí.

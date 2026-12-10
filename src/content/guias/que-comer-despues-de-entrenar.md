@@ -11,6 +11,8 @@ recetas:
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-tren-superior-mancuernas-casa
+material:
+  - nombre: Proteína whey en polvo
 faq:
   - q: ¿Tengo que tomar proteína justo al terminar de entrenar?
     a: No es imprescindible. Si comiste algo con proteína en las horas previas, tienes margen de una o dos horas para tu siguiente comida. Si entrenas en ayunas o hace mucho que no comes, sí conviene comer algo con proteína pronto.

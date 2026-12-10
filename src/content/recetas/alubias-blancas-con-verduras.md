@@ -38,6 +38,8 @@ tags: [legumbres, plato de cuchara, vegano, barato, alto en fibra, meal prep, se
 rutinas:
   - rutina-cuerpo-completo-casa-sin-material
   - rutina-empezar-a-correr-principiantes
+material:
+  - nombre: Olla de acero inoxidable con tapa
 faq:
   - q: ¿Las alubias de bote son igual de sanas que las secas?
     a: Sí. Las alubias cocidas en conserva mantienen prácticamente todos sus nutrientes. Solo conviene aclararlas con agua para eliminar parte de la sal y del líquido de conserva.

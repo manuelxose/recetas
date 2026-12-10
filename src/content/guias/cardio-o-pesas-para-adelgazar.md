@@ -10,6 +10,8 @@ rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-hiit-20-minutos
   - rutina-empezar-a-correr-principiantes
+material:
+  - nombre: Mancuernas ajustables
 faq:
   - q: ¿Qué quema más grasa, el cardio o las pesas?
     a: Durante la sesión, el cardio suele gastar más calorías. Pero las pesas ayudan a conservar o ganar músculo, lo que mejora tu composición corporal y tu gasto a largo plazo. Para perder grasa de forma duradera, lo mejor es combinar fuerza, actividad diaria y un déficit calórico.

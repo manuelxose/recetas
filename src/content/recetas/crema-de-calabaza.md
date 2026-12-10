@@ -35,6 +35,9 @@ tags: [cremas, verduras, vegetariano, sin gluten, bajo en calorías, cena ligera
 rutinas:
   - rutina-movilidad-estiramientos-15-minutos
   - rutina-abdominales-core-10-minutos
+material:
+  - nombre: Batidora de mano
+  - nombre: Olla de acero inoxidable con tapa
 faq:
   - q: ¿Cómo consigo una crema de calabaza cremosa sin nata?
     a: La patata y la propia calabaza aportan almidón y dan una textura muy cremosa al triturarlas. Tritura durante al menos un par de minutos y, si quieres más untuosidad, añade una cucharada de queso fresco batido o yogur al servir.

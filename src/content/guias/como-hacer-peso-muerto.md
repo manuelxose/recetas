@@ -9,6 +9,10 @@ rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-espalda-gimnasio
   - rutina-push-pull-legs
+material:
+  - nombre: Agarres o straps
+  - nombre: Magnesio líquido
+  - nombre: Cinturón de levantamiento
 faq:
   - q: ¿El peso muerto es malo para la espalda?
     a: No, bien hecho fortalece la espalda, los glúteos y los isquiotibiales. El riesgo aparece con mala técnica, pesos excesivos o progresiones demasiado rápidas. Si tienes una lesión lumbar, consulta con un fisioterapeuta antes de hacerlo.

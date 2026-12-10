@@ -15,7 +15,7 @@ npm run check      # tipos + build + autocomprobación (JSON-LD, enlaces rotos)
 - Recetas: `src/content/recetas/<slug>.md`. Rutinas: `src/content/rutinas/<slug>.md`. El slug del archivo es la URL.
 - Los campos y sus límites están en `src/content.config.ts`. Si falta un campo o un enlace cruzado apunta a un slug inexistente, el build falla.
 - Cruce receta↔rutina: basta con declararlo en un lado (`recetas:` en la rutina o `rutinas:` en la receta). Aparece en ambas páginas.
-- Afiliados: cada `material` admite `asin` (10 caracteres, desde la URL de Amazon `/dp/XXXXXXXXXX`). Sin ASIN enlaza a una búsqueda en Amazon.es: funciona, pero convierte peor.
+- Afiliados: recetas, rutinas y guías aceptan `material` (lista de productos). Pon solo productos de los que hable el artículo. Cada uno admite `asin` (10 caracteres, desde la URL de Amazon `/dp/XXXXXXXXXX`). Sin ASIN enlaza a una búsqueda en Amazon.es: funciona, pero convierte peor.
 - Imágenes: ponlas en `public/img/` y usa `image: /img/foto.jpg` (1200 px de ancho o más), con `imageAlt` e `imageCredit`. **Sin foto, Google no muestra el rich result de receta.**
 - Fotos de stock: las actuales vienen de Unsplash (licencia gratuita, uso comercial) y están listadas con su autor en `scripts/fotos.json`. Para añadir una, agrega su entrada (tipo, slug, id de Unsplash, autor, alt) y ejecuta `node scripts/fotos.mjs <slug>`: descarga el WebP 1200×900 y rellena el frontmatter. Con el tiempo, sustitúyelas por fotos propias (mejor para E-E-A-T).
 
@@ -26,7 +26,7 @@ npm run check      # tipos + build + autocomprobación (JSON-LD, enlaces rotos)
 3. **Dominio:** ya en Cloudflare, con `www` redirigido a la raíz en nginx.
 4. **Analítica:** activa Cloudflare Web Analytics (sin cookies) y copia el token en `PUBLIC_CF_ANALYTICS_TOKEN`.
 5. **Search Console:** verifica el dominio por DNS y envía `https://recetasyejercicio.com/sitemap-index.xml`.
-6. **Amazon Afiliados** (afiliados.amazon.es): date de alta y pon tu ID en `PUBLIC_AMAZON_TAG`. Tienes 180 días para generar 3 ventas o cierran la cuenta.
+6. **Amazon Afiliados** (afiliados.amazon.es): date de alta, pon tu ID con `gh variable set PUBLIC_AMAZON_TAG --body tu-id-21` y vuelve a desplegar. Sin ID, los enlaces funcionan pero no generan comisión ni se muestran los avisos de afiliado. Tienes 180 días para generar 3 ventas o cierran la cuenta.
 7. **Newsletter:** crea un formulario embebido en Brevo o MailerLite (doble opt-in) y pon su URL `action` en `PUBLIC_NEWSLETTER_ACTION`. Verifica que el campo se llame `email`.
 8. **AdSense:** solicítalo cuando haya unas 20-30 piezas de contenido propio con fotos (antes suele rechazarse). Tras la aprobación:
    - `PUBLIC_ADSENSE_CLIENT=ca-pub-…`. `ads.txt` se genera solo.

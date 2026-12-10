@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import RecipeCard from '../../components/RecipeCard.astro';
 import RoutineCard from '../../components/RoutineCard.astro';
 import AdSlot from '../../components/AdSlot.astro';
+import Material from '../../components/Material.astro';
 import Newsletter from '../../components/Newsletter.astro';
 import Faq from '../../components/Faq.astro';
 import Photo from '../../components/Photo.astro';
@@ -45,7 +46,8 @@ const palabras = (guia.body ?? '').split(/\s+/).length;
 
   <div class="layout">
     <article>
-      <div class="prose"><Content /></div>
+      <div class="prose" style="margin-bottom:48px"><Content /></div>
+      <Material titulo="Productos relacionados" items={d.material} />
       <AdSlot />
       <div style="margin-top:64px"><Faq items={d.faq} /></div>
     </article>

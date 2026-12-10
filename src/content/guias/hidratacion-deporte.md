@@ -9,6 +9,8 @@ recetas:
 rutinas:
   - rutina-empezar-a-correr-principiantes
   - rutina-hiit-20-minutos
+material:
+  - nombre: Botella de agua deportiva
 faq:
   - q: ¿Cuántos litros de agua hay que beber al día?
     a: La EFSA recomienda una ingesta total de agua de unos 2 litros al día para mujeres y 2,5 litros para hombres, contando la que viene de los alimentos, que supone en torno a un 20 %. Si haces deporte o hace calor, necesitas más.

@@ -12,6 +12,10 @@ recetas:
   - tostada-platano-crema-cacahuete
   - batido-proteico-platano-cacao
   - tortilla-claras-espinacas
+material:
+  - nombre: Esterilla de ejercicio
+  - nombre: Set de bandas elásticas de resistencia
+  - nombre: Mancuernas ajustables
 faq:
   - q: ¿Se puede ganar músculo entrenando en casa sin pesas?
     a: Sí, sobre todo los primeros meses. Con ejercicios de peso corporal y aumentando poco a poco la dificultad (más repeticiones, variantes más difíciles, menos descanso) se gana fuerza y músculo. A medio plazo, unas bandas o mancuernas ajustables permiten seguir progresando.

@@ -36,6 +36,9 @@ tags: [verduras, carne, al horno, alto en proteína, sin gluten, bajo en hidrato
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-tren-superior-mancuernas-casa
+material:
+  - nombre: Bandeja de horno antiadherente
+  - nombre: Sartén antiadherente 28 cm
 faq:
   - q: ¿Hay que salar las berenjenas para quitarles el amargor?
     a: Las berenjenas actuales apenas amargan, así que no es imprescindible. Salarlas y dejarlas reposar 20 minutos ayuda a que suelten agua y absorban menos aceite, pero en esta receta, al asarlas en el horno, no es necesario.

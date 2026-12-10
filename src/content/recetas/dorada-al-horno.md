@@ -32,6 +32,8 @@ tags: [pescado, pescado blanco, al horno, una bandeja, sin gluten, alto en prote
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-movilidad-estiramientos-15-minutos
+material:
+  - nombre: Bandeja de horno antiadherente
 faq:
   - q: ¿Cuánto tiempo hay que hornear una dorada?
     a: Una dorada de ración de unos 400 g necesita unos 18-20 minutos a 200 °C. Como referencia, unos 10 minutos por cada 2,5 cm de grosor en la parte más gruesa.

@@ -35,6 +35,8 @@ tags: [ensalada, pollo, alto en proteína, cena rápida, bajo en calorías]
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-principiantes-gimnasio-maquinas
+material:
+  - nombre: Plancha de cocina antiadherente
 faq:
   - q: ¿Por qué la ensalada César tradicional tiene tantas calorías?
     a: Principalmente por la salsa, que se hace con aceite, yema de huevo y mucho queso, y por los picatostes fritos. Una ensalada César de restaurante puede superar las 800 kcal.

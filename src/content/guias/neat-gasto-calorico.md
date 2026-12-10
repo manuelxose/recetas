@@ -8,6 +8,8 @@ recetas:
 rutinas:
   - rutina-ejercicios-oficina
   - rutina-movilidad-estiramientos-15-minutos
+material:
+  - nombre: Pulsera de actividad con contador de pasos
 faq:
   - q: ¿Qué significa NEAT?
     a: Son las siglas en inglés de termogénesis por actividad sin ejercicio. Es la energía que gastas en todo lo que no es dormir, comer ni hacer ejercicio planificado, como caminar, estar de pie, limpiar, subir escaleras o gesticular.

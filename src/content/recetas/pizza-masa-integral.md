@@ -38,6 +38,9 @@ tags: [pizza, masa integral, casero, alto en proteína, para compartir, cena de 
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-push-pull-legs
+material:
+  - nombre: Piedra para pizza
+  - nombre: Rodillo de cocina
 faq:
   - q: ¿La pizza casera puede ser saludable?
     a: Sí. Con masa integral, salsa de tomate natural, una cantidad moderada de queso, una buena fuente de proteína y muchas verduras, una pizza casera es una comida completa y equilibrada.

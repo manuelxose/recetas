@@ -41,6 +41,9 @@ tags: [legumbres, vegano, indio, barato, alto en fibra, sin gluten, meal prep, s
 rutinas:
   - rutina-empezar-a-correr-principiantes
   - rutina-cuerpo-completo-casa-sin-material
+material:
+  - nombre: Cazuela baja antiadherente con tapa
+  - nombre: Colador de malla fina
 faq:
   - q: ¿Hay que poner en remojo las lentejas rojas?
     a: No. Las lentejas rojas no tienen piel y se cocinan en 15-20 minutos sin remojo previo. Solo hay que lavarlas bien para eliminar el exceso de almidón.

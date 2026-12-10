@@ -10,6 +10,8 @@ recetas:
   - bowl-pollo-arroz-aguacate
 rutinas:
   - rutina-fuerza-gimnasio-full-body
+material:
+  - nombre: Proteína whey en polvo
 faq:
   - q: ¿Comer mucha proteína es malo para el riñón?
     a: En personas sanas, los estudios no han encontrado daño renal con ingestas de hasta unos 2,5 g por kilo al día. Si tienes una enfermedad renal diagnosticada, la cantidad debe pautarla tu médico.

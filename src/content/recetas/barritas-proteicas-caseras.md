@@ -29,6 +29,10 @@ tags: [alto en proteína, sin horno, para llevar, avena, meal prep, sin azúcar 
 rutinas:
   - rutina-fuerza-gimnasio-full-body
   - rutina-torso-pierna-4-dias
+material:
+  - nombre: Molde rectangular de horno
+  - nombre: Papel de horno en rollo
+  - nombre: Proteína whey en polvo
 faq:
   - q: ¿Se pueden hacer sin proteína en polvo?
     a: Sí, pero dejarán de ser altas en proteína. Sustituye los 100 g por 60 g de avena molida y 40 g de leche en polvo desnatada. Bajarán a unos 7 g de proteína por barrita.
